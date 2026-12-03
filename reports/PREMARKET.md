@@ -1,4 +1,4 @@
-# Intraday board, 10:20 ET on 2026-12-03
+# Intraday board, 11:30 ET on 2026-12-03
 
 > Educational research code, not investment advice. Past results do not predict future returns.
 
@@ -6,24 +6,24 @@ The board's rules with each stock's latest trade standing in for today's close; 
 
 | ticker | label now | board at close | close | latest | change | pullback entry | breakout | stop | session | what the move changes |
 |---|---|---|---|---|---|---|---|---|---|---|
-| AMZN | BUY | BUY | 262.47 | 257.17 | -2.0% | 255.66 | 271.41 | 236.25 | regular session |  |
-| DELL | WATCH | WATCH | 357.15 | 377.31 | +5.6% | 331.13 | 378.06 | 265.34 | regular session | now above breakout level (374.43) |
-| TSLA | BUY (changed) | WATCH | 424.59 | 425.51 | +0.2% | 387.03 | 426.36 | 352.49 | regular session | now above breakout level (425.44); rule now off: death cross |
-| BE | WATCH | WATCH | 225.79 | 231.02 | +2.3% | 221.21 | 231.48 | 179.07 | regular session | now above breakout level (227.67) |
-| IBM | BUY (changed) | WATCH | 252.66 | 268.99 | +6.5% | 242.09 | 269.53 | 226.86 | regular session | now above 80% of the 52-week high (259.71); now above breakout level (253.17) |
-| SPCX | AVOID* | AVOID* | 139.87 | 139.35 | -0.4% |  |  |  | regular session |  |
-| SKHY | AVOID* | AVOID* | 131.38 | 138.64 | +5.5% |  |  |  | regular session |  |
-| AMD | WATCH (changed) | REDUCE | 457.75 | 477.43 | +4.3% | 476.24 | 586.47 | 397.50 | regular session | now above chandelier stop (471.34); rule now off: MACD bearish |
-| TSM | REDUCE | REDUCE | 370.61 | 375.92 | +1.4% |  |  |  | regular session |  |
-| GEV | REDUCE | REDUCE | 819.28 | 851.32 | +3.9% |  |  |  | regular session |  |
-| ETN | REDUCE | REDUCE | 352.11 | 359.53 | +2.1% |  |  |  | regular session |  |
-| GOOG | REDUCE | REDUCE | 288.49 | 287.48 | -0.4% |  |  |  | regular session |  |
-| MRVL | REDUCE | REDUCE | 153.92 | 162.93 | +5.9% |  |  |  | regular session |  |
-| CEG | REDUCE | REDUCE | 261.14 | 266.99 | +2.2% |  |  |  | regular session | now above 50-day average (263.85) |
-| VST | REDUCE | REDUCE | 134.14 | 135.09 | +0.7% |  |  |  | regular session |  |
-| ALAB | REDUCE | REDUCE | 207.54 | 214.74 | +3.5% |  |  |  | regular session |  |
-| NVDA | SELL | SELL | 151.72 | 148.86 | -1.9% |  |  |  | regular session |  |
-| FSLR | SELL | SELL | 151.82 | 153.88 | +1.4% |  |  |  | regular session |  |
+| AMZN | BUY | BUY | 262.47 | 258.48 | -1.5% | 255.69 | 271.41 | 236.47 | regular session |  |
+| DELL | WATCH | WATCH | 357.15 | 383.60 | +7.4% | 331.44 | 384.37 | 264.76 | regular session | now above breakout level (374.43) |
+| TSLA | BUY (changed) | WATCH | 424.59 | 426.01 | +0.3% | 387.06 | 426.86 | 352.45 | regular session | now above breakout level (425.44); rule now off: death cross |
+| BE | WATCH | WATCH | 225.79 | 230.82 | +2.2% | 221.21 | 231.28 | 179.09 | regular session | now above breakout level (227.67) |
+| IBM | BUY (changed) | WATCH | 252.66 | 273.48 | +8.2% | 242.31 | 274.03 | 226.45 | regular session | now above 80% of the 52-week high (259.71); now above breakout level (253.17) |
+| SPCX | AVOID* | AVOID* | 139.87 | 139.92 | +0.0% |  |  |  | regular session |  |
+| SKHY | AVOID* | AVOID* | 131.38 | 141.55 | +7.7% |  |  |  | regular session |  |
+| AMD | WATCH (changed) | REDUCE | 457.75 | 489.85 | +7.0% | 476.86 | 586.47 | 396.35 | regular session | now above chandelier stop (471.34); rule now off: MACD bearish |
+| TSM | REDUCE | REDUCE | 370.61 | 379.09 | +2.3% |  |  |  | regular session |  |
+| GEV | REDUCE | REDUCE | 819.28 | 866.46 | +5.8% |  |  |  | regular session |  |
+| ETN | REDUCE | REDUCE | 352.11 | 361.61 | +2.7% |  |  |  | regular session |  |
+| GOOG | REDUCE | REDUCE | 288.49 | 287.52 | -0.3% |  |  |  | regular session |  |
+| MRVL | REDUCE | REDUCE | 153.92 | 162.64 | +5.7% |  |  |  | regular session |  |
+| CEG | REDUCE | REDUCE | 261.14 | 266.71 | +2.1% |  |  |  | regular session | now above 50-day average (263.85) |
+| VST | REDUCE | REDUCE | 134.14 | 135.64 | +1.1% |  |  |  | regular session |  |
+| ALAB | REDUCE | REDUCE | 207.54 | 217.88 | +5.0% |  |  |  | regular session |  |
+| NVDA | SELL | SELL | 151.72 | 150.49 | -0.8% |  |  |  | regular session |  |
+| FSLR | SELL | SELL | 151.82 | 152.91 | +0.7% |  |  |  | regular session |  |
 
 ## Does deciding before the open help?
 
