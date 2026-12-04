@@ -43,7 +43,7 @@ applies the same machinery every day to a watchlist.
 | AMZN | **BUY** | 258.78 | -1.4% | +3.2% | buy rank 3/18; +5% vs 200-day average; distribution days, volatility spike | 255.70 / 271.41 | 236.00 |
 | TSLA | **BUY** | 424.76 | +0.0% | +6.6% | buy rank 5/18; +11% vs 200-day average; distribution days, volatility spike | 386.99 / 425.61 | 350.81 |
 | IBM | **BUY** | 274.67 | +8.7% | +10.6% | buy rank 6/18; +14% vs 200-day average; death cross | 242.37 / 275.22 | 225.92 |
-| AMD | **WATCH** | 490.43 | +7.1% | +1.3% | +12% vs 200-day average; below 50-day, 20%+ off high, volatility spike | 476.89 / 586.47 | 395.97 |
+| AMD | **WATCH** | 490.43 | +7.1% | +1.3% | +12% vs 200-day average; below 50-day, 20%+ off high, volatility spike | 476.89 / 586.47 | 395.96 |
 | DELL | **WATCH** | 376.18 | +5.3% | -7.9% | +6% vs 200-day average; below 50-day, distribution days, 20%+ off high, volatility spike | 331.07 / 376.93 | 263.83 |
 | BE | **WATCH** | 227.18 | +0.6% | +6.2% | +1% vs 200-day average; death cross, distribution days, 20%+ off high | 221.13 / 227.67 | 178.32 |
 | SPCX | **AVOID**\* | 138.74 | -0.8% | -1.8% | -4% vs 50-day average; below 50-day, distribution days, 20%+ off high (provisional: 121 days of history) | — | — |

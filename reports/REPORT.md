@@ -1,5 +1,5 @@
 # stocklab report
-Generated 2026-12-03 | data source: `yahoo` | history: 5 years | watchlist: ALAB, AMD, NVDA, MRVL, GOOG, FSLR, SKHY, ETN, TSLA, SPCX, AMZN, IBM, GEV, CEG, VST, DELL, TSM, BE
+Generated 2026-12-04 | data source: `yahoo` | history: 5 years | watchlist: ALAB, AMD, NVDA, MRVL, GOOG, FSLR, SKHY, ETN, TSLA, SPCX, AMZN, IBM, GEV, CEG, VST, DELL, TSM, BE
 
 > Educational research code, not investment advice. Past results do not predict future returns.
 
@@ -12,7 +12,7 @@ Data as of the 2026-12-03 close. `*` = provisional (under 200 trading days of hi
 | AMZN | BUY | 258.78 | -1.4% | +3.2% | 3/18 | 2/15 | 255.70 | 271.41 | 236.00 | buy rank 3/18; +5% vs 200-day average; distribution days, volatility spike |
 | TSLA | BUY | 424.76 | +0.0% | +6.6% | 5/18 | 2/15 | 386.99 | 425.61 | 350.81 | buy rank 5/18; +11% vs 200-day average; distribution days, volatility spike |
 | IBM | BUY | 274.67 | +8.7% | +10.6% | 6/18 | 2/15 | 242.37 | 275.22 | 225.92 | buy rank 6/18; +14% vs 200-day average; death cross |
-| AMD | WATCH | 490.43 | +7.1% | +1.3% | 1/18 | 3/15 | 476.89 | 586.47 | 395.97 | +12% vs 200-day average; below 50-day, 20%+ off high, volatility spike |
+| AMD | WATCH | 490.43 | +7.1% | +1.3% | 1/18 | 3/15 | 476.89 | 586.47 | 395.96 | +12% vs 200-day average; below 50-day, 20%+ off high, volatility spike |
 | DELL | WATCH | 376.18 | +5.3% | -7.9% | 2/18 | 4/15 | 331.07 | 376.93 | 263.83 | +6% vs 200-day average; below 50-day, distribution days, 20%+ off high, volatility spike |
 | BE | WATCH | 227.18 | +0.6% | +6.2% | 10/18 | 4/15 | 221.13 | 227.67 | 178.32 | +1% vs 200-day average; death cross, distribution days, 20%+ off high |
 | SPCX | AVOID* | 138.74 | -0.8% | -1.8% | 7/18 | 3/10 |  |  |  | -4% vs 50-day average; below 50-day, distribution days, 20%+ off high (provisional: 121 days of history) |
@@ -79,7 +79,7 @@ AMD  WATCH  (score 3/15, close 490.43 on 2026-12-03)
     - [risk] 21-day volatility 1.5x+ its 1-year median (+1)
   Levels to watch:
     50-day SMA                 534.46  (price is below, -8.2%)
-    Chandelier stop            472.61  (price is above, +3.8%)
+    Chandelier stop            472.60  (price is above, +3.8%)
     200-day SMA                439.13  (price is above, +11.7%)
 ```
 
@@ -218,7 +218,7 @@ IBM  HOLD  (score 2/15, close 274.67 on 2026-12-03)
   Triggered:
     - [trend] 50-day average below the 200-day average (+2)
   Levels to watch:
-    Chandelier stop            252.90  (price is above, +8.6%)
+    Chandelier stop            252.92  (price is above, +8.6%)
     200-day SMA                240.82  (price is above, +14.1%)
     50-day SMA                 237.89  (price is above, +15.5%)
 ```
@@ -250,7 +250,7 @@ CEG  REDUCE  (score 7/15, close 263.50 on 2026-12-03)
   Levels to watch:
     200-day SMA                276.20  (price is below, -4.6%)
     50-day SMA                 263.85  (price is below, -0.1%)
-    Chandelier stop            246.74  (price is above, +6.8%)
+    Chandelier stop            246.73  (price is above, +6.8%)
 ```
 
 ```
@@ -266,7 +266,7 @@ VST  REDUCE  (score 8/15, close 133.72 on 2026-12-03)
   Levels to watch:
     200-day SMA                149.54  (price is below, -10.6%)
     50-day SMA                 138.48  (price is below, -3.4%)
-    Chandelier stop            123.09  (price is above, +8.6%)
+    Chandelier stop            123.08  (price is above, +8.6%)
 ```
 
 ```
@@ -308,7 +308,7 @@ BE  WATCH  (score 4/15, close 227.18 on 2026-12-03)
   Levels to watch:
     200-day SMA                225.54  (price is above, +0.7%)
     50-day SMA                 221.13  (price is above, +2.7%)
-    Chandelier stop            169.91  (price is above, +33.7%)
+    Chandelier stop            169.92  (price is above, +33.7%)
 ```
 
 ## 3. Which sell signals actually work? (event study)
@@ -579,9 +579,9 @@ Forecast for the next session:
   P(up) | Logistic regression      57.7%
   P(up) | Gradient boosting        49.4%
   P(up) | historical base rate     51.9%
-  expected return (ridge)          +0.50%
-  80% range low                    -11.56%
-  80% range high                   +14.20%
+  expected return (ridge)          +0.49%
+  80% range low                    -11.57%
+  80% range high                   +14.19%
   daily volatility                 +9.97%
 ```
 
@@ -597,13 +597,13 @@ Walk-forward test on 550 unseen days (2024-09-24 to 2026-12-02).
 |---|---|---|---|---|---|---|---|
 | Majority class (baseline) | 0.511 | 0.529 | 0.815 | 0.488 | 0.25 | 1.046 | 1.105 |
 | Logistic regression | 0.475 | 0.529 | 0.995 | 0.484 | 0.257 | 0.224 | 1.105 |
-| Gradient boosting | 0.491 | 0.529 | 0.967 | 0.5 | 0.264 | 0.219 | 1.105 |
+| Gradient boosting | 0.489 | 0.529 | 0.973 | 0.498 | 0.265 | 0.17 | 1.105 |
 
 | model | RMSE (bps) | R2 out-of-sample vs zero | direction hit rate | DM p (beats zero) |
 |---|---|---|---|---|
 | Zero / random walk (baseline) | 417.3 | 0.0 |  |  |
 | Ridge regression | 421.5 | -0.0202 | 0.489 | 0.855 |
-| Gradient boosting | 425.6 | -0.0398 | 0.495 | 0.969 |
+| Gradient boosting | 425.5 | -0.0392 | 0.491 | 0.969 |
 
 Forecast for the next session:
 
@@ -611,13 +611,13 @@ Forecast for the next session:
   P(up) | Logistic regression      50.0%
   P(up) | Gradient boosting        40.1%
   P(up) | historical base rate     51.7%
-  expected return (ridge)          -0.05%
+  expected return (ridge)          -0.06%
   80% range low                    -10.17%
   80% range high                   +11.20%
   daily volatility                 +8.33%
 ```
 
-Best out-of-sample AUC **0.500**; smallest p-value against a naive baseline 0.855, before correcting for the four models tested here and the other stocks (the corrected count is in the summary).
+Best out-of-sample AUC **0.498**; smallest p-value against a naive baseline 0.855, before correcting for the four models tested here and the other stocks (the corrected count is in the summary).
 
 ![AMD feature effects](forecast_AMD.png)
 
@@ -635,17 +635,17 @@ Walk-forward test on 550 unseen days (2024-09-24 to 2026-12-02).
 |---|---|---|---|---|
 | Zero / random walk (baseline) | 309.3 | 0.0 |  |  |
 | Ridge regression | 310.1 | -0.0047 | 0.515 | 0.557 |
-| Gradient boosting | 314.1 | -0.0311 | 0.525 | 0.74 |
+| Gradient boosting | 314.5 | -0.0337 | 0.525 | 0.753 |
 
 Forecast for the next session:
 
 ```
   P(up) | Logistic regression      48.2%
-  P(up) | Gradient boosting        52.4%
+  P(up) | Gradient boosting        52.1%
   P(up) | historical base rate     53.4%
   expected return (ridge)          -0.32%
   80% range low                    -9.87%
-  80% range high                   +10.23%
+  80% range high                   +10.24%
   daily volatility                 +7.86%
 ```
 
@@ -661,19 +661,19 @@ Walk-forward test on 550 unseen days (2024-09-24 to 2026-12-02).
 |---|---|---|---|---|---|---|---|
 | Majority class (baseline) | 0.538 | 0.538 | 0.517 | 0.466 | 0.249 | 0.871 | 0.871 |
 | Logistic regression | 0.536 | 0.538 | 0.551 | 0.549 | 0.253 | 1.178 | 0.871 |
-| Gradient boosting | 0.538 | 0.538 | 0.517 | 0.548 | 0.26 | 0.713 | 0.871 |
+| Gradient boosting | 0.54 | 0.538 | 0.483 | 0.547 | 0.26 | 0.721 | 0.871 |
 
 | model | RMSE (bps) | R2 out-of-sample vs zero | direction hit rate | DM p (beats zero) |
 |---|---|---|---|---|
 | Zero / random walk (baseline) | 492.6 | 0.0 |  |  |
 | Ridge regression | 494.6 | -0.0083 | 0.56 | 0.688 |
-| Gradient boosting | 498.6 | -0.0247 | 0.511 | 0.887 |
+| Gradient boosting | 499.1 | -0.0267 | 0.504 | 0.907 |
 
 Forecast for the next session:
 
 ```
   P(up) | Logistic regression      32.6%
-  P(up) | Gradient boosting        34.4%
+  P(up) | Gradient boosting        36.1%
   P(up) | historical base rate     52.7%
   expected return (ridge)          -0.87%
   80% range low                    -10.72%
@@ -681,7 +681,7 @@ Forecast for the next session:
   daily volatility                 +8.17%
 ```
 
-Best out-of-sample AUC **0.549**; smallest p-value against a naive baseline 0.517, before correcting for the four models tested here and the other stocks (the corrected count is in the summary).
+Best out-of-sample AUC **0.549**; smallest p-value against a naive baseline 0.483, before correcting for the four models tested here and the other stocks (the corrected count is in the summary).
 
 ![MRVL feature effects](forecast_MRVL.png)
 
@@ -693,13 +693,13 @@ Walk-forward test on 550 unseen days (2024-09-24 to 2026-12-02).
 |---|---|---|---|---|---|---|---|
 | Majority class (baseline) | 0.515 | 0.515 | 0.517 | 0.501 | 0.251 | 0.965 | 0.966 |
 | Logistic regression | 0.549 | 0.515 | 0.057 | 0.537 | 0.253 | 0.316 | 0.966 |
-| Gradient boosting | 0.522 | 0.515 | 0.383 | 0.541 | 0.26 | 0.568 | 0.966 |
+| Gradient boosting | 0.522 | 0.515 | 0.383 | 0.541 | 0.26 | 0.584 | 0.966 |
 
 | model | RMSE (bps) | R2 out-of-sample vs zero | direction hit rate | DM p (beats zero) |
 |---|---|---|---|---|
 | Zero / random walk (baseline) | 205.3 | 0.0 |  |  |
 | Ridge regression | 208.0 | -0.0257 | 0.511 | 0.975 |
-| Gradient boosting | 211.6 | -0.062 | 0.493 | 0.995 |
+| Gradient boosting | 211.3 | -0.0587 | 0.496 | 0.993 |
 
 Forecast for the next session:
 
@@ -736,12 +736,12 @@ Walk-forward test on 550 unseen days (2024-09-24 to 2026-12-02).
 Forecast for the next session:
 
 ```
-  P(up) | Logistic regression      44.1%
+  P(up) | Logistic regression      44.3%
   P(up) | Gradient boosting        26.2%
   P(up) | historical base rate     48.9%
-  expected return (ridge)          -0.71%
-  80% range low                    -5.69%
-  80% range high                   +4.53%
+  expected return (ridge)          -0.70%
+  80% range low                    -5.68%
+  80% range high                   +4.54%
   daily volatility                 +4.02%
 ```
 
@@ -757,27 +757,27 @@ Walk-forward test on 550 unseen days (2024-09-24 to 2026-12-02).
 |---|---|---|---|---|---|---|---|
 | Majority class (baseline) | 0.524 | 0.524 | 0.517 | 0.474 | 0.25 | 0.328 | 0.328 |
 | Logistic regression | 0.516 | 0.524 | 0.65 | 0.525 | 0.254 | 0.446 | 0.328 |
-| Gradient boosting | 0.551 | 0.524 | 0.108 | 0.547 | 0.255 | 0.837 | 0.328 |
+| Gradient boosting | 0.553 | 0.524 | 0.093 | 0.549 | 0.255 | 0.895 | 0.328 |
 
 | model | RMSE (bps) | R2 out-of-sample vs zero | direction hit rate | DM p (beats zero) |
 |---|---|---|---|---|
 | Zero / random walk (baseline) | 252.6 | 0.0 |  |  |
 | Ridge regression | 254.2 | -0.0127 | 0.525 | 0.741 |
-| Gradient boosting | 259.3 | -0.0533 | 0.529 | 0.973 |
+| Gradient boosting | 259.4 | -0.054 | 0.531 | 0.975 |
 
 Forecast for the next session:
 
 ```
-  P(up) | Logistic regression      49.4%
+  P(up) | Logistic regression      49.3%
   P(up) | Gradient boosting        52.7%
   P(up) | historical base rate     54.1%
-  expected return (ridge)          -0.11%
+  expected return (ridge)          -0.10%
   80% range low                    -5.75%
   80% range high                   +5.88%
   daily volatility                 +4.54%
 ```
 
-Best out-of-sample AUC **0.547**; smallest p-value against a naive baseline 0.108, before correcting for the four models tested here and the other stocks (the corrected count is in the summary).
+Best out-of-sample AUC **0.549**; smallest p-value against a naive baseline 0.093, before correcting for the four models tested here and the other stocks (the corrected count is in the summary).
 
 ![ETN feature effects](forecast_ETN.png)
 
@@ -789,27 +789,27 @@ Walk-forward test on 550 unseen days (2024-09-24 to 2026-12-02).
 |---|---|---|---|---|---|---|---|
 | Majority class (baseline) | 0.502 | 0.502 | 0.517 | 0.445 | 0.25 | 0.689 | 0.689 |
 | Logistic regression | 0.505 | 0.502 | 0.449 | 0.503 | 0.254 | 0.816 | 0.689 |
-| Gradient boosting | 0.525 | 0.502 | 0.143 | 0.527 | 0.264 | 0.677 | 0.689 |
+| Gradient boosting | 0.529 | 0.502 | 0.108 | 0.526 | 0.264 | 0.732 | 0.689 |
 
 | model | RMSE (bps) | R2 out-of-sample vs zero | direction hit rate | DM p (beats zero) |
 |---|---|---|---|---|
 | Zero / random walk (baseline) | 370.7 | 0.0 |  |  |
 | Ridge regression | 375.6 | -0.0268 | 0.505 | 0.961 |
-| Gradient boosting | 379.0 | -0.0454 | 0.511 | 0.956 |
+| Gradient boosting | 379.5 | -0.0482 | 0.513 | 0.964 |
 
 Forecast for the next session:
 
 ```
-  P(up) | Logistic regression      49.9%
-  P(up) | Gradient boosting        48.7%
+  P(up) | Logistic regression      50.6%
+  P(up) | Gradient boosting        47.4%
   P(up) | historical base rate     50.9%
-  expected return (ridge)          +0.57%
-  80% range low                    -5.31%
-  80% range high                   +6.80%
+  expected return (ridge)          +0.62%
+  80% range low                    -5.26%
+  80% range high                   +6.86%
   daily volatility                 +4.70%
 ```
 
-Best out-of-sample AUC **0.527**; smallest p-value against a naive baseline 0.143, before correcting for the four models tested here and the other stocks (the corrected count is in the summary).
+Best out-of-sample AUC **0.526**; smallest p-value against a naive baseline 0.108, before correcting for the four models tested here and the other stocks (the corrected count is in the summary).
 
 ![TSLA feature effects](forecast_TSLA.png)
 
@@ -832,7 +832,7 @@ Walk-forward test on 550 unseen days (2024-09-24 to 2026-12-02).
 Forecast for the next session:
 
 ```
-  P(up) | Logistic regression      52.4%
+  P(up) | Logistic regression      52.3%
   P(up) | Gradient boosting        44.8%
   P(up) | historical base rate     51.3%
   expected return (ridge)          +0.25%
@@ -859,7 +859,7 @@ Walk-forward test on 550 unseen days (2024-09-24 to 2026-12-02).
 |---|---|---|---|---|
 | Zero / random walk (baseline) | 257.7 | 0.0 |  |  |
 | Ridge regression | 259.8 | -0.0164 | 0.536 | 0.905 |
-| Gradient boosting | 261.7 | -0.0312 | 0.513 | 0.972 |
+| Gradient boosting | 261.6 | -0.0301 | 0.513 | 0.966 |
 
 Forecast for the next session:
 
@@ -885,13 +885,13 @@ Walk-forward test on 223 unseen days (2026-01-14 to 2026-12-02).
 |---|---|---|---|---|---|---|---|
 | Majority class (baseline) | 0.534 | 0.534 | 0.527 | 0.468 | 0.249 | 0.829 | 0.83 |
 | Logistic regression | 0.502 | 0.534 | 0.843 | 0.504 | 0.258 | 0.49 | 0.83 |
-| Gradient boosting | 0.525 | 0.534 | 0.632 | 0.52 | 0.272 | 0.975 | 0.83 |
+| Gradient boosting | 0.525 | 0.534 | 0.632 | 0.519 | 0.272 | 0.975 | 0.83 |
 
 | model | RMSE (bps) | R2 out-of-sample vs zero | direction hit rate | DM p (beats zero) |
 |---|---|---|---|---|
 | Zero / random walk (baseline) | 343.3 | 0.0 |  |  |
 | Ridge regression | 350.1 | -0.0401 | 0.538 | 0.812 |
-| Gradient boosting | 360.9 | -0.1053 | 0.52 | 0.966 |
+| Gradient boosting | 361.0 | -0.1058 | 0.516 | 0.966 |
 
 Forecast for the next session:
 
@@ -905,7 +905,7 @@ Forecast for the next session:
   daily volatility                 +4.83%
 ```
 
-Best out-of-sample AUC **0.520**; smallest p-value against a naive baseline 0.632, before correcting for the four models tested here and the other stocks (the corrected count is in the summary).
+Best out-of-sample AUC **0.519**; smallest p-value against a naive baseline 0.632, before correcting for the four models tested here and the other stocks (the corrected count is in the summary).
 
 ![GEV feature effects](forecast_GEV.png)
 
@@ -928,7 +928,7 @@ Walk-forward test on 520 unseen days (2024-11-05 to 2026-12-02).
 Forecast for the next session:
 
 ```
-  P(up) | Logistic regression      49.6%
+  P(up) | Logistic regression      49.5%
   P(up) | Gradient boosting        63.0%
   P(up) | historical base rate     52.1%
   expected return (ridge)          -0.14%
@@ -949,13 +949,13 @@ Walk-forward test on 550 unseen days (2024-09-24 to 2026-12-02).
 |---|---|---|---|---|---|---|---|
 | Majority class (baseline) | 0.507 | 0.507 | 0.517 | 0.492 | 0.251 | 0.45 | 0.45 |
 | Logistic regression | 0.505 | 0.507 | 0.551 | 0.495 | 0.258 | 1.0 | 0.45 |
-| Gradient boosting | 0.525 | 0.507 | 0.209 | 0.54 | 0.263 | 1.108 | 0.45 |
+| Gradient boosting | 0.529 | 0.507 | 0.163 | 0.54 | 0.263 | 1.215 | 0.45 |
 
 | model | RMSE (bps) | R2 out-of-sample vs zero | direction hit rate | DM p (beats zero) |
 |---|---|---|---|---|
 | Zero / random walk (baseline) | 388.1 | 0.0 |  |  |
 | Ridge regression | 389.5 | -0.007 | 0.496 | 0.636 |
-| Gradient boosting | 400.3 | -0.0636 | 0.493 | 0.989 |
+| Gradient boosting | 400.3 | -0.0638 | 0.496 | 0.989 |
 
 Forecast for the next session:
 
@@ -969,7 +969,7 @@ Forecast for the next session:
   daily volatility                 +5.37%
 ```
 
-Best out-of-sample AUC **0.540**; smallest p-value against a naive baseline 0.209, before correcting for the four models tested here and the other stocks (the corrected count is in the summary).
+Best out-of-sample AUC **0.540**; smallest p-value against a naive baseline 0.163, before correcting for the four models tested here and the other stocks (the corrected count is in the summary).
 
 ![VST feature effects](forecast_VST.png)
 
@@ -981,18 +981,18 @@ Walk-forward test on 550 unseen days (2024-09-24 to 2026-12-02).
 |---|---|---|---|---|---|---|---|
 | Majority class (baseline) | 0.52 | 0.52 | 0.517 | 0.473 | 0.25 | 1.133 | 1.133 |
 | Logistic regression | 0.509 | 0.52 | 0.711 | 0.504 | 0.256 | 0.086 | 1.133 |
-| Gradient boosting | 0.509 | 0.52 | 0.711 | 0.505 | 0.267 | 0.344 | 1.133 |
+| Gradient boosting | 0.505 | 0.52 | 0.766 | 0.505 | 0.267 | 0.186 | 1.133 |
 
 | model | RMSE (bps) | R2 out-of-sample vs zero | direction hit rate | DM p (beats zero) |
 |---|---|---|---|---|
 | Zero / random walk (baseline) | 425.8 | 0.0 |  |  |
 | Ridge regression | 432.6 | -0.0319 | 0.5 | 0.978 |
-| Gradient boosting | 442.3 | -0.0788 | 0.495 | 0.999 |
+| Gradient boosting | 442.6 | -0.0803 | 0.493 | 0.999 |
 
 Forecast for the next session:
 
 ```
-  P(up) | Logistic regression      53.7%
+  P(up) | Logistic regression      53.6%
   P(up) | Gradient boosting        51.5%
   P(up) | historical base rate     52.0%
   expected return (ridge)          +0.34%
@@ -1013,13 +1013,13 @@ Walk-forward test on 550 unseen days (2024-09-24 to 2026-12-02).
 |---|---|---|---|---|---|---|---|
 | Majority class (baseline) | 0.531 | 0.531 | 0.517 | 0.463 | 0.25 | 1.008 | 1.008 |
 | Logistic regression | 0.533 | 0.531 | 0.483 | 0.53 | 0.251 | 0.995 | 1.008 |
-| Gradient boosting | 0.5 | 0.531 | 0.932 | 0.505 | 0.263 | 0.914 | 1.008 |
+| Gradient boosting | 0.502 | 0.531 | 0.921 | 0.506 | 0.263 | 0.863 | 1.008 |
 
 | model | RMSE (bps) | R2 out-of-sample vs zero | direction hit rate | DM p (beats zero) |
 |---|---|---|---|---|
 | Zero / random walk (baseline) | 274.0 | 0.0 |  |  |
 | Ridge regression | 272.8 | 0.0087 | 0.516 | 0.355 |
-| Gradient boosting | 282.0 | -0.0593 | 0.518 | 0.981 |
+| Gradient boosting | 282.4 | -0.0619 | 0.518 | 0.985 |
 
 Forecast for the next session:
 
@@ -1027,7 +1027,7 @@ Forecast for the next session:
   P(up) | Logistic regression      41.8%
   P(up) | Gradient boosting        41.8%
   P(up) | historical base rate     51.7%
-  expected return (ridge)          -0.17%
+  expected return (ridge)          -0.18%
   80% range low                    -6.99%
   80% range high                   +7.14%
   daily volatility                 +5.52%
@@ -1073,18 +1073,18 @@ Best out-of-sample AUC **0.476**; smallest p-value against a naive baseline 0.95
 
 | ticker | rank | score | passes_filters | close | momentum_12_1 | momentum_6m | volatility | off_52w_high | forward_pe | pullback_entry | breakout_trigger | stop | stop_% | shares | position_$ | max_loss_$ | filter_notes |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| V | 1 | +0.81 | True | 430.33 | +28.3% | +34.9% | +22.6% | -1.2% | 25.1 | 420.98 | 433.98 | 403.36 | -4.2% | 23 | 9682.0 | 405.0 |  |
+| V | 1 | +0.80 | True | 430.33 | +28.3% | +34.9% | +22.6% | -1.2% | 25.1 | 420.98 | 433.98 | 403.36 | -4.2% | 23 | 9682.0 | 405.0 |  |
 | LLY | 2 | +0.78 | True | 1390.95 | +35.4% | +23.9% | +29.6% | -3.6% | 27.2 | 1304.33 | 1446.39 | 1221.15 | -6.4% | 7 | 9130.0 | 582.0 |  |
-| DELL | 3 | +0.73 | True | 376.18 | +203.6% | -10.6% | +97.3% | -36.0% | 12.3 | 331.07 | 376.93 | 263.83 | -20.3% | 14 | 4635.0 | 941.0 |  |
+| DELL | 3 | +0.74 | True | 376.18 | +203.6% | -10.6% | +97.3% | -36.0% | 10.9 | 331.07 | 376.93 | 263.83 | -20.3% | 14 | 4635.0 | 941.0 |  |
 | KO | 4 | +0.73 | True | 94.85 | +36.8% | +25.7% | +17.8% | -4.1% | 26.8 | 92.56 | 99.13 | 89.05 | -3.8% | 108 | 9996.0 | 379.0 |  |
-| XOM | 5 | +0.70 | True | 161.37 | +56.9% | +7.5% | +26.4% | -13.3% | 12.9 | 157.64 | 169.86 | 150.19 | -4.7% | 63 | 9932.0 | 469.0 |  |
-| AMD | 6 | +0.69 | True | 490.43 | +124.8% | -6.3% | +92.8% | -24.5% | 27.8 | 476.89 | 586.47 | 395.97 | -17.0% | 12 | 5723.0 | 971.0 |  |
+| XOM | 5 | +0.69 | True | 161.37 | +56.9% | +7.5% | +26.4% | -13.3% | 12.9 | 157.64 | 169.86 | 150.19 | -4.7% | 63 | 9931.0 | 470.0 |  |
+| AMD | 6 | +0.69 | True | 490.43 | +124.8% | -6.3% | +92.8% | -24.5% | 27.9 | 476.89 | 586.47 | 395.96 | -17.0% | 12 | 5723.0 | 971.0 |  |
 | JNJ | 7 | +0.48 | True | 264.38 | +31.7% | +17.0% | +25.1% | -7.0% | 22.9 | 258.04 | 284.9 | 245.36 | -4.9% | 38 | 9806.0 | 482.0 |  |
-| PG | 8 | +0.47 | True | 175.15 | +14.3% | +26.2% | +20.8% | +0.0% | 23.6 | 170.49 | 175.5 | 164.85 | -3.3% | 58 | 9889.0 | 327.0 |  |
+| PG | 8 | +0.47 | True | 175.15 | +14.3% | +26.2% | +20.8% | +0.0% | 23.5 | 170.49 | 175.5 | 164.85 | -3.3% | 58 | 9889.0 | 327.0 |  |
 | AAPL | 9 | +0.44 | True | 346.85 | +16.3% | +11.6% | +22.0% | -3.3% | 32.8 | 344.32 | 359.26 | 329.15 | -4.4% | 29 | 9985.0 | 440.0 |  |
 | MSFT | 10 | +0.42 | True | 467.11 | +7.0% | +9.5% | +27.9% | -15.8% | 19.3 | 451.87 | 545.22 | 421.4 | -6.7% | 22 | 9941.0 | 670.0 |  |
-| LIN | 11 | +0.31 | True | 528.14 | +26.8% | +4.4% | +16.9% | -3.1% | 27.0 | 520.69 | 533.68 | 501.53 | -3.7% | 19 | 9893.0 | 364.0 |  |
-| COST | 12 | +0.20 | True | 1095.26 | +11.2% | +16.2% | +18.9% | -0.2% | 43.7 | 1069.19 | 1100.01 | 1032.97 | -3.4% | 9 | 9623.0 | 326.0 |  |
+| LIN | 11 | +0.31 | True | 528.14 | +26.8% | +4.7% | +17.0% | -2.8% | 27.0 | 519.18 | 532.04 | 500.07 | -3.7% | 19 | 9864.0 | 363.0 |  |
+| COST | 12 | +0.21 | True | 1095.26 | +11.2% | +16.2% | +18.9% | -0.2% | 43.7 | 1069.19 | 1100.01 | 1032.97 | -3.4% | 9 | 9623.0 | 326.0 |  |
 | BE | 13 | +0.12 | True | 227.18 | +103.8% | -22.0% | +117.8% | -34.3% | 42.4 | 221.13 | 227.67 | 178.32 | -19.4% | 23 | 5086.0 | 985.0 |  |
 | AMT | 14 | +0.07 | True | 181.78 | +10.9% | -4.3% | +30.3% | -6.7% | 26.0 | 180.75 | 194.38 | 171.84 | -4.9% | 55 | 9941.0 | 490.0 |  |
 | NEE | 15 | +0.04 | True | 87.44 | +1.9% | +4.3% | +20.7% | -8.7% | 20.0 | 85.09 | 87.78 | 82.07 | -3.5% | 117 | 9955.0 | 353.0 |  |
