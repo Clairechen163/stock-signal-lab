@@ -1,4 +1,4 @@
-# After-hours board, 18:48 ET on 2026-12-08
+# After-hours board, 19:39 ET on 2026-12-08
 
 > Educational research code, not investment advice. Past results do not predict future returns.
 
@@ -6,24 +6,24 @@ The board's rules with each stock's latest trade standing in for today's close; 
 
 | ticker | label now | board at close | close | latest | change | pullback entry | breakout | stop | session | what the move changes |
 |---|---|---|---|---|---|---|---|---|---|---|
-| AMZN | BUY | BUY | 259.43 | 258.33 | -0.4% | 258.83 | 271.41 | 240.80 | after-hours |  |
-| IBM | BUY | BUY | 286.19 | 285.23 | -0.3% | 246.96 | 286.76 | 227.89 | after-hours |  |
-| SPCX | AVOID* | AVOID* | 135.12 | 133.50 | -1.2% |  |  |  | after-hours |  |
-| SKHY | AVOID* | AVOID* | 127.75 | 127.32 | -0.3% |  |  |  | after-hours |  |
-| AMD | REDUCE | REDUCE | 418.96 | 415.60 | -0.8% |  |  |  | after-hours |  |
-| DELL | REDUCE | REDUCE | 341.99 | 337.51 | -1.3% |  |  |  | after-hours |  |
-| TSM | REDUCE | REDUCE | 337.64 | 337.09 | -0.2% |  |  |  | after-hours |  |
-| ETN | REDUCE | REDUCE | 329.02 | 326.65 | -0.7% |  |  |  | after-hours |  |
-| GEV | REDUCE | REDUCE | 739.55 | 735.00 | -0.6% |  |  |  | after-hours |  |
-| GOOG | REDUCE | REDUCE | 280.06 | 279.70 | -0.1% |  |  |  | after-hours |  |
-| VST | REDUCE | REDUCE | 131.05 | 130.90 | -0.1% |  |  |  | after-hours |  |
-| MRVL | REDUCE | REDUCE | 146.79 | 145.53 | -0.9% |  |  |  | after-hours |  |
-| BE | REDUCE | REDUCE | 188.74 | 184.50 | -2.2% |  |  |  | after-hours |  |
-| ALAB | REDUCE | REDUCE | 181.20 | 179.10 | -1.2% |  |  |  | after-hours |  |
-| TSLA | SELL | SELL | 364.70 | 361.66 | -0.8% |  |  |  | after-hours |  |
+| AMZN | BUY | BUY | 259.43 | 259.25 | -0.1% | 258.83 | 271.41 | 240.80 | after-hours |  |
+| IBM | BUY | BUY | 286.19 | 285.25 | -0.3% | 246.96 | 286.76 | 227.89 | after-hours |  |
+| SPCX | AVOID* | AVOID* | 135.12 | 134.27 | -0.6% |  |  |  | after-hours |  |
+| SKHY | AVOID* | AVOID* | 127.75 | 128.11 | +0.3% |  |  |  | after-hours |  |
+| AMD | REDUCE | REDUCE | 418.96 | 417.91 | -0.3% |  |  |  | after-hours |  |
+| DELL | REDUCE | REDUCE | 341.99 | 340.00 | -0.6% |  |  |  | after-hours |  |
+| TSM | REDUCE | REDUCE | 337.64 | 338.40 | +0.2% |  |  |  | after-hours |  |
+| ETN | REDUCE | REDUCE | 329.02 | 327.02 | -0.6% |  |  |  | after-hours |  |
+| GEV | REDUCE | REDUCE | 739.55 | 734.31 | -0.7% |  |  |  | after-hours |  |
+| GOOG | REDUCE | REDUCE | 280.06 | 280.25 | +0.1% |  |  |  | after-hours |  |
+| VST | REDUCE | REDUCE | 131.05 | 130.50 | -0.4% |  |  |  | after-hours |  |
+| MRVL | REDUCE | REDUCE | 146.79 | 146.27 | -0.4% |  |  |  | after-hours |  |
+| BE | REDUCE | REDUCE | 188.74 | 186.31 | -1.3% |  |  |  | after-hours |  |
+| ALAB | REDUCE | REDUCE | 181.20 | 179.73 | -0.8% |  |  |  | after-hours |  |
+| TSLA | SELL | SELL | 364.70 | 361.45 | -0.9% |  |  |  | after-hours |  |
 | CEG | SELL | SELL | 240.12 | 239.10 | -0.4% |  |  |  | after-hours |  |
-| NVDA | SELL | SELL | 129.86 | 129.76 | -0.1% |  |  |  | after-hours |  |
-| FSLR | SELL | SELL | 145.04 | 144.90 | -0.1% |  |  |  | after-hours |  |
+| NVDA | SELL | SELL | 129.86 | 130.48 | +0.5% |  |  |  | after-hours |  |
+| FSLR | SELL | SELL | 145.04 | 145.00 | -0.0% |  |  |  | after-hours |  |
 
 ## Does deciding before the open help?
 
