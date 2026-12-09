@@ -22,3 +22,4 @@ as_of,watchlist,event_tests,event_significant,backtest_tests,backtest_better,bac
 2026-12-03,ALAB;AMD;NVDA;MRVL;GOOG;FSLR;SKHY;ETN;TSLA;SPCX;AMZN;IBM;GEV;CEG;VST;DELL;TSM;BE,33,below_sma50 (5d);below_sma50 (21d);below_sma200 (21d),96,1,5,False,64,0,0.5225,not distinguishable,not distinguishable,none
 2026-12-04,ALAB;AMD;NVDA;MRVL;GOOG;FSLR;SKHY;ETN;TSLA;SPCX;AMZN;IBM;GEV;CEG;VST;DELL;TSM;BE,33,below_sma200 (21d),96,1,5,False,64,0,0.5255,not distinguishable,not distinguishable,none
 2026-12-07,ALAB;AMD;NVDA;MRVL;GOOG;FSLR;SKHY;ETN;TSLA;SPCX;AMZN;IBM;GEV;CEG;VST;DELL;TSM;BE,33,,96,1,6,False,64,0,0.531,not distinguishable,not distinguishable,none
+2026-12-08,ALAB;AMD;NVDA;MRVL;GOOG;FSLR;SKHY;ETN;TSLA;SPCX;AMZN;IBM;GEV;CEG;VST;DELL;TSM;BE,33,,96,1,6,False,64,0,0.5315,not distinguishable,not distinguishable,none
