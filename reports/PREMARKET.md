@@ -1,4 +1,4 @@
-# Pre-market board, 05:21 ET on 2026-12-15
+# Pre-market board, 06:22 ET on 2026-12-15
 
 > Educational research code, not investment advice. Past results do not predict future returns.
 
@@ -6,24 +6,24 @@ The board's rules with each stock's latest trade standing in for today's close; 
 
 | ticker | label now | board at close | close | latest | change | pullback entry | breakout | stop | session | what the move changes |
 |---|---|---|---|---|---|---|---|---|---|---|
-| IBM | BUY | BUY | 270.75 | 272.20 | +0.5% | 254.62 | 286.76 | 236.15 | pre-market |  |
-| AMZN | WATCH | WATCH | 253.28 | 254.07 | +0.3% | 246.14 | 268.28 | 230.29 | pre-market |  |
-| SPCX | WATCH* | WATCH* | 146.95 | 145.66 | -0.9% | 142.89 | 147.24 | 128.49 | pre-market |  |
-| SKHY | AVOID* | AVOID* | 124.14 | 122.38 | -1.4% |  |  |  | pre-market |  |
-| AMD | REDUCE | REDUCE | 408.50 | 411.80 | +0.8% |  |  |  | pre-market |  |
-| DELL | REDUCE | REDUCE | 298.61 | 303.00 | +1.5% |  |  |  | pre-market |  |
+| IBM | BUY | BUY | 270.75 | 272.56 | +0.7% | 254.63 | 286.76 | 236.12 | pre-market |  |
+| AMZN | WATCH | WATCH | 253.28 | 254.13 | +0.3% | 246.20 | 268.28 | 230.34 | pre-market |  |
+| SPCX | WATCH* | WATCH* | 146.95 | 145.76 | -0.8% | 142.89 | 147.24 | 128.51 | pre-market |  |
+| SKHY | AVOID* | AVOID* | 124.14 | 122.03 | -1.7% |  |  |  | pre-market |  |
+| AMD | REDUCE | REDUCE | 408.50 | 410.62 | +0.5% |  |  |  | pre-market |  |
+| DELL | REDUCE | REDUCE | 298.61 | 300.88 | +0.8% |  |  |  | pre-market |  |
 | VST | REDUCE | REDUCE | 127.60 | 128.90 | +1.0% |  |  |  | pre-market |  |
-| MRVL | REDUCE | REDUCE | 147.51 | 149.58 | +1.4% |  |  |  | pre-market |  |
-| ALAB | REDUCE | REDUCE | 184.34 | 187.86 | +1.9% |  |  |  | pre-market |  |
-| TSLA | SELL | SELL | 362.57 | 364.50 | +0.5% |  |  |  | pre-market |  |
-| TSM | SELL | SELL | 323.20 | 320.65 | -0.8% |  |  |  | pre-market |  |
-| ETN | SELL | SELL | 317.45 | 315.00 | -0.8% |  |  |  | pre-market |  |
-| CEG | SELL | SELL | 235.70 | 237.00 | +0.6% |  |  |  | after-hours |  |
-| GOOG | SELL | SELL | 263.04 | 264.29 | +0.5% |  |  |  | pre-market |  |
-| GEV | SELL | SELL | 703.58 | 710.80 | +1.0% |  |  |  | pre-market |  |
-| BE | SELL | SELL | 176.65 | 177.35 | +0.4% |  |  |  | pre-market |  |
-| NVDA | SELL | SELL | 123.62 | 123.90 | +0.2% |  |  |  | pre-market |  |
-| FSLR | SELL | SELL | 143.36 | 144.25 | +0.6% |  |  |  | after-hours |  |
+| MRVL | REDUCE | REDUCE | 147.51 | 149.40 | +1.3% |  |  |  | pre-market |  |
+| ALAB | REDUCE | REDUCE | 184.34 | 186.52 | +1.2% |  |  |  | pre-market |  |
+| TSLA | SELL | SELL | 362.57 | 369.37 | +1.9% |  |  |  | pre-market |  |
+| TSM | SELL | SELL | 323.20 | 320.80 | -0.7% |  |  |  | pre-market |  |
+| ETN | SELL | SELL | 317.45 | 316.00 | -0.5% |  |  |  | pre-market |  |
+| CEG | SELL | SELL | 235.70 | 235.63 | -0.0% |  |  |  | pre-market |  |
+| GOOG | SELL | SELL | 263.04 | 264.15 | +0.4% |  |  |  | pre-market |  |
+| GEV | SELL | SELL | 703.58 | 710.00 | +0.9% |  |  |  | pre-market |  |
+| BE | SELL | SELL | 176.65 | 177.12 | +0.3% |  |  |  | pre-market |  |
+| NVDA | SELL | SELL | 123.62 | 123.49 | -0.1% |  |  |  | pre-market |  |
+| FSLR | SELL | SELL | 143.36 | 145.49 | +1.5% |  |  |  | pre-market |  |
 
 ## Does deciding before the open help?
 
