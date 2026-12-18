@@ -1,5 +1,5 @@
 # stocklab report
-Generated 2026-12-17 | data source: `yahoo` | history: 5 years | watchlist: ALAB, AMD, NVDA, MRVL, GOOG, FSLR, SKHY, ETN, TSLA, SPCX, AMZN, IBM, GEV, CEG, VST, DELL, TSM, BE
+Generated 2026-12-18 | data source: `yahoo` | history: 5 years | watchlist: ALAB, AMD, NVDA, MRVL, GOOG, FSLR, SKHY, ETN, TSLA, SPCX, AMZN, IBM, GEV, CEG, VST, DELL, TSM, BE
 
 > Educational research code, not investment advice. Past results do not predict future returns.
 
@@ -30,26 +30,26 @@ Data as of the 2026-12-16 close. `*` = provisional (under 200 trading days of hi
 
 ![Board label each week](board_history.png)
 
-**Trading the labels** (2022-03-15 to 2026-12-16): buy on BUY, exit on SELL, REDUCE or AVOID, reviewed weekly with next-day execution and 5 bp costs.
+**Trading the labels** (2022-03-16 to 2026-12-16): buy on BUY, exit on SELL, REDUCE or AVOID, reviewed weekly with next-day execution and 5 bp costs.
 
 | strategy | CAGR | Volatility | Sharpe | Max drawdown | Time invested | Avg holdings |
 |---|---|---|---|---|---|---|
-| Board strategy | +33.4% | 34.4% | 1.01 | -47.9% | 99% | 6.7 |
-| Equal-weight watchlist | +42.5% | 35.1% | 1.19 | -36.8% | 100% | 15.1 |
-| SPY (buy & hold) | +11.9% | 17.3% | 0.73 | -22.1% |  |  |
+| Board strategy | +32.6% | 34.2% | 1.00 | -39.1% | 98% | 6.5 |
+| Equal-weight watchlist | +42.4% | 35.1% | 1.18 | -36.8% | 100% | 15.1 |
+| SPY (buy & hold) | +11.6% | 17.3% | 0.72 | -22.1% |  |  |
 
-Sharpe difference vs equal weight: -0.17, 95% block-bootstrap CI [-0.69, +0.31].
+Sharpe difference vs equal weight: -0.18, 95% block-bootstrap CI [-0.63, +0.23].
 
 Forward 21-day return after each label, relative to the watchlist average on the same date (sampled every 21 days, t-test across dates):
 
 | label | observations | dates | mean 21d excess return | hit rate | p_value |
 |---|---|---|---|---|---|
-| BUY | 240 | 51 | +0.3% | 59% | 0.74 |
-| HOLD | 121 | 41 | -1.4% | 41% | 0.35 |
-| WATCH | 184 | 53 | +1.6% | 55% | 0.35 |
-| AVOID | 34 | 20 | +2.4% | 55% | 0.37 |
-| REDUCE | 179 | 51 | -1.8% | 43% | 0.16 |
-| SELL | 85 | 37 | -1.3% | 43% | 0.58 |
+| BUY | 239 | 51 | +0.7% | 53% | 0.56 |
+| HOLD | 115 | 41 | -0.5% | 46% | 0.77 |
+| WATCH | 185 | 52 | +1.6% | 54% | 0.17 |
+| AVOID | 45 | 23 | +1.5% | 48% | 0.43 |
+| REDUCE | 175 | 52 | -1.5% | 38% | 0.28 |
+| SELL | 84 | 36 | -2.7% | 47% | 0.13 |
 
 ![Board strategy vs holding](board_equity.png)
 
@@ -329,39 +329,39 @@ Panel: 46 stocks, 5 years. Null hypothesis: returns after a signal look like ret
 
 | rule | horizon | events | mean_after_signal | mean_random_days | difference | p_value | q_value | drop10_after_signal | drop10_base_rate | verdict |
 |---|---|---|---|---|---|---|---|---|---|---|
-| below_sma50 | 5d | 1084 | +0.05% | +0.67% | -0.63% | 0.000 | 0.016 | 40% | 36% | useful |
-| below_sma50 | 21d | 1074 | +2.17% | +3.00% | -0.83% | 0.015 | 0.085 | 40% | 36% | useful |
-| below_sma50 | 63d | 1021 | +8.10% | +9.89% | -1.79% | 0.012 | 0.082 | 40% | 36% | useful |
-| below_sma200 | 5d | 534 | -0.05% | +0.62% | -0.67% | 0.005 | 0.060 | 37% | 36% | useful |
-| below_sma200 | 21d | 522 | +1.48% | +2.75% | -1.27% | 0.011 | 0.082 | 37% | 36% | useful |
-| below_sma200 | 63d | 486 | +9.09% | +8.84% | +0.25% | 0.596 | 0.990 | 37% | 36% | no edge |
-| death_cross | 5d | 159 | -1.00% | +0.67% | -1.67% | 0.001 | 0.016 | 37% | 36% | useful |
-| death_cross | 21d | 152 | +2.18% | +2.87% | -0.69% | 0.259 | 0.709 | 37% | 36% | weak (not significant) |
-| death_cross | 63d | 139 | +14.22% | +9.43% | +4.80% | 0.976 | 1.000 | 37% | 36% | no edge |
-| rsi_divergence | 5d | 506 | +0.42% | +0.76% | -0.34% | 0.114 | 0.418 | 37% | 36% | weak (not significant) |
-| rsi_divergence | 21d | 503 | +3.10% | +3.38% | -0.28% | 0.311 | 0.709 | 37% | 36% | weak (not significant) |
-| rsi_divergence | 63d | 491 | +10.70% | +11.25% | -0.56% | 0.322 | 0.709 | 37% | 36% | weak (not significant) |
-| rsi_rollover | 5d | 648 | +1.83% | +0.74% | +1.10% | 1.000 | 1.000 | 33% | 36% | no edge |
-| rsi_rollover | 21d | 644 | +3.67% | +3.27% | +0.39% | 0.776 | 0.990 | 33% | 36% | no edge |
-| rsi_rollover | 63d | 624 | +10.35% | +11.10% | -0.76% | 0.237 | 0.709 | 33% | 36% | weak (not significant) |
-| macd_bearish | 5d | 1629 | +0.77% | +0.70% | +0.07% | 0.685 | 0.990 | 36% | 36% | no edge |
-| macd_bearish | 21d | 1596 | +3.36% | +3.12% | +0.24% | 0.772 | 0.990 | 36% | 36% | no edge |
-| macd_bearish | 63d | 1533 | +10.75% | +10.43% | +0.32% | 0.685 | 0.990 | 36% | 36% | no edge |
-| distribution_cluster | 5d | 1059 | +0.99% | +0.71% | +0.28% | 0.936 | 1.000 | 36% | 36% | no edge |
-| distribution_cluster | 21d | 1051 | +2.39% | +3.16% | -0.77% | 0.027 | 0.130 | 36% | 36% | weak (not significant) |
-| distribution_cluster | 63d | 1006 | +9.82% | +10.58% | -0.76% | 0.185 | 0.610 | 36% | 36% | weak (not significant) |
-| high_volume_breakdown | 5d | 770 | +1.21% | +0.69% | +0.52% | 0.991 | 1.000 | 35% | 36% | no edge |
-| high_volume_breakdown | 21d | 740 | +3.41% | +2.97% | +0.44% | 0.813 | 0.993 | 35% | 36% | no edge |
-| high_volume_breakdown | 63d | 686 | +12.43% | +9.85% | +2.58% | 0.994 | 1.000 | 35% | 36% | no edge |
-| drawdown_20 | 5d | 407 | +0.93% | +0.82% | +0.12% | 0.631 | 0.990 | 51% | 36% | no edge |
-| drawdown_20 | 21d | 403 | +2.55% | +3.66% | -1.11% | 0.072 | 0.299 | 51% | 36% | weak (not significant) |
-| drawdown_20 | 63d | 379 | +13.22% | +12.43% | +0.78% | 0.686 | 0.990 | 51% | 36% | no edge |
-| volatility_spike | 5d | 357 | +1.01% | +0.74% | +0.26% | 0.778 | 0.990 | 47% | 36% | no edge |
-| volatility_spike | 21d | 347 | +2.88% | +3.27% | -0.40% | 0.301 | 0.709 | 47% | 36% | weak (not significant) |
-| volatility_spike | 63d | 325 | +10.74% | +10.99% | -0.24% | 0.444 | 0.915 | 47% | 36% | weak (not significant) |
-| chandelier_stop | 5d | 1363 | +0.70% | +0.70% | -0.00% | 0.488 | 0.948 | 37% | 36% | weak (not significant) |
-| chandelier_stop | 21d | 1339 | +3.42% | +3.14% | +0.28% | 0.780 | 0.990 | 37% | 36% | no edge |
-| chandelier_stop | 63d | 1283 | +11.44% | +10.50% | +0.94% | 0.883 | 1.000 | 37% | 36% | no edge |
+| below_sma50 | 5d | 1083 | +0.03% | +0.69% | -0.66% | 0.000 | 0.016 | 40% | 36% | useful |
+| below_sma50 | 21d | 1073 | +2.14% | +3.01% | -0.87% | 0.013 | 0.071 | 40% | 36% | useful |
+| below_sma50 | 63d | 1020 | +8.04% | +9.93% | -1.88% | 0.010 | 0.066 | 40% | 36% | useful |
+| below_sma200 | 5d | 534 | -0.07% | +0.62% | -0.69% | 0.005 | 0.045 | 38% | 36% | useful |
+| below_sma200 | 21d | 522 | +1.42% | +2.75% | -1.33% | 0.005 | 0.045 | 38% | 36% | useful |
+| below_sma200 | 63d | 486 | +8.97% | +8.88% | +0.09% | 0.534 | 0.979 | 38% | 36% | no edge |
+| death_cross | 5d | 159 | -1.06% | +0.67% | -1.73% | 0.001 | 0.016 | 38% | 36% | useful |
+| death_cross | 21d | 152 | +1.99% | +2.87% | -0.87% | 0.202 | 0.606 | 38% | 36% | weak (not significant) |
+| death_cross | 63d | 139 | +13.90% | +9.40% | +4.50% | 0.976 | 1.000 | 38% | 36% | no edge |
+| rsi_divergence | 5d | 506 | +0.42% | +0.76% | -0.33% | 0.103 | 0.377 | 37% | 36% | weak (not significant) |
+| rsi_divergence | 21d | 503 | +3.10% | +3.37% | -0.28% | 0.330 | 0.726 | 37% | 36% | weak (not significant) |
+| rsi_divergence | 63d | 491 | +10.70% | +11.28% | -0.58% | 0.318 | 0.726 | 37% | 36% | weak (not significant) |
+| rsi_rollover | 5d | 648 | +1.83% | +0.73% | +1.10% | 1.000 | 1.000 | 33% | 36% | no edge |
+| rsi_rollover | 21d | 644 | +3.67% | +3.27% | +0.39% | 0.785 | 1.000 | 33% | 36% | no edge |
+| rsi_rollover | 63d | 624 | +10.35% | +11.12% | -0.77% | 0.231 | 0.636 | 33% | 36% | weak (not significant) |
+| macd_bearish | 5d | 1628 | +0.84% | +0.71% | +0.13% | 0.805 | 1.000 | 35% | 36% | no edge |
+| macd_bearish | 21d | 1595 | +3.44% | +3.13% | +0.31% | 0.835 | 1.000 | 35% | 36% | no edge |
+| macd_bearish | 63d | 1532 | +10.83% | +10.43% | +0.40% | 0.722 | 1.000 | 35% | 36% | no edge |
+| distribution_cluster | 5d | 1059 | +1.02% | +0.72% | +0.30% | 0.956 | 1.000 | 36% | 36% | no edge |
+| distribution_cluster | 21d | 1051 | +2.40% | +3.15% | -0.75% | 0.031 | 0.148 | 36% | 36% | weak (not significant) |
+| distribution_cluster | 63d | 1006 | +9.77% | +10.54% | -0.77% | 0.175 | 0.579 | 36% | 36% | weak (not significant) |
+| high_volume_breakdown | 5d | 770 | +1.21% | +0.68% | +0.53% | 0.991 | 1.000 | 35% | 36% | no edge |
+| high_volume_breakdown | 21d | 740 | +3.41% | +2.98% | +0.42% | 0.803 | 1.000 | 35% | 36% | no edge |
+| high_volume_breakdown | 63d | 686 | +12.43% | +9.81% | +2.62% | 0.997 | 1.000 | 35% | 36% | no edge |
+| drawdown_20 | 5d | 407 | +0.92% | +0.82% | +0.10% | 0.606 | 1.000 | 52% | 36% | no edge |
+| drawdown_20 | 21d | 403 | +2.49% | +3.69% | -1.20% | 0.061 | 0.251 | 52% | 36% | weak (not significant) |
+| drawdown_20 | 63d | 379 | +13.13% | +12.48% | +0.65% | 0.650 | 1.000 | 52% | 36% | no edge |
+| volatility_spike | 5d | 357 | +1.01% | +0.76% | +0.24% | 0.758 | 1.000 | 47% | 36% | no edge |
+| volatility_spike | 21d | 347 | +2.88% | +3.30% | -0.42% | 0.287 | 0.726 | 47% | 36% | weak (not significant) |
+| volatility_spike | 63d | 325 | +10.74% | +11.05% | -0.31% | 0.417 | 0.860 | 47% | 36% | weak (not significant) |
+| chandelier_stop | 5d | 1363 | +0.70% | +0.71% | -0.01% | 0.475 | 0.922 | 37% | 36% | weak (not significant) |
+| chandelier_stop | 21d | 1339 | +3.42% | +3.14% | +0.28% | 0.768 | 1.000 | 37% | 36% | no edge |
+| chandelier_stop | 63d | 1283 | +11.44% | +10.51% | +0.93% | 0.910 | 1.000 | 37% | 36% | no edge |
 
 **6 of 33 rule-by-horizon tests** show significantly weaker returns after the signal (q < 0.10).
 
@@ -383,113 +383,113 @@ Not included: SKHY (only 112 trading days of history, needs 452); SPCX (only 130
 | Trailing stop 20% | -11.8% | -6.3% | -69.1% | +70.1% | 0.26 | 10 | 53% | -0.42 | [-1.50, +0.60] | 0.42 |
 | Volume breakout | +91.8% | +39.8% | -55.7% | +61.6% | 0.85 | 4 | 39% | +0.16 | [-0.93, +1.22] | 0.78 |
 
-### AMD (2022-10-04 to 2026-12-16)
+### AMD (2022-10-05 to 2026-12-16)
 
 | strategy | Total return | CAGR | Max drawdown | Volatility | Sharpe | Round trips | Time in market | Sharpe vs B&H | 95% CI | p-value |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Buy & Hold | +568.6% | +57.4% | -63.0% | +59.7% | 1.06 | 0 | 100% |  |  |  |
-| 50/200 SMA cross | +326.0% | +41.4% | -39.1% | +51.0% | 0.93 | 1 | 67% | -0.12 | [-0.61, +0.37] | 0.61 |
-| Close > 50-day SMA | +147.4% | +24.2% | -49.9% | +44.0% | 0.71 | 37 | 54% | -0.35 | [-0.90, +0.18] | 0.22 |
+| Buy & Hold | +569.4% | +57.5% | -63.0% | +59.7% | 1.06 | 0 | 100% |  |  |  |
+| 50/200 SMA cross | +326.0% | +41.4% | -39.1% | +51.0% | 0.93 | 1 | 68% | -0.12 | [-0.61, +0.34] | 0.63 |
+| Close > 50-day SMA | +147.4% | +24.2% | -49.9% | +44.0% | 0.71 | 37 | 54% | -0.35 | [-0.93, +0.16] | 0.21 |
 | MACD > signal | +242.5% | +34.2% | -42.4% | +42.8% | 0.90 | 42 | 51% | -0.16 | [-0.75, +0.36] | 0.58 |
-| RSI 30/70 | +54.9% | +11.0% | -54.7% | +34.5% | 0.47 | 3 | 34% | -0.58 | [-1.50, +0.35] | 0.22 |
-| Trailing stop 20% | +187.7% | +28.7% | -58.9% | +51.6% | 0.75 | 11 | 73% | -0.31 | [-0.80, +0.13] | 0.18 |
-| Volume breakout | +161.9% | +25.9% | -36.9% | +37.2% | 0.80 | 11 | 38% | -0.25 | [-0.92, +0.39] | 0.45 |
+| RSI 30/70 | +54.9% | +11.0% | -54.7% | +34.6% | 0.47 | 3 | 34% | -0.58 | [-1.52, +0.35] | 0.21 |
+| Trailing stop 20% | +188.0% | +28.8% | -58.9% | +51.6% | 0.75 | 11 | 73% | -0.31 | [-0.80, +0.13] | 0.19 |
+| Volume breakout | +161.9% | +25.9% | -36.9% | +37.2% | 0.80 | 11 | 38% | -0.25 | [-0.91, +0.41] | 0.45 |
 
-### NVDA (2022-10-04 to 2026-12-16)
-
-| strategy | Total return | CAGR | Max drawdown | Volatility | Sharpe | Round trips | Time in market | Sharpe vs B&H | 95% CI | p-value |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Buy & Hold | +837.7% | +70.7% | -50.1% | +52.0% | 1.28 | 0 | 100% |  |  |  |
-| 50/200 SMA cross | +488.9% | +52.7% | -47.5% | +46.6% | 1.14 | 2 | 85% | -0.15 | [-0.70, +0.32] | 0.54 |
-| Close > 50-day SMA | +346.8% | +43.0% | -39.1% | +39.0% | 1.11 | 38 | 69% | -0.18 | [-0.83, +0.50] | 0.64 |
-| MACD > signal | +98.4% | +17.8% | -53.5% | +34.7% | 0.64 | 41 | 51% | -0.64 | [-1.38, +0.05] | 0.08 |
-| RSI 30/70 | -8.8% | -2.2% | -36.3% | +22.8% | 0.01 | 1 | 5% | -1.28 | [-2.41, -0.22] | 0.02 |
-| Trailing stop 20% | +787.0% | +68.4% | -36.6% | +44.8% | 1.39 | 7 | 89% | +0.10 | [-0.34, +0.56] | 0.67 |
-| Volume breakout | +211.5% | +31.2% | -19.8% | +26.3% | 1.16 | 7 | 31% | -0.12 | [-1.05, +0.73] | 0.78 |
-
-### MRVL (2022-10-04 to 2026-12-16)
+### NVDA (2022-10-05 to 2026-12-16)
 
 | strategy | Total return | CAGR | Max drawdown | Volatility | Sharpe | Round trips | Time in market | Sharpe vs B&H | 95% CI | p-value |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Buy & Hold | +233.9% | +33.4% | -61.3% | +68.6% | 0.76 | 0 | 100% |  |  |  |
-| 50/200 SMA cross | +43.5% | +9.0% | -65.2% | +59.4% | 0.44 | 3 | 70% | -0.32 | [-0.74, +0.11] | 0.14 |
-| Close > 50-day SMA | +65.8% | +12.8% | -51.5% | +52.7% | 0.49 | 36 | 58% | -0.27 | [-0.94, +0.27] | 0.37 |
-| MACD > signal | +123.7% | +21.2% | -62.5% | +50.7% | 0.63 | 43 | 52% | -0.13 | [-0.84, +0.55] | 0.73 |
-| RSI 30/70 | +65.7% | +12.8% | -32.1% | +32.7% | 0.53 | 2 | 22% | -0.23 | [-1.15, +0.74] | 0.66 |
-| Trailing stop 20% | +72.0% | +13.8% | -53.3% | +56.7% | 0.51 | 15 | 75% | -0.25 | [-0.76, +0.24] | 0.33 |
-| Volume breakout | +76.0% | +14.5% | -46.2% | +42.0% | 0.53 | 11 | 36% | -0.23 | [-1.13, +0.56] | 0.60 |
+| Buy & Hold | +843.3% | +71.0% | -50.1% | +52.0% | 1.29 | 0 | 100% |  |  |  |
+| 50/200 SMA cross | +488.9% | +52.8% | -47.5% | +46.6% | 1.14 | 2 | 85% | -0.15 | [-0.68, +0.31] | 0.52 |
+| Close > 50-day SMA | +346.8% | +43.0% | -39.1% | +39.0% | 1.11 | 38 | 69% | -0.18 | [-0.85, +0.51] | 0.64 |
+| MACD > signal | +99.6% | +18.0% | -53.5% | +34.7% | 0.65 | 41 | 51% | -0.64 | [-1.36, +0.03] | 0.08 |
+| RSI 30/70 | -8.8% | -2.2% | -36.3% | +22.8% | 0.01 | 1 | 5% | -1.28 | [-2.41, -0.27] | 0.03 |
+| Trailing stop 20% | +792.3% | +68.8% | -36.6% | +44.8% | 1.39 | 7 | 89% | +0.10 | [-0.35, +0.56] | 0.68 |
+| Volume breakout | +211.5% | +31.2% | -19.8% | +26.3% | 1.16 | 7 | 31% | -0.13 | [-1.03, +0.70] | 0.78 |
 
-### GOOG (2022-10-04 to 2026-12-16)
+### MRVL (2022-10-05 to 2026-12-16)
 
 | strategy | Total return | CAGR | Max drawdown | Volatility | Sharpe | Round trips | Time in market | Sharpe vs B&H | 95% CI | p-value |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Buy & Hold | +158.8% | +25.5% | -35.0% | +31.9% | 0.87 | 0 | 100% |  |  |  |
-| 50/200 SMA cross | +151.5% | +24.6% | -29.4% | +25.9% | 0.98 | 2 | 76% | +0.11 | [-0.43, +0.58] | 0.66 |
-| Close > 50-day SMA | +85.6% | +15.9% | -22.2% | +23.6% | 0.74 | 34 | 63% | -0.13 | [-0.82, +0.50] | 0.73 |
-| MACD > signal | +21.6% | +4.8% | -26.1% | +22.3% | 0.32 | 44 | 51% | -0.55 | [-1.21, +0.13] | 0.10 |
-| RSI 30/70 | +38.7% | +8.1% | -19.5% | +17.5% | 0.53 | 4 | 25% | -0.34 | [-1.19, +0.62] | 0.46 |
+| Buy & Hold | +236.2% | +33.6% | -61.3% | +68.6% | 0.76 | 0 | 100% |  |  |  |
+| 50/200 SMA cross | +43.5% | +9.0% | -65.2% | +59.4% | 0.44 | 3 | 70% | -0.32 | [-0.74, +0.10] | 0.13 |
+| Close > 50-day SMA | +65.8% | +12.9% | -51.5% | +52.7% | 0.49 | 36 | 58% | -0.27 | [-0.95, +0.28] | 0.36 |
+| MACD > signal | +125.3% | +21.4% | -62.5% | +50.7% | 0.63 | 43 | 52% | -0.13 | [-0.88, +0.58] | 0.72 |
+| RSI 30/70 | +65.7% | +12.8% | -32.1% | +32.7% | 0.53 | 2 | 22% | -0.23 | [-1.16, +0.75] | 0.65 |
+| Trailing stop 20% | +73.2% | +14.0% | -53.3% | +56.7% | 0.51 | 15 | 75% | -0.25 | [-0.76, +0.23] | 0.32 |
+| Volume breakout | +76.0% | +14.5% | -46.2% | +42.0% | 0.53 | 11 | 36% | -0.23 | [-1.16, +0.55] | 0.57 |
+
+### GOOG (2022-10-05 to 2026-12-16)
+
+| strategy | Total return | CAGR | Max drawdown | Volatility | Sharpe | Round trips | Time in market | Sharpe vs B&H | 95% CI | p-value |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Buy & Hold | +158.7% | +25.5% | -35.0% | +31.9% | 0.87 | 0 | 100% |  |  |  |
+| 50/200 SMA cross | +151.5% | +24.7% | -29.4% | +25.9% | 0.98 | 2 | 76% | +0.11 | [-0.42, +0.60] | 0.66 |
+| Close > 50-day SMA | +85.6% | +15.9% | -22.2% | +23.6% | 0.74 | 34 | 63% | -0.13 | [-0.83, +0.50] | 0.72 |
+| MACD > signal | +21.6% | +4.8% | -26.1% | +22.4% | 0.32 | 44 | 51% | -0.55 | [-1.24, +0.09] | 0.11 |
+| RSI 30/70 | +38.7% | +8.1% | -19.5% | +17.5% | 0.54 | 4 | 25% | -0.34 | [-1.21, +0.65] | 0.46 |
 | Trailing stop 20% | +60.5% | +12.0% | -40.4% | +29.4% | 0.53 | 6 | 90% | -0.34 | [-0.81, +0.07] | 0.12 |
-| Volume breakout | +105.6% | +18.8% | -17.4% | +19.4% | 0.98 | 8 | 46% | +0.11 | [-0.68, +0.94] | 0.78 |
+| Volume breakout | +105.6% | +18.8% | -17.4% | +19.4% | 0.98 | 8 | 46% | +0.11 | [-0.71, +0.91] | 0.78 |
 
-### FSLR (2022-10-04 to 2026-12-16)
-
-| strategy | Total return | CAGR | Max drawdown | Volatility | Sharpe | Round trips | Time in market | Sharpe vs B&H | 95% CI | p-value |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Buy & Hold | +4.4% | +1.0% | -60.0% | +55.3% | 0.29 | 0 | 100% |  |  |  |
-| 50/200 SMA cross | +4.5% | +1.1% | -51.1% | +41.2% | 0.23 | 4 | 57% | -0.06 | [-0.71, +0.50] | 0.84 |
-| Close > 50-day SMA | +23.5% | +5.2% | -46.8% | +39.8% | 0.32 | 29 | 48% | +0.03 | [-0.57, +0.57] | 0.92 |
-| MACD > signal | -62.9% | -21.1% | -74.1% | +40.9% | -0.38 | 48 | 50% | -0.67 | [-1.36, -0.04] | 0.05 |
-| RSI 30/70 | +20.3% | +4.5% | -42.8% | +31.2% | 0.29 | 2 | 29% | -0.00 | [-0.92, +0.79] | 1.00 |
-| Trailing stop 20% | -6.4% | -1.6% | -57.9% | +45.0% | 0.19 | 12 | 67% | -0.10 | [-0.67, +0.36] | 0.71 |
-| Volume breakout | -18.0% | -4.6% | -53.8% | +31.5% | 0.01 | 13 | 35% | -0.28 | [-1.13, +0.47] | 0.51 |
-
-### ETN (2022-10-04 to 2026-12-16)
+### FSLR (2022-10-05 to 2026-12-16)
 
 | strategy | Total return | CAGR | Max drawdown | Volatility | Sharpe | Round trips | Time in market | Sharpe vs B&H | 95% CI | p-value |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Buy & Hold | +131.4% | +22.2% | -34.5% | +34.7% | 0.75 | 0 | 100% |  |  |  |
-| 50/200 SMA cross | +47.6% | +9.7% | -38.7% | +30.7% | 0.46 | 3 | 84% | -0.29 | [-0.71, +0.08] | 0.15 |
-| Close > 50-day SMA | +38.2% | +8.0% | -37.5% | +24.4% | 0.44 | 43 | 65% | -0.31 | [-0.92, +0.31] | 0.34 |
-| MACD > signal | +22.7% | +5.0% | -31.4% | +22.8% | 0.33 | 48 | 51% | -0.42 | [-1.10, +0.32] | 0.21 |
-| RSI 30/70 | +15.7% | +3.6% | -18.6% | +11.5% | 0.36 | 1 | 5% | -0.39 | [-1.33, +0.70] | 0.44 |
-| Trailing stop 20% | +171.8% | +27.0% | -23.6% | +30.6% | 0.94 | 2 | 92% | +0.18 | [-0.06, +0.46] | 0.19 |
-| Volume breakout | +21.6% | +4.8% | -29.3% | +18.1% | 0.35 | 10 | 38% | -0.40 | [-1.21, +0.46] | 0.36 |
+| Buy & Hold | +6.4% | +1.5% | -60.0% | +55.4% | 0.30 | 0 | 100% |  |  |  |
+| 50/200 SMA cross | +6.5% | +1.5% | -51.1% | +41.2% | 0.24 | 4 | 57% | -0.06 | [-0.71, +0.50] | 0.84 |
+| Close > 50-day SMA | +25.8% | +5.6% | -46.8% | +39.8% | 0.33 | 29 | 48% | +0.03 | [-0.58, +0.56] | 0.90 |
+| MACD > signal | -62.9% | -21.1% | -74.1% | +40.9% | -0.38 | 48 | 50% | -0.67 | [-1.35, -0.03] | 0.04 |
+| RSI 30/70 | +20.3% | +4.5% | -42.8% | +31.3% | 0.29 | 2 | 29% | -0.01 | [-0.89, +0.78] | 0.98 |
+| Trailing stop 20% | -4.6% | -1.1% | -57.9% | +45.0% | 0.20 | 12 | 67% | -0.10 | [-0.64, +0.36] | 0.71 |
+| Volume breakout | -18.0% | -4.6% | -53.8% | +31.5% | 0.01 | 13 | 35% | -0.29 | [-1.15, +0.48] | 0.48 |
 
-### TSLA (2022-10-04 to 2026-12-16)
-
-| strategy | Total return | CAGR | Max drawdown | Volatility | Sharpe | Round trips | Time in market | Sharpe vs B&H | 95% CI | p-value |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Buy & Hold | +50.9% | +10.3% | -55.1% | +58.6% | 0.46 | 0 | 100% |  |  |  |
-| 50/200 SMA cross | -34.9% | -9.7% | -62.9% | +40.5% | -0.05 | 4 | 48% | -0.51 | [-1.41, +0.25] | 0.21 |
-| Close > 50-day SMA | +39.0% | +8.2% | -41.1% | +38.9% | 0.40 | 43 | 52% | -0.06 | [-0.80, +0.73] | 0.87 |
-| MACD > signal | +344.4% | +42.8% | -39.5% | +41.1% | 1.07 | 42 | 51% | +0.61 | [-0.05, +1.32] | 0.09 |
-| RSI 30/70 | +41.2% | +8.6% | -52.7% | +41.5% | 0.40 | 4 | 45% | -0.05 | [-0.75, +0.70] | 0.88 |
-| Trailing stop 20% | +18.0% | +4.0% | -47.9% | +46.3% | 0.32 | 11 | 73% | -0.14 | [-0.78, +0.47] | 0.64 |
-| Volume breakout | +40.5% | +8.5% | -35.4% | +25.7% | 0.44 | 9 | 18% | -0.02 | [-0.91, +0.95] | 0.98 |
-
-### AMZN (2022-10-04 to 2026-12-16)
+### ETN (2022-10-05 to 2026-12-16)
 
 | strategy | Total return | CAGR | Max drawdown | Volatility | Sharpe | Round trips | Time in market | Sharpe vs B&H | 95% CI | p-value |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Buy & Hold | +106.8% | +19.0% | -32.4% | +34.0% | 0.68 | 0 | 100% |  |  |  |
-| 50/200 SMA cross | +28.7% | +6.2% | -41.4% | +28.3% | 0.35 | 2 | 76% | -0.33 | [-0.93, +0.21] | 0.26 |
-| Close > 50-day SMA | +17.8% | +4.0% | -47.1% | +23.4% | 0.28 | 37 | 63% | -0.40 | [-1.10, +0.30] | 0.28 |
-| MACD > signal | -6.1% | -1.5% | -28.7% | +23.1% | 0.05 | 52 | 51% | -0.63 | [-1.38, +0.04] | 0.09 |
-| RSI 30/70 | +94.0% | +17.1% | -22.0% | +21.6% | 0.84 | 4 | 33% | +0.16 | [-0.58, +0.92] | 0.68 |
-| Trailing stop 20% | +71.8% | +13.8% | -27.6% | +30.3% | 0.58 | 3 | 88% | -0.10 | [-0.46, +0.28] | 0.54 |
-| Volume breakout | +2.1% | +0.5% | -38.8% | +19.2% | 0.12 | 12 | 46% | -0.56 | [-1.46, +0.26] | 0.23 |
+| Buy & Hold | +134.8% | +22.6% | -34.5% | +34.7% | 0.76 | 0 | 100% |  |  |  |
+| 50/200 SMA cross | +47.6% | +9.8% | -38.7% | +30.7% | 0.46 | 3 | 84% | -0.30 | [-0.73, +0.07] | 0.13 |
+| Close > 50-day SMA | +40.2% | +8.4% | -37.5% | +24.4% | 0.46 | 43 | 65% | -0.31 | [-0.93, +0.33] | 0.34 |
+| MACD > signal | +24.5% | +5.4% | -31.4% | +22.8% | 0.34 | 48 | 51% | -0.42 | [-1.09, +0.30] | 0.23 |
+| RSI 30/70 | +15.7% | +3.6% | -18.6% | +11.5% | 0.36 | 1 | 5% | -0.40 | [-1.36, +0.71] | 0.42 |
+| Trailing stop 20% | +175.7% | +27.4% | -23.6% | +30.6% | 0.95 | 2 | 92% | +0.18 | [-0.07, +0.47] | 0.18 |
+| Volume breakout | +21.6% | +4.8% | -29.3% | +18.1% | 0.35 | 10 | 38% | -0.41 | [-1.20, +0.38] | 0.34 |
 
-### IBM (2022-10-04 to 2026-12-16)
+### TSLA (2022-10-05 to 2026-12-16)
 
 | strategy | Total return | CAGR | Max drawdown | Volatility | Sharpe | Round trips | Time in market | Sharpe vs B&H | 95% CI | p-value |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Buy & Hold | +146.9% | +24.1% | -37.5% | +32.1% | 0.84 | 0 | 100% |  |  |  |
-| 50/200 SMA cross | +65.0% | +12.7% | -28.7% | +22.7% | 0.64 | 2 | 71% | -0.20 | [-0.86, +0.52] | 0.58 |
-| Close > 50-day SMA | +57.9% | +11.5% | -43.2% | +26.0% | 0.55 | 28 | 61% | -0.28 | [-0.72, +0.29] | 0.28 |
-| MACD > signal | +130.5% | +22.1% | -43.1% | +24.6% | 0.94 | 30 | 51% | +0.10 | [-0.50, +0.89] | 0.79 |
-| RSI 30/70 | +142.2% | +23.5% | -16.5% | +16.8% | 1.34 | 7 | 33% | +0.50 | [-0.62, +1.42] | 0.30 |
-| Trailing stop 20% | +87.5% | +16.2% | -45.9% | +30.9% | 0.64 | 3 | 92% | -0.19 | [-0.43, +0.01] | 0.08 |
-| Volume breakout | +53.0% | +10.7% | -31.5% | +17.6% | 0.66 | 11 | 41% | -0.17 | [-1.09, +0.76] | 0.69 |
+| Buy & Hold | +52.6% | +10.6% | -54.6% | +58.6% | 0.46 | 0 | 100% |  |  |  |
+| 50/200 SMA cross | -34.9% | -9.7% | -62.9% | +40.6% | -0.05 | 4 | 48% | -0.52 | [-1.39, +0.29] | 0.20 |
+| Close > 50-day SMA | +39.0% | +8.2% | -41.1% | +38.9% | 0.40 | 43 | 52% | -0.07 | [-0.82, +0.75] | 0.86 |
+| MACD > signal | +344.4% | +42.8% | -39.5% | +41.1% | 1.07 | 42 | 51% | +0.61 | [-0.04, +1.34] | 0.09 |
+| RSI 30/70 | +41.2% | +8.6% | -52.7% | +41.5% | 0.40 | 4 | 45% | -0.06 | [-0.74, +0.70] | 0.86 |
+| Trailing stop 20% | +10.8% | +2.5% | -47.9% | +46.4% | 0.28 | 11 | 73% | -0.18 | [-0.82, +0.43] | 0.55 |
+| Volume breakout | +40.5% | +8.5% | -35.4% | +25.7% | 0.44 | 9 | 18% | -0.02 | [-0.91, +0.96] | 0.97 |
+
+### AMZN (2022-10-05 to 2026-12-16)
+
+| strategy | Total return | CAGR | Max drawdown | Volatility | Sharpe | Round trips | Time in market | Sharpe vs B&H | 95% CI | p-value |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Buy & Hold | +107.9% | +19.1% | -32.2% | +34.0% | 0.68 | 0 | 100% |  |  |  |
+| 50/200 SMA cross | +28.7% | +6.2% | -41.4% | +28.3% | 0.35 | 2 | 76% | -0.33 | [-0.96, +0.25] | 0.25 |
+| Close > 50-day SMA | +17.8% | +4.0% | -47.1% | +23.4% | 0.28 | 37 | 63% | -0.40 | [-1.11, +0.32] | 0.28 |
+| MACD > signal | -6.1% | -1.5% | -28.7% | +23.1% | 0.05 | 52 | 51% | -0.63 | [-1.39, +0.05] | 0.08 |
+| RSI 30/70 | +94.0% | +17.2% | -22.0% | +21.7% | 0.84 | 4 | 33% | +0.16 | [-0.57, +0.89] | 0.68 |
+| Trailing stop 20% | +67.5% | +13.1% | -29.6% | +30.4% | 0.56 | 3 | 88% | -0.13 | [-0.47, +0.23] | 0.46 |
+| Volume breakout | +2.1% | +0.5% | -38.8% | +19.2% | 0.12 | 12 | 46% | -0.56 | [-1.42, +0.27] | 0.23 |
+
+### IBM (2022-10-05 to 2026-12-16)
+
+| strategy | Total return | CAGR | Max drawdown | Volatility | Sharpe | Round trips | Time in market | Sharpe vs B&H | 95% CI | p-value |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Buy & Hold | +154.0% | +25.0% | -37.5% | +32.1% | 0.86 | 0 | 100% |  |  |  |
+| 50/200 SMA cross | +65.0% | +12.7% | -28.7% | +22.7% | 0.64 | 2 | 71% | -0.22 | [-0.88, +0.50] | 0.55 |
+| Close > 50-day SMA | +57.9% | +11.5% | -43.2% | +26.0% | 0.55 | 28 | 61% | -0.30 | [-0.76, +0.28] | 0.24 |
+| MACD > signal | +130.5% | +22.1% | -43.1% | +24.6% | 0.94 | 30 | 52% | +0.08 | [-0.50, +0.84] | 0.82 |
+| RSI 30/70 | +142.2% | +23.6% | -16.5% | +16.8% | 1.34 | 7 | 33% | +0.48 | [-0.65, +1.40] | 0.33 |
+| Trailing stop 20% | +92.8% | +17.0% | -45.9% | +30.9% | 0.67 | 3 | 92% | -0.19 | [-0.43, +0.01] | 0.09 |
+| Volume breakout | +53.0% | +10.7% | -31.5% | +17.6% | 0.66 | 11 | 41% | -0.20 | [-1.07, +0.73] | 0.67 |
 
 ### GEV (2025-01-13 to 2026-12-16)
 
@@ -515,53 +515,53 @@ Not included: SKHY (only 112 trading days of history, needs 452); SPCX (only 130
 | Trailing stop 20% | +79.0% | +15.3% | -58.4% | +44.1% | 0.54 | 9 | 84% | -0.20 | [-0.67, +0.20] | 0.32 |
 | Volume breakout | +86.0% | +16.3% | -30.0% | +30.3% | 0.65 | 9 | 38% | -0.09 | [-0.81, +0.61] | 0.78 |
 
-### VST (2022-10-04 to 2026-12-16)
+### VST (2022-10-05 to 2026-12-16)
 
 | strategy | Total return | CAGR | Max drawdown | Volatility | Sharpe | Round trips | Time in market | Sharpe vs B&H | 95% CI | p-value |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Buy & Hold | +501.5% | +53.5% | -48.8% | +52.3% | 1.09 | 0 | 100% |  |  |  |
-| 50/200 SMA cross | +463.4% | +51.1% | -48.8% | +43.6% | 1.17 | 3 | 66% | +0.08 | [-0.25, +0.54] | 0.68 |
-| Close > 50-day SMA | +54.1% | +10.9% | -67.2% | +37.9% | 0.47 | 44 | 62% | -0.62 | [-1.26, -0.00] | 0.06 |
-| MACD > signal | +68.5% | +13.3% | -49.9% | +37.4% | 0.53 | 47 | 51% | -0.56 | [-1.16, +0.17] | 0.08 |
-| RSI 30/70 | +147.9% | +24.2% | -27.3% | +24.8% | 1.00 | 2 | 12% | -0.09 | [-1.00, +0.76] | 0.83 |
-| Trailing stop 20% | +240.1% | +34.0% | -56.3% | +44.3% | 0.89 | 9 | 86% | -0.20 | [-0.64, +0.24] | 0.38 |
-| Volume breakout | +278.5% | +37.4% | -31.2% | +31.4% | 1.18 | 9 | 43% | +0.09 | [-0.66, +0.92] | 0.83 |
+| Buy & Hold | +507.9% | +54.0% | -48.8% | +52.4% | 1.09 | 0 | 100% |  |  |  |
+| 50/200 SMA cross | +469.4% | +51.6% | -48.8% | +43.7% | 1.18 | 3 | 66% | +0.09 | [-0.25, +0.54] | 0.67 |
+| Close > 50-day SMA | +54.1% | +10.9% | -67.2% | +37.9% | 0.47 | 44 | 62% | -0.62 | [-1.23, -0.02] | 0.04 |
+| MACD > signal | +68.5% | +13.3% | -49.9% | +37.4% | 0.53 | 47 | 51% | -0.56 | [-1.17, +0.14] | 0.08 |
+| RSI 30/70 | +147.9% | +24.2% | -27.3% | +24.8% | 1.00 | 2 | 12% | -0.09 | [-1.00, +0.76] | 0.81 |
+| Trailing stop 20% | +243.7% | +34.3% | -56.3% | +44.3% | 0.89 | 9 | 86% | -0.20 | [-0.64, +0.24] | 0.38 |
+| Volume breakout | +278.5% | +37.5% | -31.2% | +31.4% | 1.18 | 9 | 43% | +0.09 | [-0.67, +0.89] | 0.83 |
 
-### DELL (2022-10-04 to 2026-12-16)
-
-| strategy | Total return | CAGR | Max drawdown | Volatility | Sharpe | Round trips | Time in market | Sharpe vs B&H | 95% CI | p-value |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Buy & Hold | +825.4% | +70.1% | -59.6% | +60.2% | 1.18 | 0 | 100% |  |  |  |
-| 50/200 SMA cross | +389.0% | +46.1% | -52.7% | +53.5% | 0.97 | 3 | 71% | -0.21 | [-0.68, +0.25] | 0.36 |
-| Close > 50-day SMA | +1326.9% | +88.7% | -27.5% | +49.3% | 1.52 | 21 | 67% | +0.35 | [-0.15, +0.89] | 0.17 |
-| MACD > signal | +143.0% | +23.6% | -57.7% | +44.1% | 0.69 | 45 | 53% | -0.48 | [-1.18, +0.17] | 0.16 |
-| RSI 30/70 | +130.0% | +22.0% | -25.6% | +29.1% | 0.82 | 4 | 18% | -0.35 | [-1.31, +0.56] | 0.45 |
-| Trailing stop 20% | +973.0% | +76.3% | -55.9% | +51.2% | 1.35 | 7 | 80% | +0.18 | [-0.24, +0.58] | 0.41 |
-| Volume breakout | +378.1% | +45.3% | -37.8% | +43.2% | 1.07 | 11 | 45% | -0.11 | [-0.79, +0.50] | 0.75 |
-
-### TSM (2022-10-04 to 2026-12-16)
+### DELL (2022-10-05 to 2026-12-16)
 
 | strategy | Total return | CAGR | Max drawdown | Volatility | Sharpe | Round trips | Time in market | Sharpe vs B&H | 95% CI | p-value |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Buy & Hold | +376.6% | +45.2% | -36.8% | +40.6% | 1.12 | 0 | 100% |  |  |  |
-| 50/200 SMA cross | +127.8% | +21.7% | -36.8% | +37.5% | 0.71 | 3 | 83% | -0.41 | [-0.89, +0.05] | 0.10 |
-| Close > 50-day SMA | +190.3% | +29.0% | -28.8% | +31.6% | 0.96 | 37 | 68% | -0.16 | [-0.74, +0.45] | 0.62 |
-| MACD > signal | +95.1% | +17.3% | -32.1% | +29.0% | 0.70 | 46 | 50% | -0.42 | [-1.00, +0.19] | 0.14 |
-| RSI 30/70 | +39.5% | +8.3% | -23.0% | +19.4% | 0.51 | 3 | 14% | -0.62 | [-1.48, +0.28] | 0.15 |
-| Trailing stop 20% | +301.6% | +39.4% | -30.6% | +37.0% | 1.08 | 5 | 91% | -0.04 | [-0.42, +0.33] | 0.84 |
-| Volume breakout | +77.0% | +14.6% | -26.8% | +26.4% | 0.65 | 11 | 46% | -0.47 | [-1.34, +0.35] | 0.23 |
+| Buy & Hold | +834.8% | +70.6% | -59.6% | +60.3% | 1.18 | 0 | 100% |  |  |  |
+| 50/200 SMA cross | +389.0% | +46.2% | -52.7% | +53.5% | 0.97 | 3 | 71% | -0.21 | [-0.68, +0.25] | 0.35 |
+| Close > 50-day SMA | +1326.9% | +88.8% | -27.5% | +49.3% | 1.52 | 21 | 67% | +0.34 | [-0.16, +0.87] | 0.16 |
+| MACD > signal | +145.5% | +24.0% | -57.7% | +44.1% | 0.70 | 45 | 53% | -0.48 | [-1.19, +0.19] | 0.16 |
+| RSI 30/70 | +130.0% | +22.0% | -25.6% | +29.1% | 0.82 | 4 | 18% | -0.36 | [-1.33, +0.53] | 0.44 |
+| Trailing stop 20% | +983.8% | +76.8% | -55.9% | +51.3% | 1.36 | 7 | 80% | +0.18 | [-0.23, +0.58] | 0.40 |
+| Volume breakout | +378.1% | +45.4% | -37.8% | +43.2% | 1.07 | 11 | 45% | -0.11 | [-0.82, +0.49] | 0.73 |
 
-### BE (2022-10-04 to 2026-12-16)
+### TSM (2022-10-05 to 2026-12-16)
 
 | strategy | Total return | CAGR | Max drawdown | Volatility | Sharpe | Round trips | Time in market | Sharpe vs B&H | 95% CI | p-value |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Buy & Hold | +833.9% | +70.5% | -66.5% | +91.7% | 1.02 | 0 | 100% |  |  |  |
-| 50/200 SMA cross | +411.8% | +47.7% | -67.6% | +76.5% | 0.89 | 5 | 62% | -0.14 | [-0.77, +0.44] | 0.65 |
-| Close > 50-day SMA | +373.0% | +44.9% | -49.4% | +69.5% | 0.86 | 31 | 51% | -0.16 | [-0.70, +0.35] | 0.56 |
-| MACD > signal | +121.1% | +20.9% | -60.0% | +66.3% | 0.60 | 43 | 51% | -0.43 | [-1.18, +0.19] | 0.22 |
-| RSI 30/70 | +147.7% | +24.2% | -61.8% | +47.0% | 0.69 | 4 | 47% | -0.33 | [-1.20, +0.53] | 0.46 |
-| Trailing stop 20% | +101.2% | +18.2% | -64.3% | +73.9% | 0.58 | 20 | 60% | -0.45 | [-0.98, +0.06] | 0.09 |
-| Volume breakout | +224.4% | +32.5% | -58.1% | +61.2% | 0.74 | 12 | 30% | -0.28 | [-1.05, +0.37] | 0.47 |
+| Buy & Hold | +377.5% | +45.3% | -36.8% | +40.6% | 1.12 | 0 | 100% |  |  |  |
+| 50/200 SMA cross | +127.8% | +21.8% | -36.8% | +37.6% | 0.71 | 3 | 83% | -0.41 | [-0.90, +0.05] | 0.10 |
+| Close > 50-day SMA | +190.3% | +29.0% | -28.8% | +31.6% | 0.96 | 37 | 68% | -0.16 | [-0.75, +0.43] | 0.62 |
+| MACD > signal | +95.1% | +17.3% | -32.1% | +29.0% | 0.70 | 46 | 50% | -0.43 | [-1.04, +0.18] | 0.15 |
+| RSI 30/70 | +39.5% | +8.3% | -23.0% | +19.4% | 0.51 | 3 | 14% | -0.62 | [-1.47, +0.31] | 0.14 |
+| Trailing stop 20% | +302.3% | +39.5% | -30.6% | +37.0% | 1.08 | 5 | 91% | -0.04 | [-0.43, +0.33] | 0.84 |
+| Volume breakout | +77.0% | +14.6% | -26.8% | +26.4% | 0.65 | 11 | 46% | -0.47 | [-1.35, +0.32] | 0.24 |
+
+### BE (2022-10-05 to 2026-12-16)
+
+| strategy | Total return | CAGR | Max drawdown | Volatility | Sharpe | Round trips | Time in market | Sharpe vs B&H | 95% CI | p-value |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Buy & Hold | +905.9% | +73.7% | -66.5% | +91.7% | 1.04 | 0 | 100% |  |  |  |
+| 50/200 SMA cross | +451.2% | +50.4% | -67.6% | +76.5% | 0.91 | 5 | 62% | -0.13 | [-0.75, +0.42] | 0.66 |
+| Close > 50-day SMA | +373.0% | +45.0% | -49.4% | +69.6% | 0.86 | 31 | 51% | -0.18 | [-0.73, +0.33] | 0.50 |
+| MACD > signal | +121.1% | +20.9% | -60.0% | +66.3% | 0.60 | 43 | 52% | -0.45 | [-1.20, +0.17] | 0.19 |
+| RSI 30/70 | +147.7% | +24.2% | -61.8% | +47.1% | 0.69 | 4 | 48% | -0.35 | [-1.25, +0.49] | 0.43 |
+| Trailing stop 20% | +108.1% | +19.1% | -63.1% | +74.0% | 0.59 | 20 | 60% | -0.46 | [-0.99, +0.04] | 0.09 |
+| Volume breakout | +224.4% | +32.5% | -58.1% | +61.2% | 0.74 | 12 | 30% | -0.30 | [-1.05, +0.38] | 0.45 |
 
 ![Strategy equity curves](backtest_equity.png)
 
@@ -603,25 +603,25 @@ Best out-of-sample AUC **0.505**; smallest p-value against a naive baseline 0.76
 
 ### AMD
 
-Walk-forward test on 550 unseen days (2024-10-07 to 2026-12-15).
+Walk-forward test on 549 unseen days (2024-10-08 to 2026-12-15).
 
 | model | accuracy | always-majority accuracy | p (beats majority) | AUC | Brier | strategy Sharpe | buy & hold Sharpe |
 |---|---|---|---|---|---|---|---|
-| Majority class (baseline) | 0.513 | 0.525 | 0.739 | 0.49 | 0.25 | 1.053 | 0.996 |
-| Logistic regression | 0.495 | 0.525 | 0.932 | 0.474 | 0.258 | 0.566 | 0.996 |
-| Gradient boosting | 0.505 | 0.525 | 0.837 | 0.519 | 0.262 | 0.989 | 0.996 |
+| Majority class (baseline) | 0.512 | 0.525 | 0.739 | 0.486 | 0.25 | 1.025 | 0.99 |
+| Logistic regression | 0.495 | 0.525 | 0.921 | 0.482 | 0.258 | 0.484 | 0.99 |
+| Gradient boosting | 0.495 | 0.525 | 0.921 | 0.498 | 0.267 | 0.422 | 0.99 |
 
 | model | RMSE (bps) | R2 out-of-sample vs zero | direction hit rate | DM p (beats zero) |
 |---|---|---|---|---|
-| Zero / random walk (baseline) | 422.1 | 0.0 |  |  |
-| Ridge regression | 425.9 | -0.0184 | 0.476 | 0.817 |
-| Gradient boosting | 430.0 | -0.0378 | 0.498 | 0.964 |
+| Zero / random walk (baseline) | 422.4 | 0.0 |  |  |
+| Ridge regression | 425.2 | -0.0133 | 0.485 | 0.743 |
+| Gradient boosting | 431.3 | -0.0425 | 0.481 | 0.977 |
 
 Forecast for the next session:
 
 ```
-  P(up) | Logistic regression      65.0%
-  P(up) | Gradient boosting        42.3%
+  P(up) | Logistic regression      65.1%
+  P(up) | Gradient boosting        43.2%
   P(up) | historical base rate     51.7%
   expected return (ridge)          +0.40%
   80% range low                    -7.54%
@@ -629,263 +629,263 @@ Forecast for the next session:
   daily volatility                 +6.43%
 ```
 
-Best out-of-sample AUC **0.519**; smallest p-value against a naive baseline 0.817, before correcting for the four models tested here and the other stocks (the corrected count is in the summary).
+Best out-of-sample AUC **0.498**; smallest p-value against a naive baseline 0.743, before correcting for the four models tested here and the other stocks (the corrected count is in the summary).
 
 ![AMD feature effects](forecast_AMD.png)
 
 ### NVDA
 
-Walk-forward test on 550 unseen days (2024-10-07 to 2026-12-15).
+Walk-forward test on 549 unseen days (2024-10-08 to 2026-12-15).
 
 | model | accuracy | always-majority accuracy | p (beats majority) | AUC | Brier | strategy Sharpe | buy & hold Sharpe |
 |---|---|---|---|---|---|---|---|
-| Majority class (baseline) | 0.509 | 0.509 | 0.517 | 0.519 | 0.251 | 0.218 | 0.218 |
-| Logistic regression | 0.491 | 0.509 | 0.815 | 0.509 | 0.258 | 0.189 | 0.218 |
-| Gradient boosting | 0.498 | 0.509 | 0.71 | 0.481 | 0.272 | 0.155 | 0.218 |
+| Majority class (baseline) | 0.508 | 0.508 | 0.517 | 0.518 | 0.251 | 0.182 | 0.182 |
+| Logistic regression | 0.492 | 0.508 | 0.791 | 0.512 | 0.258 | 0.12 | 0.182 |
+| Gradient boosting | 0.514 | 0.508 | 0.416 | 0.489 | 0.272 | 0.412 | 0.182 |
 
 | model | RMSE (bps) | R2 out-of-sample vs zero | direction hit rate | DM p (beats zero) |
 |---|---|---|---|---|
-| Zero / random walk (baseline) | 313.1 | 0.0 |  |  |
-| Ridge regression | 314.9 | -0.0113 | 0.504 | 0.63 |
-| Gradient boosting | 319.6 | -0.0416 | 0.515 | 0.797 |
+| Zero / random walk (baseline) | 313.0 | 0.0 |  |  |
+| Ridge regression | 314.5 | -0.0097 | 0.497 | 0.614 |
+| Gradient boosting | 318.6 | -0.0362 | 0.51 | 0.762 |
 
 Forecast for the next session:
 
 ```
-  P(up) | Logistic regression      51.7%
-  P(up) | Gradient boosting        49.2%
+  P(up) | Logistic regression      51.5%
+  P(up) | Gradient boosting        51.0%
   P(up) | historical base rate     53.3%
-  expected return (ridge)          -0.25%
-  80% range low                    -9.74%
+  expected return (ridge)          -0.26%
+  80% range low                    -9.75%
   80% range high                   +10.23%
   daily volatility                 +7.80%
 ```
 
-Best out-of-sample AUC **0.509**; smallest p-value against a naive baseline 0.630, before correcting for the four models tested here and the other stocks (the corrected count is in the summary).
+Best out-of-sample AUC **0.512**; smallest p-value against a naive baseline 0.416, before correcting for the four models tested here and the other stocks (the corrected count is in the summary).
 
 ![NVDA feature effects](forecast_NVDA.png)
 
 ### MRVL
 
-Walk-forward test on 550 unseen days (2024-10-07 to 2026-12-15).
+Walk-forward test on 549 unseen days (2024-10-08 to 2026-12-15).
 
 | model | accuracy | always-majority accuracy | p (beats majority) | AUC | Brier | strategy Sharpe | buy & hold Sharpe |
 |---|---|---|---|---|---|---|---|
-| Majority class (baseline) | 0.536 | 0.536 | 0.517 | 0.475 | 0.249 | 0.842 | 0.842 |
-| Logistic regression | 0.533 | 0.536 | 0.585 | 0.55 | 0.252 | 0.863 | 0.842 |
-| Gradient boosting | 0.545 | 0.536 | 0.351 | 0.554 | 0.258 | 0.676 | 0.842 |
+| Majority class (baseline) | 0.537 | 0.537 | 0.517 | 0.467 | 0.249 | 0.848 | 0.848 |
+| Logistic regression | 0.53 | 0.537 | 0.65 | 0.549 | 0.252 | 0.765 | 0.848 |
+| Gradient boosting | 0.545 | 0.537 | 0.383 | 0.554 | 0.258 | 0.933 | 0.848 |
 
 | model | RMSE (bps) | R2 out-of-sample vs zero | direction hit rate | DM p (beats zero) |
 |---|---|---|---|---|
-| Zero / random walk (baseline) | 494.7 | 0.0 |  |  |
-| Ridge regression | 498.3 | -0.0145 | 0.529 | 0.779 |
-| Gradient boosting | 504.5 | -0.0398 | 0.511 | 0.955 |
+| Zero / random walk (baseline) | 495.2 | 0.0 |  |  |
+| Ridge regression | 497.4 | -0.009 | 0.537 | 0.682 |
+| Gradient boosting | 507.5 | -0.0503 | 0.494 | 0.983 |
 
 Forecast for the next session:
 
 ```
-  P(up) | Logistic regression      47.2%
-  P(up) | Gradient boosting        55.3%
-  P(up) | historical base rate     52.7%
-  expected return (ridge)          -0.01%
-  80% range low                    -7.95%
-  80% range high                   +8.62%
+  P(up) | Logistic regression      47.0%
+  P(up) | Gradient boosting        48.4%
+  P(up) | historical base rate     52.6%
+  expected return (ridge)          -0.02%
+  80% range low                    -7.96%
+  80% range high                   +8.60%
   daily volatility                 +6.46%
 ```
 
-Best out-of-sample AUC **0.554**; smallest p-value against a naive baseline 0.351, before correcting for the four models tested here and the other stocks (the corrected count is in the summary).
+Best out-of-sample AUC **0.554**; smallest p-value against a naive baseline 0.383, before correcting for the four models tested here and the other stocks (the corrected count is in the summary).
 
 ![MRVL feature effects](forecast_MRVL.png)
 
 ### GOOG
 
-Walk-forward test on 550 unseen days (2024-10-07 to 2026-12-15).
+Walk-forward test on 549 unseen days (2024-10-08 to 2026-12-15).
 
 | model | accuracy | always-majority accuracy | p (beats majority) | AUC | Brier | strategy Sharpe | buy & hold Sharpe |
 |---|---|---|---|---|---|---|---|
-| Majority class (baseline) | 0.509 | 0.509 | 0.517 | 0.505 | 0.251 | 0.826 | 0.826 |
-| Logistic regression | 0.553 | 0.509 | 0.022 | 0.539 | 0.253 | 0.63 | 0.826 |
-| Gradient boosting | 0.509 | 0.509 | 0.517 | 0.527 | 0.264 | 0.203 | 0.826 |
+| Majority class (baseline) | 0.508 | 0.508 | 0.517 | 0.506 | 0.251 | 0.815 | 0.816 |
+| Logistic regression | 0.541 | 0.508 | 0.068 | 0.534 | 0.254 | 0.333 | 0.816 |
+| Gradient boosting | 0.508 | 0.508 | 0.517 | 0.53 | 0.263 | 0.051 | 0.816 |
 
 | model | RMSE (bps) | R2 out-of-sample vs zero | direction hit rate | DM p (beats zero) |
 |---|---|---|---|---|
-| Zero / random walk (baseline) | 206.1 | 0.0 |  |  |
-| Ridge regression | 208.4 | -0.0221 | 0.516 | 0.949 |
-| Gradient boosting | 212.5 | -0.0627 | 0.52 | 0.994 |
+| Zero / random walk (baseline) | 206.3 | 0.0 |  |  |
+| Ridge regression | 208.6 | -0.0228 | 0.514 | 0.959 |
+| Gradient boosting | 212.1 | -0.0579 | 0.523 | 0.992 |
 
 Forecast for the next session:
 
 ```
-  P(up) | Logistic regression      50.7%
-  P(up) | Gradient boosting        45.2%
-  P(up) | historical base rate     52.8%
+  P(up) | Logistic regression      50.9%
+  P(up) | Gradient boosting        43.4%
+  P(up) | historical base rate     52.9%
   expected return (ridge)          +0.20%
   80% range low                    -3.12%
   80% range high                   +3.64%
   daily volatility                 +2.63%
 ```
 
-Best out-of-sample AUC **0.539**; smallest p-value against a naive baseline 0.022, before correcting for the four models tested here and the other stocks (the corrected count is in the summary).
+Best out-of-sample AUC **0.534**; smallest p-value against a naive baseline 0.068, before correcting for the four models tested here and the other stocks (the corrected count is in the summary).
 
 ![GOOG feature effects](forecast_GOOG.png)
 
 ### FSLR
 
-Walk-forward test on 550 unseen days (2024-10-07 to 2026-12-15).
+Walk-forward test on 549 unseen days (2024-10-08 to 2026-12-15).
 
 | model | accuracy | always-majority accuracy | p (beats majority) | AUC | Brier | strategy Sharpe | buy & hold Sharpe |
 |---|---|---|---|---|---|---|---|
-| Majority class (baseline) | 0.516 | 0.516 | 0.517 | 0.47 | 0.25 |  | -0.102 |
-| Logistic regression | 0.529 | 0.516 | 0.29 | 0.544 | 0.249 | -0.107 | -0.102 |
-| Gradient boosting | 0.504 | 0.516 | 0.739 | 0.528 | 0.26 | 0.142 | -0.102 |
+| Majority class (baseline) | 0.515 | 0.515 | 0.517 | 0.475 | 0.25 |  | -0.088 |
+| Logistic regression | 0.53 | 0.515 | 0.261 | 0.544 | 0.249 | -0.023 | -0.088 |
+| Gradient boosting | 0.49 | 0.515 | 0.892 | 0.526 | 0.261 | -0.357 | -0.088 |
 
 | model | RMSE (bps) | R2 out-of-sample vs zero | direction hit rate | DM p (beats zero) |
 |---|---|---|---|---|
-| Zero / random walk (baseline) | 363.2 | 0.0 |  |  |
-| Ridge regression | 363.5 | -0.0017 | 0.504 | 0.551 |
-| Gradient boosting | 371.2 | -0.0446 | 0.518 | 0.984 |
+| Zero / random walk (baseline) | 363.4 | 0.0 |  |  |
+| Ridge regression | 363.6 | -0.0009 | 0.512 | 0.527 |
+| Gradient boosting | 372.2 | -0.0489 | 0.528 | 0.989 |
 
 Forecast for the next session:
 
 ```
-  P(up) | Logistic regression      59.3%
-  P(up) | Gradient boosting        45.7%
+  P(up) | Logistic regression      59.2%
+  P(up) | Gradient boosting        39.4%
   P(up) | historical base rate     48.7%
-  expected return (ridge)          -0.40%
-  80% range low                    -4.84%
-  80% range high                   +4.25%
+  expected return (ridge)          -0.42%
+  80% range low                    -4.86%
+  80% range high                   +4.23%
   daily volatility                 +3.56%
 ```
 
-Best out-of-sample AUC **0.544**; smallest p-value against a naive baseline 0.290, before correcting for the four models tested here and the other stocks (the corrected count is in the summary).
+Best out-of-sample AUC **0.544**; smallest p-value against a naive baseline 0.261, before correcting for the four models tested here and the other stocks (the corrected count is in the summary).
 
 ![FSLR feature effects](forecast_FSLR.png)
 
 ### ETN
 
-Walk-forward test on 550 unseen days (2024-10-07 to 2026-12-15).
+Walk-forward test on 549 unseen days (2024-10-08 to 2026-12-15).
 
 | model | accuracy | always-majority accuracy | p (beats majority) | AUC | Brier | strategy Sharpe | buy & hold Sharpe |
 |---|---|---|---|---|---|---|---|
-| Majority class (baseline) | 0.52 | 0.52 | 0.517 | 0.452 | 0.251 | 0.165 | 0.166 |
-| Logistic regression | 0.529 | 0.52 | 0.351 | 0.527 | 0.254 | 0.446 | 0.166 |
-| Gradient boosting | 0.515 | 0.52 | 0.618 | 0.527 | 0.261 | 0.067 | 0.166 |
+| Majority class (baseline) | 0.519 | 0.519 | 0.517 | 0.459 | 0.251 | 0.162 | 0.163 |
+| Logistic regression | 0.523 | 0.519 | 0.449 | 0.534 | 0.254 | 0.407 | 0.163 |
+| Gradient boosting | 0.525 | 0.519 | 0.416 | 0.535 | 0.261 | 0.202 | 0.163 |
 
 | model | RMSE (bps) | R2 out-of-sample vs zero | direction hit rate | DM p (beats zero) |
 |---|---|---|---|---|
-| Zero / random walk (baseline) | 255.4 | 0.0 |  |  |
-| Ridge regression | 257.1 | -0.0137 | 0.527 | 0.767 |
-| Gradient boosting | 263.0 | -0.0607 | 0.496 | 0.98 |
+| Zero / random walk (baseline) | 255.6 | 0.0 |  |  |
+| Ridge regression | 256.5 | -0.0075 | 0.523 | 0.652 |
+| Gradient boosting | 262.3 | -0.0528 | 0.506 | 0.961 |
 
 Forecast for the next session:
 
 ```
-  P(up) | Logistic regression      54.4%
-  P(up) | Gradient boosting        43.2%
-  P(up) | historical base rate     54.1%
-  expected return (ridge)          +0.46%
-  80% range low                    -4.07%
-  80% range high                   +5.21%
+  P(up) | Logistic regression      54.1%
+  P(up) | Gradient boosting        45.5%
+  P(up) | historical base rate     54.0%
+  expected return (ridge)          +0.45%
+  80% range low                    -4.08%
+  80% range high                   +5.20%
   daily volatility                 +3.60%
 ```
 
-Best out-of-sample AUC **0.527**; smallest p-value against a naive baseline 0.351, before correcting for the four models tested here and the other stocks (the corrected count is in the summary).
+Best out-of-sample AUC **0.535**; smallest p-value against a naive baseline 0.416, before correcting for the four models tested here and the other stocks (the corrected count is in the summary).
 
 ![ETN feature effects](forecast_ETN.png)
 
 ### TSLA
 
-Walk-forward test on 550 unseen days (2024-10-07 to 2026-12-15).
+Walk-forward test on 549 unseen days (2024-10-08 to 2026-12-15).
 
 | model | accuracy | always-majority accuracy | p (beats majority) | AUC | Brier | strategy Sharpe | buy & hold Sharpe |
 |---|---|---|---|---|---|---|---|
-| Majority class (baseline) | 0.498 | 0.5 | 0.551 | 0.448 | 0.25 | 0.478 | 0.611 |
-| Logistic regression | 0.507 | 0.5 | 0.383 | 0.499 | 0.255 | 0.477 | 0.611 |
-| Gradient boosting | 0.522 | 0.5 | 0.163 | 0.527 | 0.263 | 0.711 | 0.611 |
+| Majority class (baseline) | 0.499 | 0.501 | 0.551 | 0.457 | 0.25 | 0.6 | 0.6 |
+| Logistic regression | 0.532 | 0.501 | 0.079 | 0.504 | 0.254 | 0.944 | 0.6 |
+| Gradient boosting | 0.515 | 0.501 | 0.261 | 0.516 | 0.267 | 0.651 | 0.6 |
 
 | model | RMSE (bps) | R2 out-of-sample vs zero | direction hit rate | DM p (beats zero) |
 |---|---|---|---|---|
-| Zero / random walk (baseline) | 373.2 | 0.0 |  |  |
-| Ridge regression | 379.7 | -0.0351 | 0.504 | 0.987 |
-| Gradient boosting | 383.1 | -0.0537 | 0.509 | 0.993 |
+| Zero / random walk (baseline) | 373.5 | 0.0 |  |  |
+| Ridge regression | 379.1 | -0.0302 | 0.499 | 0.974 |
+| Gradient boosting | 383.1 | -0.052 | 0.497 | 0.985 |
 
 Forecast for the next session:
 
 ```
-  P(up) | Logistic regression      48.0%
-  P(up) | Gradient boosting        51.9%
+  P(up) | Logistic regression      47.8%
+  P(up) | Gradient boosting        43.7%
   P(up) | historical base rate     50.8%
-  expected return (ridge)          +0.06%
+  expected return (ridge)          +0.05%
   80% range low                    -5.51%
-  80% range high                   +5.96%
+  80% range high                   +5.95%
   daily volatility                 +4.47%
 ```
 
-Best out-of-sample AUC **0.527**; smallest p-value against a naive baseline 0.163, before correcting for the four models tested here and the other stocks (the corrected count is in the summary).
+Best out-of-sample AUC **0.516**; smallest p-value against a naive baseline 0.079, before correcting for the four models tested here and the other stocks (the corrected count is in the summary).
 
 ![TSLA feature effects](forecast_TSLA.png)
 
 ### AMZN
 
-Walk-forward test on 550 unseen days (2024-10-07 to 2026-12-15).
+Walk-forward test on 549 unseen days (2024-10-08 to 2026-12-15).
 
 | model | accuracy | always-majority accuracy | p (beats majority) | AUC | Brier | strategy Sharpe | buy & hold Sharpe |
 |---|---|---|---|---|---|---|---|
-| Majority class (baseline) | 0.516 | 0.516 | 0.517 | 0.444 | 0.25 | 0.603 | 0.604 |
-| Logistic regression | 0.54 | 0.516 | 0.143 | 0.553 | 0.25 | 0.958 | 0.604 |
-| Gradient boosting | 0.52 | 0.516 | 0.449 | 0.521 | 0.264 | 0.177 | 0.604 |
+| Majority class (baseline) | 0.515 | 0.515 | 0.517 | 0.448 | 0.25 | 0.589 | 0.59 |
+| Logistic regression | 0.534 | 0.515 | 0.209 | 0.551 | 0.25 | 0.926 | 0.59 |
+| Gradient boosting | 0.51 | 0.515 | 0.618 | 0.521 | 0.263 | 0.05 | 0.59 |
 
 | model | RMSE (bps) | R2 out-of-sample vs zero | direction hit rate | DM p (beats zero) |
 |---|---|---|---|---|
-| Zero / random walk (baseline) | 214.2 | 0.0 |  |  |
-| Ridge regression | 216.5 | -0.0217 | 0.555 | 0.901 |
-| Gradient boosting | 225.3 | -0.106 | 0.511 | 1.0 |
+| Zero / random walk (baseline) | 214.4 | 0.0 |  |  |
+| Ridge regression | 216.3 | -0.0184 | 0.546 | 0.88 |
+| Gradient boosting | 225.6 | -0.1074 | 0.508 | 1.0 |
 
 Forecast for the next session:
 
 ```
-  P(up) | Logistic regression      48.0%
-  P(up) | Gradient boosting        65.8%
-  P(up) | historical base rate     51.3%
+  P(up) | Logistic regression      47.9%
+  P(up) | Gradient boosting        62.9%
+  P(up) | historical base rate     51.4%
   expected return (ridge)          +0.27%
   80% range low                    -2.70%
   80% range high                   +3.32%
   daily volatility                 +2.34%
 ```
 
-Best out-of-sample AUC **0.553**; smallest p-value against a naive baseline 0.143, before correcting for the four models tested here and the other stocks (the corrected count is in the summary).
+Best out-of-sample AUC **0.551**; smallest p-value against a naive baseline 0.209, before correcting for the four models tested here and the other stocks (the corrected count is in the summary).
 
 ![AMZN feature effects](forecast_AMZN.png)
 
 ### IBM
 
-Walk-forward test on 550 unseen days (2024-10-07 to 2026-12-15).
+Walk-forward test on 549 unseen days (2024-10-08 to 2026-12-15).
 
 | model | accuracy | always-majority accuracy | p (beats majority) | AUC | Brier | strategy Sharpe | buy & hold Sharpe |
 |---|---|---|---|---|---|---|---|
-| Majority class (baseline) | 0.536 | 0.536 | 0.517 | 0.478 | 0.249 | 0.463 | 0.464 |
-| Logistic regression | 0.549 | 0.536 | 0.289 | 0.499 | 0.252 | 0.92 | 0.464 |
-| Gradient boosting | 0.515 | 0.536 | 0.857 | 0.523 | 0.259 | 0.527 | 0.464 |
+| Majority class (baseline) | 0.536 | 0.536 | 0.517 | 0.468 | 0.25 | 0.456 | 0.457 |
+| Logistic regression | 0.539 | 0.536 | 0.449 | 0.494 | 0.253 | 0.735 | 0.457 |
+| Gradient boosting | 0.523 | 0.536 | 0.74 | 0.528 | 0.26 | 0.391 | 0.457 |
 
 | model | RMSE (bps) | R2 out-of-sample vs zero | direction hit rate | DM p (beats zero) |
 |---|---|---|---|---|
-| Zero / random walk (baseline) | 259.5 | 0.0 |  |  |
-| Ridge regression | 261.8 | -0.0178 | 0.536 | 0.896 |
-| Gradient boosting | 262.1 | -0.0198 | 0.509 | 0.848 |
+| Zero / random walk (baseline) | 259.7 | 0.0 |  |  |
+| Ridge regression | 262.1 | -0.0187 | 0.528 | 0.904 |
+| Gradient boosting | 262.9 | -0.0244 | 0.514 | 0.902 |
 
 Forecast for the next session:
 
 ```
-  P(up) | Logistic regression      44.0%
-  P(up) | Gradient boosting        50.3%
+  P(up) | Logistic regression      44.1%
+  P(up) | Gradient boosting        47.1%
   P(up) | historical base rate     55.1%
-  expected return (ridge)          -0.37%
+  expected return (ridge)          -0.38%
   80% range low                    -4.23%
   80% range high                   +3.63%
   daily volatility                 +3.08%
 ```
 
-Best out-of-sample AUC **0.523**; smallest p-value against a naive baseline 0.289, before correcting for the four models tested here and the other stocks (the corrected count is in the summary).
+Best out-of-sample AUC **0.528**; smallest p-value against a naive baseline 0.449, before correcting for the four models tested here and the other stocks (the corrected count is in the summary).
 
 ![IBM feature effects](forecast_IBM.png)
 
@@ -903,7 +903,7 @@ Walk-forward test on 232 unseen days (2026-01-14 to 2026-12-15).
 |---|---|---|---|---|
 | Zero / random walk (baseline) | 350.6 | 0.0 |  |  |
 | Ridge regression | 359.3 | -0.0502 | 0.543 | 0.874 |
-| Gradient boosting | 365.0 | -0.084 | 0.526 | 0.938 |
+| Gradient boosting | 364.9 | -0.083 | 0.526 | 0.936 |
 
 Forecast for the next session:
 
@@ -935,7 +935,7 @@ Walk-forward test on 529 unseen days (2024-11-05 to 2026-12-15).
 |---|---|---|---|---|
 | Zero / random walk (baseline) | 351.9 | 0.0 |  |  |
 | Ridge regression | 359.7 | -0.0448 | 0.473 | 0.985 |
-| Gradient boosting | 360.9 | -0.0517 | 0.51 | 0.974 |
+| Gradient boosting | 360.9 | -0.0516 | 0.51 | 0.974 |
 
 Forecast for the next session:
 
@@ -955,129 +955,129 @@ Best out-of-sample AUC **0.494**; smallest p-value against a naive baseline 0.86
 
 ### VST
 
-Walk-forward test on 550 unseen days (2024-10-07 to 2026-12-15).
+Walk-forward test on 549 unseen days (2024-10-08 to 2026-12-15).
 
 | model | accuracy | always-majority accuracy | p (beats majority) | AUC | Brier | strategy Sharpe | buy & hold Sharpe |
 |---|---|---|---|---|---|---|---|
-| Majority class (baseline) | 0.505 | 0.505 | 0.517 | 0.47 | 0.252 | 0.311 | 0.311 |
-| Logistic regression | 0.485 | 0.505 | 0.837 | 0.484 | 0.262 | 0.797 | 0.311 |
-| Gradient boosting | 0.536 | 0.505 | 0.08 | 0.541 | 0.265 | 0.684 | 0.311 |
+| Majority class (baseline) | 0.506 | 0.506 | 0.517 | 0.48 | 0.251 | 0.33 | 0.331 |
+| Logistic regression | 0.492 | 0.506 | 0.766 | 0.49 | 0.26 | 0.855 | 0.331 |
+| Gradient boosting | 0.532 | 0.506 | 0.125 | 0.539 | 0.266 | 1.136 | 0.331 |
 
 | model | RMSE (bps) | R2 out-of-sample vs zero | direction hit rate | DM p (beats zero) |
 |---|---|---|---|---|
-| Zero / random walk (baseline) | 386.4 | 0.0 |  |  |
-| Ridge regression | 392.0 | -0.0292 | 0.495 | 0.892 |
-| Gradient boosting | 399.2 | -0.0676 | 0.495 | 0.994 |
+| Zero / random walk (baseline) | 386.5 | 0.0 |  |  |
+| Ridge regression | 390.2 | -0.0188 | 0.494 | 0.796 |
+| Gradient boosting | 397.9 | -0.0594 | 0.499 | 0.986 |
 
 Forecast for the next session:
 
 ```
-  P(up) | Logistic regression      54.4%
-  P(up) | Gradient boosting        67.3%
-  P(up) | historical base rate     52.9%
-  expected return (ridge)          +0.02%
-  80% range low                    -4.24%
-  80% range high                   +4.47%
+  P(up) | Logistic regression      54.5%
+  P(up) | Gradient boosting        61.5%
+  P(up) | historical base rate     53.0%
+  expected return (ridge)          +0.03%
+  80% range low                    -4.23%
+  80% range high                   +4.48%
   daily volatility                 +3.39%
 ```
 
-Best out-of-sample AUC **0.541**; smallest p-value against a naive baseline 0.080, before correcting for the four models tested here and the other stocks (the corrected count is in the summary).
+Best out-of-sample AUC **0.539**; smallest p-value against a naive baseline 0.125, before correcting for the four models tested here and the other stocks (the corrected count is in the summary).
 
 ![VST feature effects](forecast_VST.png)
 
 ### DELL
 
-Walk-forward test on 550 unseen days (2024-10-07 to 2026-12-15).
+Walk-forward test on 549 unseen days (2024-10-08 to 2026-12-15).
 
 | model | accuracy | always-majority accuracy | p (beats majority) | AUC | Brier | strategy Sharpe | buy & hold Sharpe |
 |---|---|---|---|---|---|---|---|
-| Majority class (baseline) | 0.516 | 0.516 | 0.517 | 0.471 | 0.25 | 1.018 | 1.018 |
-| Logistic regression | 0.491 | 0.516 | 0.892 | 0.511 | 0.255 | -0.106 | 1.018 |
-| Gradient boosting | 0.498 | 0.516 | 0.815 | 0.507 | 0.267 | 0.111 | 1.018 |
+| Majority class (baseline) | 0.515 | 0.515 | 0.517 | 0.469 | 0.25 | 1.003 | 1.003 |
+| Logistic regression | 0.501 | 0.515 | 0.766 | 0.512 | 0.255 | 0.062 | 1.003 |
+| Gradient boosting | 0.519 | 0.515 | 0.449 | 0.522 | 0.264 | 0.473 | 1.003 |
 
 | model | RMSE (bps) | R2 out-of-sample vs zero | direction hit rate | DM p (beats zero) |
 |---|---|---|---|---|
-| Zero / random walk (baseline) | 429.7 | 0.0 |  |  |
-| Ridge regression | 436.7 | -0.0325 | 0.485 | 0.988 |
-| Gradient boosting | 444.1 | -0.0682 | 0.525 | 0.999 |
+| Zero / random walk (baseline) | 430.0 | 0.0 |  |  |
+| Ridge regression | 435.8 | -0.0274 | 0.477 | 0.968 |
+| Gradient boosting | 444.6 | -0.0691 | 0.521 | 0.998 |
 
 Forecast for the next session:
 
 ```
-  P(up) | Logistic regression      55.5%
+  P(up) | Logistic regression      55.4%
   P(up) | Gradient boosting        63.3%
-  P(up) | historical base rate     51.9%
-  expected return (ridge)          +0.19%
-  80% range low                    -8.78%
-  80% range high                   +10.05%
+  P(up) | historical base rate     51.8%
+  expected return (ridge)          +0.17%
+  80% range low                    -8.80%
+  80% range high                   +10.03%
   daily volatility                 +7.32%
 ```
 
-Best out-of-sample AUC **0.511**; smallest p-value against a naive baseline 0.815, before correcting for the four models tested here and the other stocks (the corrected count is in the summary).
+Best out-of-sample AUC **0.522**; smallest p-value against a naive baseline 0.449, before correcting for the four models tested here and the other stocks (the corrected count is in the summary).
 
 ![DELL feature effects](forecast_DELL.png)
 
 ### TSM
 
-Walk-forward test on 550 unseen days (2024-10-07 to 2026-12-15).
+Walk-forward test on 549 unseen days (2024-10-08 to 2026-12-15).
 
 | model | accuracy | always-majority accuracy | p (beats majority) | AUC | Brier | strategy Sharpe | buy & hold Sharpe |
 |---|---|---|---|---|---|---|---|
-| Majority class (baseline) | 0.525 | 0.525 | 0.517 | 0.466 | 0.25 | 0.866 | 0.866 |
-| Logistic regression | 0.535 | 0.525 | 0.351 | 0.529 | 0.251 | 0.921 | 0.866 |
-| Gradient boosting | 0.507 | 0.525 | 0.815 | 0.537 | 0.257 | 0.498 | 0.866 |
+| Majority class (baseline) | 0.525 | 0.525 | 0.517 | 0.467 | 0.25 | 0.858 | 0.859 |
+| Logistic regression | 0.537 | 0.525 | 0.289 | 0.527 | 0.251 | 0.886 | 0.859 |
+| Gradient boosting | 0.53 | 0.525 | 0.416 | 0.53 | 0.259 | 1.06 | 0.859 |
 
 | model | RMSE (bps) | R2 out-of-sample vs zero | direction hit rate | DM p (beats zero) |
 |---|---|---|---|---|
-| Zero / random walk (baseline) | 276.1 | 0.0 |  |  |
-| Ridge regression | 275.7 | 0.0024 | 0.52 | 0.463 |
-| Gradient boosting | 283.1 | -0.0517 | 0.495 | 0.952 |
+| Zero / random walk (baseline) | 276.3 | 0.0 |  |  |
+| Ridge regression | 275.8 | 0.0035 | 0.512 | 0.446 |
+| Gradient boosting | 282.3 | -0.0439 | 0.506 | 0.925 |
 
 Forecast for the next session:
 
 ```
   P(up) | Logistic regression      49.3%
-  P(up) | Gradient boosting        57.3%
+  P(up) | Gradient boosting        54.5%
   P(up) | historical base rate     51.7%
-  expected return (ridge)          +0.03%
+  expected return (ridge)          +0.04%
   80% range low                    -5.94%
   80% range high                   +6.39%
   daily volatility                 +4.81%
 ```
 
-Best out-of-sample AUC **0.537**; smallest p-value against a naive baseline 0.351, before correcting for the four models tested here and the other stocks (the corrected count is in the summary).
+Best out-of-sample AUC **0.530**; smallest p-value against a naive baseline 0.289, before correcting for the four models tested here and the other stocks (the corrected count is in the summary).
 
 ![TSM feature effects](forecast_TSM.png)
 
 ### BE
 
-Walk-forward test on 550 unseen days (2024-10-07 to 2026-12-15).
+Walk-forward test on 549 unseen days (2024-10-08 to 2026-12-15).
 
 | model | accuracy | always-majority accuracy | p (beats majority) | AUC | Brier | strategy Sharpe | buy & hold Sharpe |
 |---|---|---|---|---|---|---|---|
-| Majority class (baseline) | 0.487 | 0.513 | 0.892 | 0.473 | 0.251 |  | 1.741 |
-| Logistic regression | 0.482 | 0.513 | 0.932 | 0.468 | 0.266 | 1.002 | 1.741 |
-| Gradient boosting | 0.476 | 0.513 | 0.96 | 0.475 | 0.269 | 0.744 | 1.741 |
+| Majority class (baseline) | 0.486 | 0.514 | 0.907 | 0.47 | 0.251 |  | 1.747 |
+| Logistic regression | 0.486 | 0.514 | 0.907 | 0.467 | 0.266 | 1.002 | 1.747 |
+| Gradient boosting | 0.497 | 0.514 | 0.791 | 0.472 | 0.269 | 1.146 | 1.747 |
 
 | model | RMSE (bps) | R2 out-of-sample vs zero | direction hit rate | DM p (beats zero) |
 |---|---|---|---|---|
-| Zero / random walk (baseline) | 671.2 | 0.0 |  |  |
-| Ridge regression | 688.5 | -0.0521 | 0.465 | 0.998 |
-| Gradient boosting | 688.4 | -0.0518 | 0.473 | 0.998 |
+| Zero / random walk (baseline) | 671.8 | 0.0 |  |  |
+| Ridge regression | 689.5 | -0.0532 | 0.466 | 0.999 |
+| Gradient boosting | 689.6 | -0.0538 | 0.457 | 0.998 |
 
 Forecast for the next session:
 
 ```
   P(up) | Logistic regression      55.2%
-  P(up) | Gradient boosting        62.3%
-  P(up) | historical base rate     49.3%
+  P(up) | Gradient boosting        64.4%
+  P(up) | historical base rate     49.4%
   expected return (ridge)          +0.21%
-  80% range low                    -10.21%
-  80% range high                   +11.83%
+  80% range low                    -10.20%
+  80% range high                   +11.84%
   daily volatility                 +8.56%
 ```
 
-Best out-of-sample AUC **0.475**; smallest p-value against a naive baseline 0.932, before correcting for the four models tested here and the other stocks (the corrected count is in the summary).
+Best out-of-sample AUC **0.472**; smallest p-value against a naive baseline 0.791, before correcting for the four models tested here and the other stocks (the corrected count is in the summary).
 
 ![BE feature effects](forecast_BE.png)
 
@@ -1085,21 +1085,21 @@ Best out-of-sample AUC **0.475**; smallest p-value against a naive baseline 0.93
 
 | ticker | rank | score | passes_filters | close | momentum_12_1 | momentum_6m | volatility | off_52w_high | forward_pe | pullback_entry | breakout_trigger | stop | stop_% | shares | position_$ | max_loss_$ | filter_notes |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| KO | 1 | +0.85 | True | 93.14 | +42.9% | +17.9% | +17.9% | -5.9% | 26.4 | 91.49 | 97.74 | 88.18 | -3.6% | 109 | 9972.0 | 360.0 |  |
-| LLY | 2 | +0.80 | True | 1331.11 | +35.6% | +20.0% | +30.2% | -7.8% | 26.0 | 1294.67 | 1431.4 | 1221.8 | -5.6% | 7 | 9063.0 | 510.0 |  |
-| V | 3 | +0.79 | True | 418.96 | +23.9% | +27.3% | +23.1% | -4.7% | 24.4 | 414.7 | 440.6 | 397.87 | -4.1% | 24 | 9953.0 | 404.0 |  |
-| AMD | 4 | +0.66 | True | 454.45 | +142.9% | -11.3% | +95.4% | -30.0% | 25.8 | 441.19 | 531.2 | 368.67 | -16.4% | 13 | 5735.0 | 943.0 |  |
-| AAPL | 5 | +0.62 | True | 326.57 | +29.1% | +10.5% | +21.4% | -8.9% | 30.9 | 319.36 | 359.26 | 304.95 | -4.5% | 31 | 9900.0 | 447.0 |  |
-| PG | 6 | +0.62 | True | 172.78 | +22.7% | +16.4% | +20.5% | -2.4% | 23.2 | 165.8 | 177.43 | 160.22 | -3.4% | 60 | 9948.0 | 334.0 |  |
+| KO | 1 | +0.85 | True | 93.14 | +42.9% | +17.9% | +17.9% | -5.9% | 26.3 | 91.49 | 97.74 | 88.18 | -3.6% | 109 | 9972.0 | 360.0 |  |
+| LLY | 2 | +0.81 | True | 1331.11 | +35.6% | +20.0% | +30.2% | -7.8% | 25.9 | 1294.67 | 1431.4 | 1221.8 | -5.6% | 7 | 9063.0 | 510.0 |  |
+| V | 3 | +0.79 | True | 418.96 | +23.9% | +27.3% | +23.1% | -4.7% | 24.7 | 414.7 | 440.6 | 397.87 | -4.1% | 24 | 9953.0 | 404.0 |  |
+| AMD | 4 | +0.65 | True | 454.45 | +142.9% | -11.3% | +95.4% | -30.0% | 28.8 | 441.19 | 531.2 | 368.67 | -16.4% | 13 | 5735.0 | 943.0 |  |
+| AAPL | 5 | +0.63 | True | 326.57 | +29.1% | +10.5% | +21.4% | -8.9% | 31.1 | 319.36 | 359.26 | 304.95 | -4.5% | 31 | 9900.0 | 447.0 |  |
+| PG | 6 | +0.63 | True | 172.78 | +22.7% | +16.4% | +20.5% | -2.4% | 23.1 | 165.8 | 177.43 | 160.22 | -3.4% | 60 | 9948.0 | 334.0 |  |
 | JNJ | 7 | +0.54 | True | 253.50 | +34.0% | +9.3% | +25.9% | -10.8% | 22.5 | 247.24 | 277.01 | 234.73 | -5.1% | 40 | 9890.0 | 501.0 |  |
-| COST | 8 | +0.45 | True | 1013.51 | +30.2% | +8.2% | +19.7% | -8.3% | 40.4 | 993.98 | 1107.25 | 954.93 | -3.9% | 10 | 9940.0 | 391.0 |  |
-| AMT | 9 | +0.33 | True | 195.61 | +10.1% | +9.2% | +31.0% | +0.0% | 28.0 | 186.06 | 196.0 | 177.27 | -4.7% | 53 | 9861.0 | 466.0 |  |
-| AMZN | 10 | +0.25 | True | 250.29 | +15.8% | +5.4% | +35.0% | -11.9% | 22.9 | 241.96 | 268.28 | 225.3 | -6.9% | 41 | 9920.0 | 683.0 |  |
-| IBM | 11 | -0.12 | True | 267.77 | -19.3% | +3.5% | +35.1% | -17.5% | 20.2 | 256.12 | 286.76 | 237.07 | -7.4% | 39 | 9989.0 | 743.0 |  |
-| XOM | 12 | +0.65 | False | 146.90 | +45.5% | +5.7% | +27.3% | -21.1% | 12.0 | 143.26 | 163.64 | 135.97 | -5.1% | 69 | 9885.0 | 503.0 | below 200-day SMA |
-| DELL | 13 | +0.62 | False | 322.70 | +148.2% | -22.8% | +97.5% | -45.1% | 9.3 | 293.67 | 376.93 | 235.6 | -19.8% | 17 | 4992.0 | 987.0 | below 200-day SMA |
-| MSFT | 14 | +0.46 | False | 422.29 | +9.8% | +11.9% | +31.4% | -23.9% | 17.4 | 407.08 | 508.32 | 376.65 | -7.5% | 24 | 9770.0 | 730.0 | below 200-day SMA |
-| LIN | 15 | +0.35 | False | 487.91 | +26.8% | -4.8% | +18.0% | -10.2% | 24.9 | 478.15 | 532.04 | 458.63 | -4.1% | 20 | 9563.0 | 390.0 | below 200-day SMA |
+| COST | 8 | +0.45 | True | 1013.51 | +30.2% | +8.2% | +19.7% | -8.3% | 40.7 | 993.98 | 1107.25 | 954.93 | -3.9% | 10 | 9940.0 | 391.0 |  |
+| AMT | 9 | +0.34 | True | 195.61 | +10.1% | +9.2% | +31.0% | +0.0% | 28.0 | 186.06 | 196.0 | 177.27 | -4.7% | 53 | 9861.0 | 466.0 |  |
+| AMZN | 10 | +0.25 | True | 250.29 | +15.8% | +5.4% | +35.0% | -11.9% | 23.7 | 241.96 | 268.28 | 225.3 | -6.9% | 41 | 9920.0 | 683.0 |  |
+| IBM | 11 | -0.12 | True | 267.77 | -19.3% | +3.5% | +35.1% | -17.5% | 20.4 | 256.12 | 286.76 | 237.07 | -7.4% | 39 | 9989.0 | 743.0 |  |
+| XOM | 12 | +0.66 | False | 146.90 | +45.5% | +5.7% | +27.3% | -21.1% | 12.3 | 143.26 | 163.64 | 135.97 | -5.1% | 69 | 9885.0 | 503.0 | below 200-day SMA |
+| DELL | 13 | +0.61 | False | 322.70 | +148.2% | -22.8% | +97.5% | -45.1% | 10.1 | 293.67 | 376.93 | 235.6 | -19.8% | 17 | 4992.0 | 987.0 | below 200-day SMA |
+| MSFT | 14 | +0.46 | False | 422.29 | +9.8% | +11.9% | +31.4% | -23.9% | 18.1 | 407.08 | 508.32 | 376.65 | -7.5% | 24 | 9770.0 | 730.0 | below 200-day SMA |
+| LIN | 15 | +0.36 | False | 487.91 | +26.8% | -4.8% | +18.0% | -10.2% | 25.2 | 478.15 | 532.04 | 458.63 | -4.1% | 20 | 9563.0 | 390.0 | below 200-day SMA |
 
 ## 7. Portfolio construction
 
@@ -1166,24 +1166,24 @@ Out-of-sample comparison, monthly rebalance (2025-04-01 to 2026-12-16):
 
 ## 8. Opening gaps: do pre-market moves carry into the day?
 
-Across 19,131 stock-days (18 watchlist stocks, 2021-12-20 to 2026-12-16), each 1% of opening gap went with a -0.02% move from the open to the close (95% block-bootstrap CI [-0.08%, +0.03%]): no reliable relationship, so the size of a gap has not told you which way the session goes.
+Across 19,118 stock-days (18 watchlist stocks, 2021-12-21 to 2026-12-16), each 1% of opening gap went with a -0.02% move from the open to the close (95% block-bootstrap CI [-0.08%, +0.03%]): no reliable relationship, so the size of a gap has not told you which way the session goes.
 
 | opening gap | days | avg gap | avg open-to-close | closed above open |
 |---|---|---|---|---|
-| gap down 3%+ | 837 | -5.3% | +0.31% | 50% |
-| down 1-3% | 2943 | -1.7% | +0.04% | 51% |
-| within 1% | 10967 | +0.0% | +0.02% | 51% |
+| gap down 3%+ | 835 | -5.3% | +0.32% | 50% |
+| down 1-3% | 2933 | -1.7% | +0.04% | 51% |
+| within 1% | 10966 | +0.0% | +0.02% | 51% |
 | up 1-3% | 3410 | +1.7% | +0.09% | 52% |
 | gap up 3%+ | 974 | +5.6% | -0.14% | 47% |
 
 ## 9. Deciding before the open vs at the previous close
 
-From 2022-03-16 to 2026-12-15 (239 weekly decisions, both traded at the open), labels set with the pre-market price returned +37.6% a year (worst drawdown -38.3%) against +29.8% (-46.4%) for labels set at the previous close; the two agreed on 89% of stock-weeks. Sharpe ratio difference +0.17 (95% block-bootstrap CI [-0.03, +0.37]): deciding before the open has been **not distinguishable from deciding on the previous close**.
+From 2022-03-17 to 2026-12-15 (239 weekly decisions, both traded at the open), labels set with the pre-market price returned +41.8% a year (worst drawdown -35.9%) against +36.1% (-41.3%) for labels set at the previous close; the two agreed on 88% of stock-weeks. Sharpe ratio difference +0.12 (95% block-bootstrap CI [-0.06, +0.30]): deciding before the open has been **not distinguishable from deciding on the previous close**.
 
 | strategy | CAGR | Volatility | Sharpe | Max drawdown |
 |---|---|---|---|---|
-| Board on the previous close | +29.8% | 35.6% | 0.91 | -46.4% |
-| Board on the pre-market price | +37.6% | 35.1% | 1.09 | -38.3% |
-| Equal-weight watchlist | +42.9% | 35.7% | 1.18 | -40.7% |
+| Board on the previous close | +36.1% | 34.6% | 1.06 | -41.3% |
+| Board on the pre-market price | +41.8% | 34.5% | 1.19 | -35.9% |
+| Equal-weight watchlist | +42.3% | 35.7% | 1.17 | -40.7% |
 
 The pre-market version uses the official opening price as a stand-in for the last pre-market trade (free pre-market history is only days long), which slightly flatters it.

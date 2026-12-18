@@ -67,9 +67,9 @@ What each label means: **BUY**: keep or add if you own it, buy near the pullback
 
 ### Does the board work?
 
-Trading the labels since 2022-03-15 (buy on BUY; exit on SELL, REDUCE or AVOID; weekly, next-day execution, 5 bp costs) returned **+33.4% a year** with a worst drawdown of -47.9%, versus +42.5% and -36.8% for holding every watchlist stock in equal weight. The Sharpe ratio difference is -0.17 (95% block-bootstrap CI [-0.69, +0.31]): **not distinguishable from simply holding the watchlist**. *Stability: same verdict in 10 of the last 10 runs.*
+Trading the labels since 2022-03-16 (buy on BUY; exit on SELL, REDUCE or AVOID; weekly, next-day execution, 5 bp costs) returned **+32.6% a year** with a worst drawdown of -39.1%, versus +42.4% and -36.8% for holding every watchlist stock in equal weight. The Sharpe ratio difference is -0.18 (95% block-bootstrap CI [-0.63, +0.23]): **not distinguishable from simply holding the watchlist**. *Stability: same verdict in 10 of the last 10 runs.*
 
-Label by label: BUY labels were followed by +0.3% versus the watchlist average over 21 days (p = 0.74, 240 observations); SELL labels were followed by -1.3% versus the watchlist average over 21 days (p = 0.58, 85 observations).
+Label by label: BUY labels were followed by +0.7% versus the watchlist average over 21 days (p = 0.56, 239 observations); SELL labels were followed by -2.7% versus the watchlist average over 21 days (p = 0.13, 84 observations).
 
 ![Board strategy vs holding](reports/board_equity.png)
 
@@ -79,18 +79,18 @@ These tests use stocks chosen today, which flatters every long-only strategy (su
 
 Six common timing rules (the 50/200-day average cross, holding only above the 50-day average, MACD above its signal line, RSI 30/70, a 20% trailing stop, a volume breakout) are backtested on each of the 16 watchlist stocks (SKHY, SPCX not yet: too little history), trading at the next close with 5 bp costs, and compared with simply holding the stock, using a 95% block-bootstrap confidence interval for the difference in Sharpe ratio.
 
-Of 96 rule-by-stock tests, **0 beat buy & hold** and **4 did worse**; about 2.4 of each would be expected by chance, so this is **no more than chance alone would produce**: no rule has shown an edge. Worse: RSI 30/70 on NVDA (-1.28, CI [-2.41, -0.22]); 50/200 SMA cross on ALAB (-0.94, CI [-1.78, -0.27]); MACD > signal on FSLR (-0.67, CI [-1.36, -0.04]); Close > 50-day SMA on VST (-0.62, CI [-1.26, -0.00]).
+Of 96 rule-by-stock tests, **0 beat buy & hold** and **4 did worse**; about 2.4 of each would be expected by chance, so this is **no more than chance alone would produce**: no rule has shown an edge. Worse: RSI 30/70 on NVDA (-1.28, CI [-2.41, -0.27]); 50/200 SMA cross on ALAB (-0.94, CI [-1.78, -0.27]); MACD > signal on FSLR (-0.67, CI [-1.35, -0.03]); Close > 50-day SMA on VST (-0.62, CI [-1.23, -0.02]).
 
-Where the rules do help is in drawdowns: **a volume breakout** made the worst fall shallower by a median 16 percentage points across stocks, at a median Sharpe cost of 0.20, while in the market 38% of the time.
+Where the rules do help is in drawdowns: **a volume breakout** made the worst fall shallower by a median 16 percentage points across stocks, at a median Sharpe cost of 0.21, while in the market 38% of the time.
 
 | Rule | Beat holding | Did worse | Median Sharpe vs holding | Median change in worst drawdown | Time in market |
 |---|---:|---:|---:|---:|---:|
-| 50/200 SMA cross | 0 of 16 | 1 of 16 | -0.17 | about the same | 71% |
-| Close > 50-day SMA | 0 of 16 | 1 of 16 | -0.17 | 9 points shallower | 61% |
-| MACD > signal | 0 of 16 | 1 of 16 | -0.43 | 3 points shallower | 51% |
-| RSI 30/70 | 0 of 16 | 1 of 16 | -0.33 | 15 points shallower | 27% |
-| Trailing stop 20% | 0 of 16 | 0 of 16 | -0.20 | 3 points shallower | 83% |
-| Volume breakout | 0 of 16 | 0 of 16 | -0.20 | 16 points shallower | 38% |
+| 50/200 SMA cross | 0 of 16 | 1 of 16 | -0.18 | about the same | 71% |
+| Close > 50-day SMA | 0 of 16 | 1 of 16 | -0.18 | 9 points shallower | 61% |
+| MACD > signal | 0 of 16 | 1 of 16 | -0.44 | 3 points shallower | 51% |
+| RSI 30/70 | 0 of 16 | 1 of 16 | -0.34 | 15 points shallower | 27% |
+| Trailing stop 20% | 0 of 16 | 0 of 16 | -0.19 | 3 points shallower | 83% |
+| Volume breakout | 0 of 16 | 0 of 16 | -0.21 | 16 points shallower | 38% |
 
 ![Each rule vs holding the stock](reports/rules_vs_buyhold.png)
 
@@ -102,10 +102,10 @@ Per-stock tables with returns, drawdowns and p-values: [`reports/REPORT.md`](rep
 
 - Sell-signal event study: **6 of 33** rule-by-horizon tests show significantly weaker returns after the signal once the false discovery rate is controlled (q < 0.10): below_sma50 (5d), below_sma50 (21d), below_sma50 (63d), below_sma200 (5d), below_sma200 (21d), death_cross (5d). *Stability: significant in the last 10 runs: below_sma50 (5d) in 3, below_sma50 (21d) in 3, below_sma50 (63d) in 2, below_sma200 (5d) in 1, below_sma200 (21d) in 4, death_cross (5d) in 2.*
 - Single-stock rule backtests: of 96 rule-by-stock tests on 16 stocks, **0** had a significantly higher Sharpe ratio than buy & hold and 4 a significantly lower one. About 2.4 of each would be expected by chance with 96 tests: no more than chance alone would produce, so no rule has shown an edge. *Stability: same verdict in 10 of the last 10 runs.*
-- Next-day forecasts: **0 of 64** model-vs-baseline tests (4 models x 16 stocks) beat their naive baseline once the false discovery rate is controlled (q < 0.10), with a median out-of-sample AUC of 0.53 (0.50 is a coin flip): no reliable edge (smallest uncorrected p-value 0.022). *Stability: a test survived correction in 0 of the last 10 runs.*
+- Next-day forecasts: **0 of 64** model-vs-baseline tests (4 models x 16 stocks) beat their naive baseline once the false discovery rate is controlled (q < 0.10), with a median out-of-sample AUC of 0.53 (0.50 is a coin flip): no reliable edge (smallest uncorrected p-value 0.068). *Stability: a test survived correction in 0 of the last 10 runs.*
 - Risk concentration: in an equal-weight portfolio of 22 assets (16 watchlist stocks plus 6 diversifiers), the watchlist stocks make up 73% of the money and **98% of the risk**; the largest risk contributors are BE, ALAB, MRVL. Not yet included for lack of history: SKHY, SPCX.
-- Pre-market vs close: from 2022-03-16 to 2026-12-15 (239 weekly decisions, both traded at the open), labels set with the pre-market price returned +37.6% a year (worst drawdown -38.3%) against +29.8% (-46.4%) for labels set at the previous close; the two agreed on 89% of stock-weeks. Sharpe ratio difference +0.17 (95% block-bootstrap CI [-0.03, +0.37]): deciding before the open has been **not distinguishable from deciding on the previous close**. *Stability: same verdict in 10 of the last 10 runs.*
-- Opening gaps: across 19,131 stock-days (18 watchlist stocks, 2021-12-20 to 2026-12-16), each 1% of opening gap went with a -0.02% move from the open to the close (95% block-bootstrap CI [-0.08%, +0.03%]): no reliable relationship, so the size of a gap has not told you which way the session goes. *Stability: same verdict in 10 of the last 10 runs.*
+- Pre-market vs close: from 2022-03-17 to 2026-12-15 (239 weekly decisions, both traded at the open), labels set with the pre-market price returned +41.8% a year (worst drawdown -35.9%) against +36.1% (-41.3%) for labels set at the previous close; the two agreed on 88% of stock-weeks. Sharpe ratio difference +0.12 (95% block-bootstrap CI [-0.06, +0.30]): deciding before the open has been **not distinguishable from deciding on the previous close**. *Stability: same verdict in 10 of the last 10 runs.*
+- Opening gaps: across 19,118 stock-days (18 watchlist stocks, 2021-12-21 to 2026-12-16), each 1% of opening gap went with a -0.02% move from the open to the close (95% block-bootstrap CI [-0.08%, +0.03%]): no reliable relationship, so the size of a gap has not told you which way the session goes. *Stability: same verdict in 10 of the last 10 runs.*
 
 Live track record: 29 trading days of labels logged since 2026-11-03 in [`reports/board_log.csv`](reports/board_log.csv), so the board can later be judged on signals it published before the prices moved.
 
