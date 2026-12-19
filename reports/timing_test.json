@@ -1,6 +1,6 @@
 {
-  "sentence": "From 2022-03-17 to 2026-12-15 (239 weekly decisions, both traded at the open), labels set with the pre-market price returned +41.8% a year (worst drawdown -35.9%) against +36.1% (-41.3%) for labels set at the previous close; the two agreed on 88% of stock-weeks. Sharpe ratio difference +0.12 (95% block-bootstrap CI [-0.06, +0.30]): deciding before the open has been **not distinguishable from deciding on the previous close**.",
-  "end": "2026-12-15",
+  "sentence": "From 2022-03-17 to 2026-12-16 (239 weekly decisions, both traded at the open), labels set with the pre-market price returned +42.3% a year (worst drawdown -35.9%) against +36.5% (-41.3%) for labels set at the previous close; the two agreed on 88% of stock-weeks. Sharpe ratio difference +0.12 (95% block-bootstrap CI [-0.06, +0.31]): deciding before the open has been **not distinguishable from deciding on the previous close**.",
+  "end": "2026-12-16",
   "stability": "same verdict in 10 of the last 10 runs",
   "gap_stability": "same verdict in 10 of the last 10 runs"
 }
