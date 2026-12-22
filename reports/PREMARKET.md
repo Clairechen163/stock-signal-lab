@@ -1,4 +1,4 @@
-# Intraday board, 14:39 ET on 2026-12-22
+# Intraday board, 15:22 ET on 2026-12-22
 
 > Educational research code, not investment advice. Past results do not predict future returns.
 
@@ -6,24 +6,24 @@ The board's rules with each stock's latest trade standing in for today's close; 
 
 | ticker | label now | board at close | close | latest | change | pullback entry | breakout | stop | session | what the move changes |
 |---|---|---|---|---|---|---|---|---|---|---|
-| AMD | BUY | BUY | 504.94 | 473.74 | -6.2% | 446.27 | 513.87 | 375.93 | regular session | now below 50-day average (491.97) |
-| AMZN | BUY | BUY | 269.62 | 272.01 | +0.9% | 257.11 | 272.55 | 241.50 | regular session | now above breakout level (270.16) |
-| IBM | BUY | BUY | 281.44 | 280.95 | -0.2% | 266.12 | 286.76 | 248.22 | regular session |  |
-| TSLA | BUY | BUY | 391.54 | 393.02 | +0.4% | 384.41 | 425.61 | 350.35 | regular session |  |
-| SPCX | WATCH* | WATCH* | 151.77 | 151.25 | -0.3% | 141.57 | 154.31 | 127.89 | regular session |  |
-| CEG | WATCH | WATCH | 280.73 | 278.25 | -0.9% | 257.93 | 281.29 | 235.63 | regular session |  |
-| VST | WATCH | WATCH | 148.90 | 147.57 | -0.9% | 134.91 | 149.20 | 122.68 | regular session |  |
-| SKHY | AVOID* | AVOID* | 131.37 | 125.36 | -4.6% |  |  |  | regular session |  |
-| DELL | AVOID (changed) | REDUCE | 355.68 | 346.36 | -2.6% |  |  |  | regular session | rule now off: volatility spike |
-| TSM | REDUCE | REDUCE | 358.04 | 346.33 | -3.3% |  |  |  | regular session |  |
-| ETN | REDUCE | REDUCE | 337.04 | 329.09 | -2.4% |  |  |  | regular session |  |
-| GOOG | REDUCE | REDUCE | 285.87 | 285.73 | -0.0% |  |  |  | regular session |  |
-| GEV | REDUCE | REDUCE | 822.17 | 799.08 | -2.8% |  |  |  | regular session | now below 50-day average (813.49) |
-| BE | REDUCE | REDUCE | 210.72 | 205.07 | -2.7% |  |  |  | regular session |  |
-| MRVL | REDUCE | REDUCE | 174.90 | 160.79 | -8.1% |  |  |  | regular session |  |
-| ALAB | REDUCE | REDUCE | 224.49 | 208.92 | -6.9% |  |  |  | regular session |  |
-| FSLR | REDUCE | REDUCE | 153.15 | 151.01 | -1.4% |  |  |  | regular session |  |
-| NVDA | SELL | SELL | 141.44 | 135.55 | -4.2% |  |  |  | regular session |  |
+| AMD | BUY | BUY | 504.94 | 469.36 | -7.0% | 446.05 | 513.87 | 375.09 | regular session | now below 50-day average (491.97) |
+| AMZN | BUY | BUY | 269.62 | 272.02 | +0.9% | 257.11 | 272.57 | 241.50 | regular session | now above breakout level (270.16) |
+| IBM | BUY | BUY | 281.44 | 280.06 | -0.5% | 266.07 | 286.76 | 248.05 | regular session |  |
+| TSLA | BUY | BUY | 391.54 | 391.58 | +0.0% | 384.33 | 425.61 | 350.49 | regular session |  |
+| SPCX | WATCH* | WATCH* | 151.77 | 150.08 | -1.1% | 141.55 | 154.31 | 127.70 | regular session |  |
+| CEG | WATCH | WATCH | 280.73 | 278.68 | -0.7% | 257.94 | 281.29 | 235.70 | regular session |  |
+| VST | WATCH | WATCH | 148.90 | 147.65 | -0.8% | 134.91 | 149.20 | 122.69 | regular session |  |
+| SKHY | AVOID* | AVOID* | 131.37 | 124.53 | -5.2% |  |  |  | regular session |  |
+| DELL | AVOID (changed) | REDUCE | 355.68 | 344.55 | -3.1% |  |  |  | regular session | rule now off: volatility spike |
+| TSM | REDUCE | REDUCE | 358.04 | 345.38 | -3.5% |  |  |  | regular session |  |
+| ETN | REDUCE | REDUCE | 337.04 | 328.39 | -2.6% |  |  |  | regular session |  |
+| GOOG | REDUCE | REDUCE | 285.87 | 285.27 | -0.2% |  |  |  | regular session |  |
+| GEV | REDUCE | REDUCE | 822.17 | 795.49 | -3.2% |  |  |  | regular session | now below 50-day average (813.49) |
+| BE | REDUCE | REDUCE | 210.72 | 203.25 | -3.5% |  |  |  | regular session |  |
+| MRVL | REDUCE | REDUCE | 174.90 | 159.88 | -8.6% |  |  |  | regular session |  |
+| ALAB | REDUCE | REDUCE | 224.49 | 206.51 | -8.0% |  |  |  | regular session |  |
+| FSLR | REDUCE | REDUCE | 153.15 | 151.60 | -1.0% |  |  |  | regular session |  |
+| NVDA | SELL | SELL | 141.44 | 135.05 | -4.5% |  |  |  | regular session |  |
 
 ## Does deciding before the open help?
 
