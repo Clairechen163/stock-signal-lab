@@ -1,4 +1,4 @@
-# Intraday board, 14:20 ET on 2026-12-23
+# Intraday board, 14:55 ET on 2026-12-23
 
 > Educational research code, not investment advice. Past results do not predict future returns.
 
@@ -6,24 +6,24 @@ The board's rules with each stock's latest trade standing in for today's close; 
 
 | ticker | label now | board at close | close | latest | change | pullback entry | breakout | stop | session | what the move changes |
 |---|---|---|---|---|---|---|---|---|---|---|
-| AMD | BUY | BUY | 504.94 | 478.00 | -5.3% | 446.48 | 513.87 | 376.76 | regular session | now below 50-day average (491.97) |
-| AMZN | BUY | BUY | 269.62 | 272.04 | +0.9% | 257.11 | 272.58 | 241.50 | regular session | now above breakout level (270.16) |
-| IBM | BUY | BUY | 281.44 | 279.93 | -0.5% | 266.07 | 286.76 | 248.03 | regular session |  |
-| TSLA | BUY | BUY | 391.54 | 393.19 | +0.4% | 384.41 | 425.61 | 350.34 | regular session |  |
-| SPCX | WATCH* | WATCH* | 151.77 | 155.91 | +2.7% | 141.66 | 156.22 | 127.47 | regular session | now above breakout level (154.31) |
-| CEG | WATCH | WATCH | 280.73 | 281.78 | +0.4% | 258.00 | 282.34 | 235.90 | regular session | now above breakout level (281.29) |
-| VST | WATCH | WATCH | 148.90 | 148.98 | +0.1% | 134.93 | 149.28 | 122.88 | regular session |  |
-| SKHY | AVOID* | AVOID* | 131.37 | 126.07 | -4.0% |  |  |  | regular session |  |
-| DELL | AVOID (changed) | REDUCE | 355.68 | 358.14 | +0.7% |  |  |  | regular session | rule now off: volatility spike |
-| TSM | REDUCE | REDUCE | 358.04 | 346.84 | -3.1% |  |  |  | regular session |  |
-| ETN | REDUCE | REDUCE | 337.04 | 333.18 | -1.1% |  |  |  | regular session |  |
-| GOOG | REDUCE | REDUCE | 285.87 | 284.78 | -0.4% |  |  |  | regular session |  |
-| GEV | REDUCE | REDUCE | 822.17 | 809.66 | -1.5% |  |  |  | regular session | now below 50-day average (813.49) |
-| BE | REDUCE | REDUCE | 210.72 | 213.35 | +1.2% |  |  |  | regular session |  |
-| MRVL | REDUCE | REDUCE | 174.90 | 161.13 | -7.9% |  |  |  | regular session |  |
-| ALAB | REDUCE | REDUCE | 224.49 | 206.88 | -7.8% |  |  |  | regular session |  |
-| FSLR | REDUCE | REDUCE | 153.15 | 149.49 | -2.4% |  |  |  | regular session |  |
-| NVDA | SELL | SELL | 141.44 | 138.63 | -2.0% |  |  |  | regular session |  |
+| AMD | BUY | BUY | 504.94 | 479.40 | -5.1% | 446.55 | 513.87 | 377.03 | regular session | now below 50-day average (491.97) |
+| AMZN | BUY | BUY | 269.62 | 272.27 | +1.0% | 257.12 | 272.81 | 241.48 | regular session | now above breakout level (270.16) |
+| IBM | BUY | BUY | 281.44 | 279.70 | -0.6% | 266.06 | 286.76 | 247.98 | regular session |  |
+| TSLA | BUY | BUY | 391.54 | 393.87 | +0.6% | 384.45 | 425.61 | 350.27 | regular session |  |
+| SPCX | WATCH* | WATCH* | 151.77 | 155.63 | +2.5% | 141.66 | 155.94 | 127.50 | regular session | now above breakout level (154.31) |
+| CEG | WATCH | WATCH | 280.73 | 281.70 | +0.3% | 258.00 | 282.27 | 235.91 | regular session | now above breakout level (281.29) |
+| VST | WATCH | WATCH | 148.90 | 149.02 | +0.1% | 134.94 | 149.32 | 122.88 | regular session |  |
+| SKHY | AVOID* | AVOID* | 131.37 | 126.38 | -3.8% |  |  |  | regular session |  |
+| DELL | AVOID (changed) | REDUCE | 355.68 | 358.58 | +0.8% |  |  |  | regular session | rule now off: volatility spike |
+| TSM | REDUCE | REDUCE | 358.04 | 347.41 | -3.0% |  |  |  | regular session |  |
+| ETN | REDUCE | REDUCE | 337.04 | 334.33 | -0.8% |  |  |  | regular session |  |
+| GOOG | REDUCE | REDUCE | 285.87 | 285.31 | -0.2% |  |  |  | regular session |  |
+| GEV | REDUCE | REDUCE | 822.17 | 811.35 | -1.3% |  |  |  | regular session | now below 50-day average (813.49) |
+| BE | REDUCE | REDUCE | 210.72 | 214.22 | +1.7% |  |  |  | regular session |  |
+| MRVL | REDUCE | REDUCE | 174.90 | 161.81 | -7.5% |  |  |  | regular session |  |
+| ALAB | REDUCE | REDUCE | 224.49 | 207.71 | -7.5% |  |  |  | regular session |  |
+| FSLR | REDUCE | REDUCE | 153.15 | 149.63 | -2.3% |  |  |  | regular session |  |
+| NVDA | SELL | SELL | 141.44 | 139.64 | -1.3% |  |  |  | regular session |  |
 
 ## Does deciding before the open help?
 
