@@ -29,4 +29,4 @@ as_of,watchlist,event_tests,event_significant,backtest_tests,backtest_better,bac
 2026-12-14,ALAB;AMD;NVDA;MRVL;GOOG;FSLR;SKHY;ETN;TSLA;SPCX;AMZN;IBM;GEV;CEG;VST;DELL;TSM;BE,33,,96,0,3,False,64,0,0.523,not distinguishable,not distinguishable,none
 2026-12-16,ALAB;AMD;NVDA;MRVL;GOOG;FSLR;SKHY;ETN;TSLA;SPCX;AMZN;IBM;GEV;CEG;VST;DELL;TSM;BE,33,below_sma50 (5d);below_sma50 (21d);below_sma50 (63d);below_sma200 (5d);below_sma200 (21d);death_cross (5d),96,0,4,False,64,0,0.529,not distinguishable,not distinguishable,none
 2026-12-17,ALAB;AMD;NVDA;MRVL;GOOG;FSLR;SKHY;ETN;TSLA;SPCX;AMZN;IBM;GEV;CEG;VST;DELL;TSM;BE,33,below_sma50 (5d);below_sma50 (21d);below_sma50 (63d);below_sma200 (5d);below_sma200 (21d);death_cross (5d),96,0,6,False,64,0,0.526,not distinguishable,not distinguishable,none
-2026-12-21,ALAB;AMD;NVDA;MRVL;GOOG;FSLR;SKHY;ETN;TSLA;SPCX;AMZN;IBM;GEV;CEG;VST;DELL;TSM;BE,33,below_sma50 (5d),96,0,8,False,64,0,0.528,not distinguishable,not distinguishable,none
+2026-12-21,ALAB;AMD;NVDA;MRVL;GOOG;FSLR;SKHY;ETN;TSLA;SPCX;AMZN;IBM;GEV;CEG;VST;DELL;TSM;BE,33,,96,0,6,False,64,0,0.53,not distinguishable,not distinguishable,none
