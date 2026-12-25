@@ -119,9 +119,9 @@ Full tables and charts: [`reports/REPORT.md`](reports/REPORT.md).
 
 | Ticker | After-hours label | Board at last close | Last close | After-hours | Change | Buy zone (pullback / breakout) | Stop | What the move changes |
 |---|---|---|---:|---:|---:|---|---:|---|
-| AMZN | **BUY** | BUY | 274.21 | 273.83 | -0.1% | 259.69 / 274.76 | 245.30 | — |
+| AMZN | **BUY** | BUY | 274.21 | 273.83 | -0.1% | 259.69 / 274.76 | 245.29 | — |
 | IBM | **BUY** | BUY | 284.53 | 284.24 | -0.1% | 270.39 / 286.76 | 253.03 | — |
-| TSLA | **BUY** | BUY | 393.52 | 392.14 | -0.4% | 385.50 / 425.61 | 352.81 | — |
+| TSLA | **BUY** | BUY | 393.52 | 392.14 | -0.4% | 385.50 / 425.61 | 352.80 | — |
 | AMD | **WATCH** | WATCH | 481.10 | 479.70 | -0.3% | 453.83 / 513.87 | 386.82 | — |
 | SPCX | **WATCH**\* | WATCH* | 155.15 | 154.99 | -0.1% | 143.35 / 155.46 | 129.32 | — |
 | CEG | **WATCH** | WATCH | 280.65 | 279.42 | -0.4% | 257.72 / 282.22 | 236.94 | — |
@@ -130,7 +130,7 @@ Full tables and charts: [`reports/REPORT.md`](reports/REPORT.md).
 | DELL | **REDUCE** | REDUCE | 369.71 | 368.00 | -0.5% | — | — | now below 50-day average (369.35) |
 | TSM | **REDUCE** | REDUCE | 348.11 | 347.10 | -0.3% | — | — | — |
 | ETN | **REDUCE** | REDUCE | 335.28 | 335.15 | -0.0% | — | — | — |
-| BE | **REDUCE** | REDUCE | 212.42 | 212.00 | -0.2% | — | — | — |
+| BE | **REDUCE** | REDUCE | 212.42 | 211.90 | -0.2% | — | — | — |
 | GOOG | **REDUCE** | REDUCE | 289.20 | 287.81 | -0.5% | — | — | — |
 | GEV | **REDUCE** | REDUCE | 813.74 | 813.61 | -0.0% | — | — | — |
 | MRVL | **REDUCE** | REDUCE | 160.61 | 159.89 | -0.4% | — | — | — |
@@ -140,7 +140,7 @@ Full tables and charts: [`reports/REPORT.md`](reports/REPORT.md).
 
 The two volume rules keep their value from the last close, because a part-day's volume can't be compared with a full session's, so a label changes here only when the price move switches a price-based rule; the last column says which. A label marked `*` is provisional (short history). The close-based board above stays the reference: it is the one with the longer live track record.
 
-**Does deciding before the open help?** From 2022-03-23 to 2026-12-22 (239 weekly decisions, both traded at the open), labels set with the pre-market price returned +38.5% a year (worst drawdown -38.3%) against +30.6% (-46.4%) for labels set at the previous close; the two agreed on 89% of stock-weeks. Sharpe ratio difference +0.18 (95% block-bootstrap CI [-0.03, +0.37]): deciding before the open has been **not distinguishable from deciding on the previous close**. *Stability: same verdict in 10 of the last 10 runs.* The test uses the official opening price as a stand-in for the last pre-market trade, because free pre-market history only goes back a few days; every run logs real pre-market labels to `reports/premarket_log.csv` for a direct test later.
+**Does deciding before the open help?** From 2022-03-23 to 2026-12-23 (239 weekly decisions, both traded at the open), labels set with the pre-market price returned +38.8% a year (worst drawdown -38.3%) against +30.9% (-46.4%) for labels set at the previous close; the two agreed on 89% of stock-weeks. Sharpe ratio difference +0.18 (95% block-bootstrap CI [-0.03, +0.37]): deciding before the open has been **not distinguishable from deciding on the previous close**. *Stability: same verdict in 10 of the last 10 runs.* The test uses the official opening price as a stand-in for the last pre-market trade, because free pre-market history only goes back a few days; every run logs real pre-market labels to `reports/premarket_log.csv` for a direct test later.
 
 **Do opening gaps carry into the day?** Across 19,174 stock-days (18 watchlist stocks, 2021-12-28 to 2026-12-24), each 1% of opening gap went with a -0.02% move from the open to the close (95% block-bootstrap CI [-0.08%, +0.03%]): no reliable relationship, so the size of a gap has not told you which way the session goes. *Stability: same verdict in 10 of the last 10 runs.*
 

@@ -6,9 +6,9 @@ The board's rules with each stock's latest trade standing in for today's close; 
 
 | ticker | label now | board at close | close | latest | change | pullback entry | breakout | stop | session | what the move changes |
 |---|---|---|---|---|---|---|---|---|---|---|
-| AMZN | BUY | BUY | 274.21 | 273.83 | -0.1% | 259.69 | 274.76 | 245.30 | after-hours |  |
+| AMZN | BUY | BUY | 274.21 | 273.83 | -0.1% | 259.69 | 274.76 | 245.29 | after-hours |  |
 | IBM | BUY | BUY | 284.53 | 284.24 | -0.1% | 270.39 | 286.76 | 253.03 | after-hours |  |
-| TSLA | BUY | BUY | 393.52 | 392.14 | -0.4% | 385.50 | 425.61 | 352.81 | after-hours |  |
+| TSLA | BUY | BUY | 393.52 | 392.14 | -0.4% | 385.50 | 425.61 | 352.80 | after-hours |  |
 | AMD | WATCH | WATCH | 481.10 | 479.70 | -0.3% | 453.83 | 513.87 | 386.82 | after-hours |  |
 | SPCX | WATCH* | WATCH* | 155.15 | 154.99 | -0.1% | 143.35 | 155.46 | 129.32 | after-hours |  |
 | CEG | WATCH | WATCH | 280.65 | 279.42 | -0.4% | 257.72 | 282.22 | 236.94 | regular session (no trades yet today) |  |
@@ -17,7 +17,7 @@ The board's rules with each stock's latest trade standing in for today's close; 
 | DELL | REDUCE | REDUCE | 369.71 | 368.00 | -0.5% |  |  |  | after-hours | now below 50-day average (369.35) |
 | TSM | REDUCE | REDUCE | 348.11 | 347.10 | -0.3% |  |  |  | after-hours |  |
 | ETN | REDUCE | REDUCE | 335.28 | 335.15 | -0.0% |  |  |  | regular session (no trades yet today) |  |
-| BE | REDUCE | REDUCE | 212.42 | 212.00 | -0.2% |  |  |  | after-hours |  |
+| BE | REDUCE | REDUCE | 212.42 | 211.90 | -0.2% |  |  |  | after-hours |  |
 | GOOG | REDUCE | REDUCE | 289.20 | 287.81 | -0.5% |  |  |  | after-hours |  |
 | GEV | REDUCE | REDUCE | 813.74 | 813.61 | -0.0% |  |  |  | after-hours |  |
 | MRVL | REDUCE | REDUCE | 160.61 | 159.89 | -0.4% |  |  |  | after-hours |  |
@@ -27,7 +27,7 @@ The board's rules with each stock's latest trade standing in for today's close; 
 
 ## Does deciding before the open help?
 
-From 2022-03-23 to 2026-12-22 (239 weekly decisions, both traded at the open), labels set with the pre-market price returned +38.5% a year (worst drawdown -38.3%) against +30.6% (-46.4%) for labels set at the previous close; the two agreed on 89% of stock-weeks. Sharpe ratio difference +0.18 (95% block-bootstrap CI [-0.03, +0.37]): deciding before the open has been **not distinguishable from deciding on the previous close**. *Stability: same verdict in 10 of the last 10 runs.*
+From 2022-03-23 to 2026-12-23 (239 weekly decisions, both traded at the open), labels set with the pre-market price returned +38.8% a year (worst drawdown -38.3%) against +30.9% (-46.4%) for labels set at the previous close; the two agreed on 89% of stock-weeks. Sharpe ratio difference +0.18 (95% block-bootstrap CI [-0.03, +0.37]): deciding before the open has been **not distinguishable from deciding on the previous close**. *Stability: same verdict in 10 of the last 10 runs.*
 
 ## Do opening gaps carry into the day?
 
