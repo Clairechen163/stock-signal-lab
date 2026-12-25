@@ -17,7 +17,7 @@ The board's rules with each stock's latest trade standing in for today's close; 
 | DELL | REDUCE | REDUCE | 369.71 | 368.00 | -0.5% |  |  |  | after-hours | now below 50-day average (369.35) |
 | TSM | REDUCE | REDUCE | 348.11 | 347.10 | -0.3% |  |  |  | after-hours |  |
 | ETN | REDUCE | REDUCE | 335.28 | 335.15 | -0.0% |  |  |  | regular session (no trades yet today) |  |
-| BE | REDUCE | REDUCE | 212.42 | 211.90 | -0.2% |  |  |  | after-hours |  |
+| BE | REDUCE | REDUCE | 212.42 | 212.00 | -0.2% |  |  |  | after-hours |  |
 | GOOG | REDUCE | REDUCE | 289.20 | 287.81 | -0.5% |  |  |  | after-hours |  |
 | GEV | REDUCE | REDUCE | 813.74 | 813.61 | -0.0% |  |  |  | after-hours |  |
 | MRVL | REDUCE | REDUCE | 160.61 | 159.89 | -0.4% |  |  |  | after-hours |  |

@@ -130,7 +130,7 @@ Full tables and charts: [`reports/REPORT.md`](reports/REPORT.md).
 | DELL | **REDUCE** | REDUCE | 369.71 | 368.00 | -0.5% | — | — | now below 50-day average (369.35) |
 | TSM | **REDUCE** | REDUCE | 348.11 | 347.10 | -0.3% | — | — | — |
 | ETN | **REDUCE** | REDUCE | 335.28 | 335.15 | -0.0% | — | — | — |
-| BE | **REDUCE** | REDUCE | 212.42 | 211.90 | -0.2% | — | — | — |
+| BE | **REDUCE** | REDUCE | 212.42 | 212.00 | -0.2% | — | — | — |
 | GOOG | **REDUCE** | REDUCE | 289.20 | 287.81 | -0.5% | — | — | — |
 | GEV | **REDUCE** | REDUCE | 813.74 | 813.61 | -0.0% | — | — | — |
 | MRVL | **REDUCE** | REDUCE | 160.61 | 159.89 | -0.4% | — | — | — |
