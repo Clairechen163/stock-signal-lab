@@ -1,4 +1,4 @@
-# Intraday board, 15:29 ET on 2026-12-29
+# After-hours board, 16:09 ET on 2026-12-29
 
 > Educational research code, not investment advice. Past results do not predict future returns.
 
@@ -6,24 +6,24 @@ The board's rules with each stock's latest trade standing in for today's close; 
 
 | ticker | label now | board at close | close | latest | change | pullback entry | breakout | stop | session | what the move changes |
 |---|---|---|---|---|---|---|---|---|---|---|
-| AMZN | BUY | BUY | 274.04 | 273.77 | -0.1% | 261.44 | 274.76 | 248.58 | regular session |  |
-| AMD | BUY | BUY | 484.13 | 477.90 | -1.3% | 459.32 | 513.87 | 398.16 | regular session | now below 50-day average (483.88) |
-| IBM | BUY | BUY | 281.79 | 284.71 | +1.0% | 274.04 | 286.76 | 258.21 | regular session |  |
-| TSLA | WATCH (changed) | BUY | 385.83 | 383.98 | -0.5% | 383.30 | 425.61 | 353.02 | regular session | rule now on: below 50-day, below chandelier stop |
-| SPCX | WATCH* | WATCH* | 154.47 | 154.78 | +0.2% | 145.23 | 155.46 | 132.53 | regular session |  |
-| CEG | WATCH | WATCH | 275.06 | 277.07 | +0.7% | 257.88 | 282.22 | 238.73 | regular session |  |
-| VST | AVOID (changed) | WATCH | 147.99 | 146.82 | -0.8% |  |  |  | regular session | now below 200-day average (146.95) |
-| BE | AVOID | AVOID | 214.14 | 210.06 | -1.9% |  |  |  | regular session |  |
-| SKHY | SELL* (changed) | AVOID* | 121.48 | 117.18 | -3.5% |  |  |  | regular session | rule now on: MACD bearish, below chandelier stop |
-| DELL | REDUCE | REDUCE | 357.63 | 358.86 | +0.3% |  |  |  | regular session |  |
-| TSM | REDUCE | REDUCE | 348.03 | 343.30 | -1.4% |  |  |  | regular session |  |
-| ETN | REDUCE | REDUCE | 336.07 | 333.75 | -0.7% |  |  |  | regular session |  |
-| GOOG | REDUCE | REDUCE | 285.76 | 282.26 | -1.2% |  |  |  | regular session |  |
-| GEV | REDUCE | REDUCE | 816.09 | 809.91 | -0.8% |  |  |  | regular session |  |
-| MRVL | REDUCE | REDUCE | 161.91 | 159.69 | -1.4% |  |  |  | regular session |  |
-| NVDA | REDUCE | REDUCE | 141.85 | 139.91 | -1.4% |  |  |  | regular session |  |
-| FSLR | REDUCE | REDUCE | 149.97 | 149.24 | -0.5% |  |  |  | regular session |  |
-| ALAB | REDUCE | REDUCE | 208.85 | 197.74 | -5.3% |  |  |  | regular session |  |
+| AMZN | BUY | BUY | 274.04 | 273.84 | -0.1% | 261.44 | 274.76 | 248.59 | after-hours |  |
+| AMD | BUY | BUY | 484.13 | 476.85 | -1.5% | 459.26 | 513.87 | 397.96 | after-hours | now below 50-day average (483.88) |
+| IBM | BUY | BUY | 281.79 | 284.57 | +1.0% | 274.04 | 286.76 | 258.23 | regular session |  |
+| TSLA | WATCH (changed) | BUY | 385.83 | 384.20 | -0.4% | 384.03 | 425.61 | 353.77 | after-hours | rule now on: below chandelier stop |
+| SPCX | WATCH* | WATCH* | 154.47 | 154.24 | -0.1% | 145.21 | 155.46 | 132.52 | after-hours |  |
+| CEG | WATCH | WATCH | 275.06 | 278.82 | +1.4% | 257.96 | 282.22 | 238.57 | after-hours |  |
+| VST | WATCH | WATCH | 147.99 | 147.52 | -0.3% | 136.56 | 149.04 | 125.97 | after-hours |  |
+| BE | AVOID | AVOID | 214.14 | 208.42 | -2.7% |  |  |  | after-hours |  |
+| SKHY | SELL* (changed) | AVOID* | 121.48 | 117.26 | -3.5% |  |  |  | after-hours | rule now on: MACD bearish, below chandelier stop |
+| DELL | REDUCE | REDUCE | 357.63 | 356.50 | -0.3% |  |  |  | after-hours |  |
+| TSM | REDUCE | REDUCE | 348.03 | 342.80 | -1.5% |  |  |  | after-hours |  |
+| ETN | REDUCE | REDUCE | 336.07 | 333.15 | -0.9% |  |  |  | regular session |  |
+| GOOG | REDUCE | REDUCE | 285.76 | 281.87 | -1.4% |  |  |  | after-hours |  |
+| GEV | REDUCE | REDUCE | 816.09 | 807.29 | -1.1% |  |  |  | after-hours |  |
+| MRVL | REDUCE | REDUCE | 161.91 | 159.33 | -1.6% |  |  |  | after-hours |  |
+| NVDA | REDUCE | REDUCE | 141.85 | 140.19 | -1.2% |  |  |  | after-hours |  |
+| FSLR | REDUCE | REDUCE | 149.97 | 149.72 | -0.2% |  |  |  | after-hours |  |
+| ALAB | REDUCE | REDUCE | 208.85 | 197.88 | -5.3% |  |  |  | after-hours |  |
 
 ## Does deciding before the open help?
 
@@ -31,12 +31,12 @@ From 2022-03-25 to 2026-12-24 (239 weekly decisions, both traded at the open), l
 
 ## Do opening gaps carry into the day?
 
-Across 19,166 stock-days (18 watchlist stocks, 2021-12-30 to 2026-12-28), each 1% of opening gap went with a -0.02% move from the open to the close (95% block-bootstrap CI [-0.08%, +0.03%]): no reliable relationship, so the size of a gap has not told you which way the session goes. *Stability: same verdict in 10 of the last 10 runs.*
+Across 19,153 stock-days (18 watchlist stocks, 2021-12-31 to 2026-12-28), each 1% of opening gap went with a -0.02% move from the open to the close (95% block-bootstrap CI [-0.08%, +0.03%]): no reliable relationship, so the size of a gap has not told you which way the session goes. *Stability: same verdict in 10 of the last 10 runs.*
 
 | opening gap | days | avg gap | avg open-to-close | closed above open |
 |---|---|---|---|---|
 | gap down 3%+ | 849 | -5.3% | +0.32% | 50% |
-| down 1-3% | 2959 | -1.7% | +0.06% | 52% |
-| within 1% | 10956 | +0.0% | +0.02% | 51% |
+| down 1-3% | 2958 | -1.7% | +0.06% | 52% |
+| within 1% | 10944 | +0.0% | +0.02% | 51% |
 | up 1-3% | 3418 | +1.7% | +0.09% | 52% |
 | gap up 3%+ | 984 | +5.6% | -0.10% | 48% |
