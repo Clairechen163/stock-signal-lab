@@ -1,4 +1,4 @@
-# Intraday board, 15:15 ET on 2026-12-31
+# Intraday board, 15:53 ET on 2026-12-31
 
 > Educational research code, not investment advice. Past results do not predict future returns.
 
@@ -6,24 +6,24 @@ The board's rules with each stock's latest trade standing in for today's close; 
 
 | ticker | label now | board at close | close | latest | change | pullback entry | breakout | stop | session | what the move changes |
 |---|---|---|---|---|---|---|---|---|---|---|
-| AMZN | BUY | BUY | 271.84 | 270.03 | -0.7% | 262.29 | 274.76 | 249.98 | regular session |  |
-| IBM | BUY | BUY | 285.59 | 279.51 | -2.1% | 277.33 | 286.76 | 261.95 | regular session |  |
-| TSLA | BUY | BUY | 387.54 | 390.36 | +0.7% | 384.75 | 425.61 | 356.56 | regular session |  |
-| AMD | WATCH | WATCH | 473.05 | 465.92 | -1.5% | 460.15 | 513.87 | 403.47 | regular session |  |
-| SPCX | WATCH* | WATCH* | 151.00 | 151.94 | +0.6% | 146.50 | 155.46 | 133.76 | regular session |  |
-| BE | AVOID | AVOID | 210.36 | 204.84 | -2.6% |  |  |  | regular session |  |
-| DELL | REDUCE | REDUCE | 359.36 | 357.26 | -0.6% |  |  |  | regular session |  |
-| CEG | REDUCE | REDUCE | 270.99 | 267.40 | -1.3% |  |  |  | regular session |  |
-| TSM | SELL (changed) | REDUCE | 341.38 | 338.88 | -0.7% |  |  |  | regular session | now below chandelier stop (339.18) |
-| VST | REDUCE | REDUCE | 142.48 | 139.43 | -2.1% |  |  |  | regular session |  |
-| ETN | SELL (changed) | REDUCE | 331.14 | 324.02 | -2.2% |  |  |  | regular session | now below chandelier stop (329.18) |
-| GOOG | REDUCE | REDUCE | 278.39 | 276.91 | -0.5% |  |  |  | regular session |  |
-| GEV | REDUCE | REDUCE | 807.05 | 795.02 | -1.5% |  |  |  | regular session | now below 50-day average (796.78) |
-| MRVL | REDUCE | REDUCE | 157.96 | 155.54 | -1.5% |  |  |  | regular session |  |
-| NVDA | SELL (changed) | REDUCE | 136.67 | 134.89 | -1.3% |  |  |  | regular session | now below chandelier stop (136.38) |
-| FSLR | REDUCE | REDUCE | 146.54 | 146.54 | +0.0% |  |  |  | regular session |  |
-| ALAB | SELL (changed) | REDUCE | 195.03 | 192.72 | -1.2% |  |  |  | regular session | rule now on: below chandelier stop |
-| SKHY | SELL* | SELL* | 116.08 | 115.24 | -0.7% |  |  |  | regular session |  |
+| AMZN | BUY | BUY | 271.84 | 269.32 | -0.9% | 262.26 | 274.76 | 249.84 | regular session |  |
+| IBM | BUY | BUY | 285.59 | 278.95 | -2.3% | 277.30 | 286.76 | 261.84 | regular session |  |
+| TSLA | BUY | BUY | 387.54 | 389.95 | +0.6% | 384.74 | 425.61 | 356.61 | regular session |  |
+| AMD | AVOID (changed) | WATCH | 473.05 | 462.00 | -2.3% |  |  |  | regular session | now below 200-day average (462.31) |
+| SPCX | WATCH* | WATCH* | 151.00 | 151.63 | +0.4% | 146.48 | 155.46 | 133.79 | regular session |  |
+| BE | AVOID | AVOID | 210.36 | 204.82 | -2.6% |  |  |  | regular session |  |
+| DELL | REDUCE | REDUCE | 359.36 | 354.90 | -1.2% |  |  |  | regular session |  |
+| CEG | REDUCE | REDUCE | 270.99 | 267.23 | -1.4% |  |  |  | regular session |  |
+| TSM | SELL (changed) | REDUCE | 341.38 | 338.29 | -0.9% |  |  |  | regular session | now below chandelier stop (339.18) |
+| VST | REDUCE | REDUCE | 142.48 | 138.54 | -2.8% |  |  |  | regular session |  |
+| ETN | SELL (changed) | REDUCE | 331.14 | 323.50 | -2.3% |  |  |  | regular session | now below chandelier stop (329.18) |
+| GOOG | REDUCE | REDUCE | 278.39 | 276.58 | -0.6% |  |  |  | regular session |  |
+| GEV | REDUCE | REDUCE | 807.05 | 792.42 | -1.8% |  |  |  | regular session | now below 50-day average (796.78) |
+| MRVL | REDUCE | REDUCE | 157.96 | 154.36 | -2.3% |  |  |  | regular session |  |
+| NVDA | SELL (changed) | REDUCE | 136.67 | 134.46 | -1.6% |  |  |  | regular session | now below chandelier stop (136.38) |
+| FSLR | REDUCE | REDUCE | 146.54 | 146.69 | +0.1% |  |  |  | regular session |  |
+| ALAB | SELL (changed) | REDUCE | 195.03 | 190.58 | -2.3% |  |  |  | regular session | rule now on: MACD bearish, below chandelier stop |
+| SKHY | SELL* | SELL* | 116.08 | 115.01 | -0.9% |  |  |  | regular session |  |
 
 ## Does deciding before the open help?
 
