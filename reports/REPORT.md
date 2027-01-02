@@ -1,5 +1,5 @@
 # stocklab report
-Generated 2027-01-01 | data source: `yahoo` | history: 5 years | watchlist: ALAB, AMD, NVDA, MRVL, GOOG, FSLR, SKHY, ETN, TSLA, SPCX, AMZN, IBM, GEV, CEG, VST, DELL, TSM, BE
+Generated 2027-01-02 | data source: `yahoo` | history: 5 years | watchlist: ALAB, AMD, NVDA, MRVL, GOOG, FSLR, SKHY, ETN, TSLA, SPCX, AMZN, IBM, GEV, CEG, VST, DELL, TSM, BE
 
 > Educational research code, not investment advice. Past results do not predict future returns.
 
@@ -598,7 +598,7 @@ Walk-forward test on 550 unseen days (2024-10-21 to 2026-12-30).
 |---|---|---|---|---|
 | Zero / random walk (baseline) | 424.6 | 0.0 |  |  |
 | Ridge regression | 428.9 | -0.0203 | 0.485 | 0.83 |
-| Gradient boosting | 434.6 | -0.0477 | 0.476 | 0.984 |
+| Gradient boosting | 434.5 | -0.0473 | 0.476 | 0.983 |
 
 Forecast for the next session:
 
@@ -630,7 +630,7 @@ Walk-forward test on 550 unseen days (2024-10-21 to 2026-12-30).
 |---|---|---|---|---|
 | Zero / random walk (baseline) | 316.2 | 0.0 |  |  |
 | Ridge regression | 320.5 | -0.0276 | 0.493 | 0.776 |
-| Gradient boosting | 324.2 | -0.0514 | 0.511 | 0.823 |
+| Gradient boosting | 324.2 | -0.0512 | 0.511 | 0.822 |
 
 Forecast for the next session:
 
@@ -662,7 +662,7 @@ Walk-forward test on 550 unseen days (2024-10-21 to 2026-12-30).
 |---|---|---|---|---|
 | Zero / random walk (baseline) | 497.3 | 0.0 |  |  |
 | Ridge regression | 500.3 | -0.0123 | 0.558 | 0.753 |
-| Gradient boosting | 508.9 | -0.0476 | 0.476 | 0.991 |
+| Gradient boosting | 509.2 | -0.0487 | 0.476 | 0.992 |
 
 Forecast for the next session:
 
@@ -688,13 +688,13 @@ Walk-forward test on 550 unseen days (2024-10-21 to 2026-12-30).
 |---|---|---|---|---|---|---|---|
 | Majority class (baseline) | 0.505 | 0.505 | 0.517 | 0.514 | 0.251 | 0.891 | 0.892 |
 | Logistic regression | 0.549 | 0.505 | 0.022 | 0.54 | 0.253 | 0.382 | 0.892 |
-| Gradient boosting | 0.536 | 0.505 | 0.08 | 0.539 | 0.261 | 0.514 | 0.892 |
+| Gradient boosting | 0.535 | 0.505 | 0.093 | 0.539 | 0.261 | 0.507 | 0.892 |
 
 | model | RMSE (bps) | R2 out-of-sample vs zero | direction hit rate | DM p (beats zero) |
 |---|---|---|---|---|
 | Zero / random walk (baseline) | 207.5 | 0.0 |  |  |
 | Ridge regression | 210.1 | -0.0248 | 0.505 | 0.972 |
-| Gradient boosting | 213.0 | -0.0541 | 0.515 | 0.992 |
+| Gradient boosting | 213.4 | -0.0576 | 0.511 | 0.996 |
 
 Forecast for the next session:
 
@@ -752,13 +752,13 @@ Walk-forward test on 550 unseen days (2024-10-21 to 2026-12-30).
 |---|---|---|---|---|---|---|---|
 | Majority class (baseline) | 0.518 | 0.518 | 0.517 | 0.47 | 0.251 | 0.157 | 0.158 |
 | Logistic regression | 0.518 | 0.518 | 0.517 | 0.523 | 0.256 | 0.329 | 0.158 |
-| Gradient boosting | 0.527 | 0.518 | 0.351 | 0.542 | 0.258 | 0.289 | 0.158 |
+| Gradient boosting | 0.531 | 0.518 | 0.29 | 0.541 | 0.258 | 0.34 | 0.158 |
 
 | model | RMSE (bps) | R2 out-of-sample vs zero | direction hit rate | DM p (beats zero) |
 |---|---|---|---|---|
 | Zero / random walk (baseline) | 256.3 | 0.0 |  |  |
 | Ridge regression | 258.1 | -0.0142 | 0.515 | 0.759 |
-| Gradient boosting | 263.6 | -0.0574 | 0.491 | 0.984 |
+| Gradient boosting | 263.5 | -0.0569 | 0.489 | 0.983 |
 
 Forecast for the next session:
 
@@ -772,7 +772,7 @@ Forecast for the next session:
   daily volatility                 +2.51%
 ```
 
-Best out-of-sample AUC **0.542**; smallest p-value against a naive baseline 0.351, before correcting for the four models tested here and the other stocks (the corrected count is in the summary).
+Best out-of-sample AUC **0.541**; smallest p-value against a naive baseline 0.290, before correcting for the four models tested here and the other stocks (the corrected count is in the summary).
 
 ![ETN feature effects](forecast_ETN.png)
 
@@ -790,7 +790,7 @@ Walk-forward test on 550 unseen days (2024-10-21 to 2026-12-30).
 |---|---|---|---|---|
 | Zero / random walk (baseline) | 371.9 | 0.0 |  |  |
 | Ridge regression | 378.7 | -0.0369 | 0.505 | 0.992 |
-| Gradient boosting | 384.8 | -0.0706 | 0.507 | 0.995 |
+| Gradient boosting | 384.6 | -0.0695 | 0.507 | 0.994 |
 
 Forecast for the next session:
 
@@ -848,13 +848,13 @@ Walk-forward test on 550 unseen days (2024-10-21 to 2026-12-30).
 |---|---|---|---|---|---|---|---|
 | Majority class (baseline) | 0.538 | 0.538 | 0.517 | 0.483 | 0.249 | 0.488 | 0.488 |
 | Logistic regression | 0.553 | 0.538 | 0.261 | 0.502 | 0.253 | 0.872 | 0.488 |
-| Gradient boosting | 0.5 | 0.538 | 0.967 | 0.517 | 0.264 | 0.274 | 0.488 |
+| Gradient boosting | 0.507 | 0.538 | 0.933 | 0.517 | 0.263 | 0.316 | 0.488 |
 
 | model | RMSE (bps) | R2 out-of-sample vs zero | direction hit rate | DM p (beats zero) |
 |---|---|---|---|---|
 | Zero / random walk (baseline) | 259.8 | 0.0 |  |  |
 | Ridge regression | 262.4 | -0.0194 | 0.545 | 0.923 |
-| Gradient boosting | 264.1 | -0.0329 | 0.52 | 0.95 |
+| Gradient boosting | 264.1 | -0.0331 | 0.52 | 0.952 |
 
 Forecast for the next session:
 
@@ -880,13 +880,13 @@ Walk-forward test on 242 unseen days (2026-01-14 to 2026-12-30).
 |---|---|---|---|---|---|---|---|
 | Majority class (baseline) | 0.533 | 0.533 | 0.526 | 0.468 | 0.249 | 0.68 | 0.68 |
 | Logistic regression | 0.496 | 0.533 | 0.889 | 0.5 | 0.26 | 0.334 | 0.68 |
-| Gradient boosting | 0.529 | 0.533 | 0.577 | 0.531 | 0.268 | 1.04 | 0.68 |
+| Gradient boosting | 0.529 | 0.533 | 0.577 | 0.53 | 0.269 | 1.04 | 0.68 |
 
 | model | RMSE (bps) | R2 out-of-sample vs zero | direction hit rate | DM p (beats zero) |
 |---|---|---|---|---|
 | Zero / random walk (baseline) | 345.7 | 0.0 |  |  |
 | Ridge regression | 355.6 | -0.0582 | 0.529 | 0.909 |
-| Gradient boosting | 361.8 | -0.0955 | 0.525 | 0.96 |
+| Gradient boosting | 361.9 | -0.096 | 0.521 | 0.961 |
 
 Forecast for the next session:
 
@@ -900,7 +900,7 @@ Forecast for the next session:
   daily volatility                 +3.72%
 ```
 
-Best out-of-sample AUC **0.531**; smallest p-value against a naive baseline 0.577, before correcting for the four models tested here and the other stocks (the corrected count is in the summary).
+Best out-of-sample AUC **0.530**; smallest p-value against a naive baseline 0.577, before correcting for the four models tested here and the other stocks (the corrected count is in the summary).
 
 ![GEV feature effects](forecast_GEV.png)
 
@@ -918,7 +918,7 @@ Walk-forward test on 539 unseen days (2024-11-05 to 2026-12-30).
 |---|---|---|---|---|
 | Zero / random walk (baseline) | 350.3 | 0.0 |  |  |
 | Ridge regression | 358.2 | -0.0453 | 0.473 | 0.986 |
-| Gradient boosting | 359.5 | -0.0531 | 0.508 | 0.978 |
+| Gradient boosting | 359.6 | -0.0532 | 0.508 | 0.978 |
 
 Forecast for the next session:
 
@@ -944,13 +944,13 @@ Walk-forward test on 550 unseen days (2024-10-21 to 2026-12-30).
 |---|---|---|---|---|---|---|---|
 | Majority class (baseline) | 0.505 | 0.505 | 0.517 | 0.479 | 0.252 | 0.364 | 0.364 |
 | Logistic regression | 0.482 | 0.505 | 0.875 | 0.489 | 0.259 | 0.893 | 0.364 |
-| Gradient boosting | 0.527 | 0.505 | 0.163 | 0.529 | 0.266 | 0.729 | 0.364 |
+| Gradient boosting | 0.533 | 0.505 | 0.108 | 0.53 | 0.265 | 0.826 | 0.364 |
 
 | model | RMSE (bps) | R2 out-of-sample vs zero | direction hit rate | DM p (beats zero) |
 |---|---|---|---|---|
 | Zero / random walk (baseline) | 385.1 | 0.0 |  |  |
 | Ridge regression | 387.8 | -0.0143 | 0.495 | 0.744 |
-| Gradient boosting | 398.2 | -0.0691 | 0.491 | 0.99 |
+| Gradient boosting | 398.5 | -0.0707 | 0.489 | 0.991 |
 
 Forecast for the next session:
 
@@ -964,7 +964,7 @@ Forecast for the next session:
   daily volatility                 +2.88%
 ```
 
-Best out-of-sample AUC **0.529**; smallest p-value against a naive baseline 0.163, before correcting for the four models tested here and the other stocks (the corrected count is in the summary).
+Best out-of-sample AUC **0.530**; smallest p-value against a naive baseline 0.108, before correcting for the four models tested here and the other stocks (the corrected count is in the summary).
 
 ![VST feature effects](forecast_VST.png)
 
@@ -982,7 +982,7 @@ Walk-forward test on 550 unseen days (2024-10-21 to 2026-12-30).
 |---|---|---|---|---|
 | Zero / random walk (baseline) | 431.2 | 0.0 |  |  |
 | Ridge regression | 437.2 | -0.0281 | 0.491 | 0.971 |
-| Gradient boosting | 446.6 | -0.0725 | 0.516 | 0.999 |
+| Gradient boosting | 446.5 | -0.0723 | 0.516 | 0.999 |
 
 Forecast for the next session:
 
@@ -1008,13 +1008,13 @@ Walk-forward test on 550 unseen days (2024-10-21 to 2026-12-30).
 |---|---|---|---|---|---|---|---|
 | Majority class (baseline) | 0.518 | 0.518 | 0.517 | 0.461 | 0.25 | 0.791 | 0.792 |
 | Logistic regression | 0.529 | 0.518 | 0.32 | 0.523 | 0.252 | 0.897 | 0.792 |
-| Gradient boosting | 0.509 | 0.518 | 0.681 | 0.531 | 0.259 | 0.839 | 0.792 |
+| Gradient boosting | 0.511 | 0.518 | 0.65 | 0.531 | 0.259 | 0.904 | 0.792 |
 
 | model | RMSE (bps) | R2 out-of-sample vs zero | direction hit rate | DM p (beats zero) |
 |---|---|---|---|---|
 | Zero / random walk (baseline) | 274.5 | 0.0 |  |  |
 | Ridge regression | 274.6 | -0.0012 | 0.513 | 0.517 |
-| Gradient boosting | 282.6 | -0.0604 | 0.5 | 0.987 |
+| Gradient boosting | 282.7 | -0.0609 | 0.5 | 0.987 |
 
 Forecast for the next session:
 
@@ -1046,7 +1046,7 @@ Walk-forward test on 550 unseen days (2024-10-21 to 2026-12-30).
 |---|---|---|---|---|
 | Zero / random walk (baseline) | 672.3 | 0.0 |  |  |
 | Ridge regression | 688.5 | -0.0487 | 0.48 | 0.997 |
-| Gradient boosting | 689.1 | -0.0507 | 0.471 | 0.998 |
+| Gradient boosting | 688.6 | -0.0491 | 0.471 | 0.997 |
 
 Forecast for the next session:
 
@@ -1078,7 +1078,7 @@ Best out-of-sample AUC **0.486**; smallest p-value against a naive baseline 0.61
 | COST | 8 | +0.48 | True | 1051.37 | +28.7% | +13.9% | +19.3% | -4.9% | 41.9 | 1043.66 | 1107.25 | 1012.97 | -2.9% | 9 | 9393.0 | 276.0 |  |
 | JNJ | 9 | +0.40 | True | 257.09 | +31.2% | -1.3% | +25.3% | -9.6% | 22.9 | 252.53 | 268.83 | 243.4 | -3.6% | 39 | 9849.0 | 356.0 |  |
 | AMT | 10 | +0.39 | True | 195.84 | +6.2% | +20.3% | +30.2% | -3.3% | 28.0 | 192.91 | 202.96 | 185.88 | -3.6% | 51 | 9839.0 | 359.0 |  |
-| MSFT | 11 | +0.35 | True | 457.31 | -1.7% | +17.6% | +32.2% | -17.6% | 18.8 | 452.28 | 477.83 | 428.1 | -5.3% | 22 | 9950.0 | 532.0 |  |
+| MSFT | 11 | +0.35 | True | 457.31 | -1.7% | +17.6% | +32.2% | -17.6% | 18.9 | 452.28 | 477.83 | 428.1 | -5.3% | 22 | 9950.0 | 532.0 |  |
 | LIN | 12 | +0.28 | True | 499.12 | +23.5% | -8.1% | +18.1% | -8.1% | 25.5 | 491.6 | 529.98 | 476.55 | -3.1% | 20 | 9832.0 | 301.0 |  |
 | AMZN | 13 | +0.27 | True | 270.02 | +12.9% | +11.3% | +35.4% | -4.9% | 24.7 | 262.29 | 274.76 | 249.59 | -4.8% | 38 | 9967.0 | 483.0 |  |
 | AVGO | 14 | +0.06 | True | 386.85 | -1.7% | +7.7% | +63.6% | -19.2% | 12.6 | 363.7 | 404.93 | 332.64 | -8.5% | 27 | 9820.0 | 839.0 |  |
@@ -1094,34 +1094,34 @@ Weights and share of risk (%):
 
 | asset | weight: Equal weight | weight: Inverse volatility | weight: Risk parity | weight: Minimum variance | risk share: Equal weight | risk share: Inverse volatility | risk share: Risk parity | risk share: Minimum variance |
 |---|---|---|---|---|---|---|---|---|
-| ALAB | 4.5 | 1.8 | 1.1 | 0.0 | 12.2 | 6.6 | 4.6 | 0.0 |
-| AMD | 4.5 | 2.4 | 1.4 | 0.0 | 9.2 | 7.0 | 4.6 | 0.0 |
-| NVDA | 4.5 | 3.4 | 2.1 | 0.1 | 5.6 | 6.3 | 4.7 | 0.1 |
-| MRVL | 4.5 | 2.1 | 1.3 | 0.0 | 10.2 | 6.7 | 4.6 | 0.0 |
-| GOOG | 4.5 | 5.3 | 4.2 | 3.6 | 2.1 | 4.3 | 4.8 | 4.2 |
-| FSLR | 4.5 | 3.5 | 2.7 | 0.6 | 3.8 | 4.6 | 4.7 | 0.7 |
-| ETN | 4.5 | 4.1 | 2.4 | 2.0 | 5.3 | 7.0 | 4.7 | 2.3 |
-| TSLA | 4.5 | 3.9 | 2.5 | 0.2 | 4.5 | 5.9 | 4.7 | 0.2 |
-| AMZN | 4.5 | 5.2 | 4.2 | 5.6 | 2.1 | 4.2 | 4.8 | 6.5 |
-| IBM | 4.5 | 3.7 | 5.0 | 2.5 | 1.0 | 1.6 | 4.8 | 2.9 |
-| GEV | 4.5 | 3.4 | 2.3 | 1.9 | 5.8 | 6.4 | 4.7 | 2.2 |
-| CEG | 4.5 | 3.7 | 2.7 | 1.3 | 4.2 | 5.3 | 4.7 | 1.6 |
-| VST | 4.5 | 3.5 | 2.4 | 0.0 | 5.0 | 5.8 | 4.7 | 0.0 |
-| DELL | 4.5 | 2.2 | 1.5 | 0.0 | 8.3 | 5.7 | 4.6 | 0.0 |
-| TSM | 4.5 | 3.9 | 2.0 | 0.0 | 5.9 | 7.5 | 4.7 | 0.0 |
-| BE | 4.5 | 1.7 | 1.0 | 0.0 | 12.4 | 6.5 | 4.6 | 0.0 |
-| JPM | 4.5 | 7.6 | 6.4 | 8.1 | 1.2 | 3.9 | 4.9 | 9.5 |
-| XOM | 4.5 | 6.4 | 0.0 | 17.6 | -0.5 | -0.9 | -0.0 | 20.6 |
-| UNH | 4.5 | 5.0 | 6.8 | 3.5 | 0.5 | 1.4 | 4.8 | 4.1 |
-| COST | 4.5 | 8.3 | 21.7 | 17.9 | -0.7 | -1.1 | 5.2 | 20.9 |
-| TLT | 4.5 | 12.9 | 21.1 | 30.0 | 0.1 | 1.0 | 5.5 | 18.3 |
-| GLD | 4.5 | 6.0 | 5.1 | 5.1 | 1.8 | 4.1 | 4.8 | 5.9 |
+| ALAB | 4.5 | 1.8 | 1.0 | 0.0 | 12.2 | 6.6 | 4.5 | 0.0 |
+| AMD | 4.5 | 2.4 | 1.2 | 0.0 | 9.2 | 7.0 | 4.5 | 0.0 |
+| NVDA | 4.5 | 3.4 | 1.9 | 0.1 | 5.6 | 6.3 | 4.5 | 0.1 |
+| MRVL | 4.5 | 2.1 | 1.1 | 0.0 | 10.2 | 6.7 | 4.5 | 0.0 |
+| GOOG | 4.5 | 5.3 | 3.9 | 3.6 | 2.1 | 4.3 | 4.5 | 4.2 |
+| FSLR | 4.5 | 3.5 | 2.5 | 0.6 | 3.8 | 4.6 | 4.5 | 0.7 |
+| ETN | 4.5 | 4.1 | 2.1 | 2.0 | 5.3 | 7.0 | 4.5 | 2.3 |
+| TSLA | 4.5 | 3.9 | 2.2 | 0.2 | 4.5 | 5.9 | 4.5 | 0.2 |
+| AMZN | 4.5 | 5.2 | 4.0 | 5.6 | 2.1 | 4.2 | 4.5 | 6.5 |
+| IBM | 4.5 | 3.7 | 4.3 | 2.5 | 1.0 | 1.6 | 4.5 | 2.9 |
+| GEV | 4.5 | 3.4 | 2.0 | 1.9 | 5.8 | 6.4 | 4.5 | 2.2 |
+| CEG | 4.5 | 3.7 | 2.3 | 1.3 | 4.2 | 5.3 | 4.5 | 1.6 |
+| VST | 4.5 | 3.5 | 2.0 | 0.0 | 5.0 | 5.8 | 4.5 | 0.0 |
+| DELL | 4.5 | 2.2 | 1.3 | 0.0 | 8.3 | 5.7 | 4.5 | 0.0 |
+| TSM | 4.5 | 3.9 | 1.8 | 0.0 | 5.9 | 7.5 | 4.5 | 0.0 |
+| BE | 4.5 | 1.7 | 0.9 | 0.0 | 12.4 | 6.5 | 4.5 | 0.0 |
+| JPM | 4.5 | 7.6 | 5.4 | 8.1 | 1.2 | 3.9 | 4.5 | 9.5 |
+| XOM | 4.5 | 6.4 | 14.2 | 17.6 | -0.5 | -0.9 | 4.5 | 20.6 |
+| UNH | 4.5 | 5.0 | 5.6 | 3.5 | 0.5 | 1.4 | 4.5 | 4.1 |
+| COST | 4.5 | 8.3 | 16.4 | 17.9 | -0.7 | -1.1 | 4.5 | 20.9 |
+| TLT | 4.5 | 12.9 | 19.8 | 30.0 | 0.1 | 1.0 | 4.5 | 18.3 |
+| GLD | 4.5 | 6.0 | 4.3 | 5.1 | 1.8 | 4.1 | 4.5 | 5.9 |
 
 | method | expected volatility | diversification ratio | effective number of bets | largest risk share | largest risk holder |
 |---|---|---|---|---|---|
 | Equal weight | 30.8% | 1.71 | 12.81 | 12.4% | BE |
 | Inverse volatility | 20.2% | 2.04 | 16.83 | 7.5% | TSM |
-| Risk parity | 14.7% | 2.37 | 20.96 | 5.5% | TLT |
+| Risk parity | 12.7% | 2.69 | 22.00 | 4.5% | TLT |
 | Minimum variance | 9.3% | 2.80 | 7.05 | 20.9% | COST |
 
 Concentration warnings:
